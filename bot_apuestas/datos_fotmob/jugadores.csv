@@ -66374,3 +66374,1133 @@ partido_id,fecha,competicion,jugador_id,jugador,equipo_id,equipo,rival_id,rival,
 5881740,2026-11-28,2. Bundesliga,1843406,Thierry Fidjeu-Tazemeta,8350,1. FC Kaiserslautern,8150,Holstein Kiel,0,DEL,0,25.0,0.0,0.0,0.0,0.0,1.0
 5881740,2026-11-28,2. Bundesliga,1899702,Leon Parduzi,8150,Holstein Kiel,8350,Kaiserslautern,1,DEF,0,11.0,0.0,0.0,0.0,0.0,0.0
 5881740,2026-11-28,2. Bundesliga,1921200,Ikem Ugoh,8150,Holstein Kiel,8350,Kaiserslautern,1,MED,0,20.0,0.0,0.0,2.0,0.0,0.0
+5868147,2026-11-28,La Liga,80295,Yuri Berchiche,8315,Athletic Club,9864,Málaga,0,DEF,1,87.0,0.0,0.0,4.0,0.0,0.0
+5868147,2026-11-28,La Liga,282462,Iñigo Ruiz de Galarreta,8315,Athletic Club,9864,Málaga,0,MED,1,45.0,0.0,0.0,0.0,2.0,1.0
+5868147,2026-11-28,La Liga,411617,Aymeric Laporte,8315,Athletic Club,9864,Málaga,0,DEF,1,90.0,0.0,0.0,2.0,2.0,0.0
+5868147,2026-11-28,La Liga,574629,Alex Berenguer,8315,Athletic Club,9864,Málaga,0,DEL,1,72.0,2.0,1.0,0.0,1.0,0.0
+5868147,2026-11-28,La Liga,604105,Iñaki Williams,8315,Athletic Club,9864,Málaga,0,DEL,1,90.0,4.0,1.0,2.0,1.0,1.0
+5868147,2026-11-28,La Liga,616538,Alfonso Herrero,9864,Málaga,8315,Athletic Club,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868147,2026-11-28,La Liga,660625,Unai Simón,8315,Athletic Club,9864,Málaga,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868147,2026-11-28,La Liga,801120,Jens-Lys Cajuste,9864,Málaga,8315,Athletic Club,1,MED,1,72.0,1.0,1.0,1.0,0.0,1.0
+5868147,2026-11-28,La Liga,923298,Pablo Martínez,9864,Málaga,8315,Athletic Club,1,MED,0,45.0,4.0,1.0,2.0,0.0,1.0
+5868147,2026-11-28,La Liga,940608,Juan Cruz,9864,Málaga,8315,Athletic Club,1,DEL,0,14.0,0.0,0.0,1.0,0.0,0.0
+5868147,2026-11-28,La Liga,950545,Oihan Sancet,8315,Athletic Club,9864,Málaga,0,MED,1,62.0,4.0,2.0,2.0,0.0,0.0
+5868147,2026-11-28,La Liga,951739,Joaquín Muñoz,9864,Málaga,8315,Athletic Club,1,MED,1,76.0,3.0,0.0,1.0,1.0,1.0
+5868147,2026-11-28,La Liga,1011117,Robert Navarro,8315,Athletic Club,9864,Málaga,0,DEL,0,28.0,0.0,0.0,1.0,0.0,1.0
+5868147,2026-11-28,La Liga,1082957,Ramón Enríquez,9864,Málaga,8315,Athletic Club,1,MED,0,24.0,0.0,0.0,0.0,0.0,0.0
+5868147,2026-11-28,La Liga,1108863,David Larrubia,9864,Málaga,8315,Athletic Club,1,MED,1,90.0,0.0,0.0,3.0,0.0,2.0
+5868147,2026-11-28,La Liga,1187478,José Salinas,9864,Málaga,8315,Athletic Club,1,DEF,1,45.0,0.0,0.0,1.0,0.0,0.0
+5868147,2026-11-28,La Liga,1191407,Aitor Paredes,8315,Athletic Club,9864,Málaga,0,DEF,1,90.0,1.0,0.0,3.0,1.0,0.0
+5868147,2026-11-28,La Liga,1202110,Nico Williams,8315,Athletic Club,9864,Málaga,0,DEL,1,90.0,2.0,2.0,1.0,2.0,0.0
+5868147,2026-11-28,La Liga,1229176,Beñat Prados,8315,Athletic Club,9864,Málaga,0,MED,0,18.0,0.0,0.0,0.0,1.0,0.0
+5868147,2026-11-28,La Liga,1260010,Ángel Recio,9864,Málaga,8315,Athletic Club,1,DEF,1,90.0,0.0,0.0,1.0,0.0,1.0
+5868147,2026-11-28,La Liga,1317624,Dani Lorenzo,9864,Málaga,8315,Athletic Club,1,MED,1,45.0,2.0,1.0,1.0,2.0,1.0
+5868147,2026-11-28,La Liga,1327006,Johaneko Louis-Jean,8315,Athletic Club,9864,Málaga,0,DEF,0,3.0,0.0,0.0,3.0,0.0,0.0
+5868147,2026-11-28,La Liga,1403695,Adrián Niño,9864,Málaga,8315,Athletic Club,1,DEL,1,90.0,3.0,2.0,1.0,0.0,1.0
+5868147,2026-11-28,La Liga,1408529,Diego Murillo,9864,Málaga,8315,Athletic Club,1,DEF,1,90.0,0.0,0.0,6.0,1.0,0.0
+5868147,2026-11-28,La Liga,1425173,Beñat Gerenabarrena,8315,Athletic Club,9864,Málaga,0,MED,1,72.0,0.0,0.0,2.0,2.0,2.0
+5868147,2026-11-28,La Liga,1425769,Alejandro Rego,8315,Athletic Club,9864,Málaga,0,MED,0,18.0,0.0,0.0,0.0,0.0,0.0
+5868147,2026-11-28,La Liga,1427819,Hugo Rincón,8315,Athletic Club,9864,Málaga,0,DEF,1,90.0,1.0,1.0,4.0,1.0,1.0
+5868147,2026-11-28,La Liga,1434474,Rafa Rodríguez,9864,Málaga,8315,Athletic Club,1,MED,0,18.0,1.0,0.0,0.0,0.0,2.0
+5868147,2026-11-28,La Liga,1585726,Peio Canales,8315,Athletic Club,9864,Málaga,0,MED,0,45.0,1.0,1.0,1.0,0.0,0.0
+5868147,2026-11-28,La Liga,1668274,Carlos Puga,9864,Málaga,8315,Athletic Club,1,DEF,1,90.0,1.0,0.0,5.0,1.0,0.0
+5868147,2026-11-28,La Liga,1669619,Izan Merino,9864,Málaga,8315,Athletic Club,1,MED,1,66.0,1.0,0.0,1.0,0.0,1.0
+5868147,2026-11-28,La Liga,1669622,Chupe,9864,Málaga,8315,Athletic Club,1,DEL,0,45.0,2.0,0.0,0.0,0.0,2.0
+5868144,2026-11-28,La Liga,177126,Jan Oblak,9906,Atlético de Madrid,10268,Elche,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868144,2026-11-28,La Liga,184533,Koke,9906,Atlético de Madrid,10268,Elche,0,MED,0,34.0,0.0,0.0,1.0,0.0,0.0
+5868144,2026-11-28,La Liga,288406,Alejandro Grimaldo,9906,Atlético de Madrid,10268,Elche,0,MED,1,90.0,1.0,1.0,4.0,1.0,3.0
+5868144,2026-11-28,La Liga,493216,Ezequiel Ponce,10268,Elche,9906,Atlético Madrid,1,DEL,0,5.0,0.0,0.0,0.0,0.0,1.0
+5868144,2026-11-28,La Liga,592412,Matías Dituro,10268,Elche,9906,Atlético Madrid,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868144,2026-11-28,La Liga,602563,Marcos Llorente,9906,Atlético de Madrid,10268,Elche,0,DEF,1,90.0,0.0,0.0,2.0,1.0,0.0
+5868144,2026-11-28,La Liga,609516,Robin Le Normand,9906,Atlético de Madrid,10268,Elche,0,DEF,0,5.0,0.0,0.0,0.0,1.0,0.0
+5868144,2026-11-28,La Liga,623982,Josan,10268,Elche,9906,Atlético Madrid,1,MED,0,14.0,0.0,0.0,0.0,1.0,0.0
+5868144,2026-11-28,La Liga,654091,Grady Diangana,10268,Elche,9906,Atlético Madrid,1,MED,0,28.0,2.0,1.0,0.0,0.0,0.0
+5868144,2026-11-28,La Liga,727897,Dávid Hancko,9906,Atlético de Madrid,10268,Elche,0,DEF,1,90.0,0.0,0.0,0.0,1.0,0.0
+5868144,2026-11-28,La Liga,881773,Gonzalo Villar,10268,Elche,9906,Atlético Madrid,1,MED,1,76.0,0.0,0.0,3.0,4.0,3.0
+5868144,2026-11-28,La Liga,939569,Jonathan David,9906,Atlético de Madrid,10268,Elche,0,DEL,0,34.0,1.0,0.0,0.0,0.0,0.0
+5868144,2026-11-28,La Liga,940976,Kang-In Lee,9906,Atlético de Madrid,10268,Elche,0,DEL,1,70.0,2.0,1.0,2.0,1.0,2.0
+5868144,2026-11-28,La Liga,942372,Álex Baena,9906,Atlético de Madrid,10268,Elche,0,MED,1,56.0,0.0,0.0,0.0,2.0,3.0
+5868144,2026-11-28,La Liga,950199,Morten Hjulmand,9906,Atlético de Madrid,10268,Elche,0,MED,1,56.0,0.0,0.0,2.0,2.0,0.0
+5868144,2026-11-28,La Liga,974753,Julián Álvarez,9906,Atlético de Madrid,10268,Elche,0,DEL,1,90.0,7.0,2.0,0.0,1.0,1.0
+5868144,2026-11-28,La Liga,1102708,Germán Valera,10268,Elche,9906,Atlético Madrid,1,MED,1,90.0,0.0,0.0,1.0,0.0,1.0
+5868144,2026-11-28,La Liga,1127224,Fer Niño,10268,Elche,9906,Atlético Madrid,1,DEL,1,85.0,1.0,0.0,1.0,1.0,3.0
+5868144,2026-11-28,La Liga,1173678,Johnny Cardoso,9906,Atlético de Madrid,10268,Elche,0,MED,0,20.0,1.0,0.0,1.0,0.0,0.0
+5868144,2026-11-28,La Liga,1192393,Víctor Chust,10268,Elche,9906,Atlético Madrid,1,DEF,1,90.0,1.0,1.0,2.0,0.0,0.0
+5868144,2026-11-28,La Liga,1226147,Giuliano Simeone,9906,Atlético de Madrid,10268,Elche,0,MED,1,85.0,0.0,0.0,2.0,2.0,1.0
+5868144,2026-11-28,La Liga,1226189,Martim Neto,10268,Elche,9906,Atlético Madrid,1,MED,1,62.0,1.0,1.0,0.0,0.0,0.0
+5868144,2026-11-28,La Liga,1277343,Federico Redondo,10268,Elche,9906,Atlético Madrid,1,DEF,1,90.0,0.0,0.0,2.0,0.0,5.0
+5868144,2026-11-28,La Liga,1280756,Lucas Cepeda,10268,Elche,9906,Atlético Madrid,1,MED,1,76.0,3.0,1.0,1.0,1.0,0.0
+5868144,2026-11-28,La Liga,1323897,Marc Pubill,9906,Atlético de Madrid,10268,Elche,0,DEF,1,90.0,0.0,0.0,0.0,2.0,1.0
+5868144,2026-11-28,La Liga,1337914,Roy Revivo,10268,Elche,9906,Atlético Madrid,1,DEF,1,85.0,1.0,0.0,1.0,2.0,1.0
+5868144,2026-11-28,La Liga,1338192,Pablo Barrios,9906,Atlético de Madrid,10268,Elche,0,MED,1,70.0,1.0,0.0,2.0,0.0,2.0
+5868144,2026-11-28,La Liga,1343195,Abiel Osorio,10268,Elche,9906,Atlético Madrid,1,DEL,0,5.0,0.0,0.0,0.0,0.0,0.0
+5868144,2026-11-28,La Liga,1419969,Rodrigo Mendoza,9906,Atlético de Madrid,10268,Elche,0,MED,0,20.0,1.0,0.0,0.0,1.0,0.0
+5868144,2026-11-28,La Liga,1583872,Buba Sangaré,10268,Elche,9906,Atlético Madrid,1,DEF,1,90.0,1.0,1.0,5.0,1.0,1.0
+5868144,2026-11-28,La Liga,1670281,Ali Houary,10268,Elche,9906,Atlético Madrid,1,MED,0,14.0,0.0,0.0,0.0,0.0,1.0
+5868144,2026-11-28,La Liga,1732412,Javi Morcillo,10268,Elche,9906,Atlético Madrid,1,MED,1,90.0,0.0,0.0,2.0,2.0,0.0
+5868148,2026-11-28,La Liga,170323,Thibaut Courtois,8633,Real Madrid,9866,Deportivo Alavés,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868148,2026-11-28,La Liga,282281,Denis Suárez,9866,Alavés,8633,Real Madrid,0,MED,1,59.0,0.0,0.0,3.0,0.0,1.0
+5868148,2026-11-28,La Liga,360918,Jonny Otto,9866,Alavés,8633,Real Madrid,0,DEF,1,90.0,0.0,0.0,1.0,0.0,1.0
+5868148,2026-11-28,La Liga,488139,Bernardo Silva,8633,Real Madrid,9866,Deportivo Alavés,1,MED,0,45.0,1.0,0.0,1.0,0.0,1.0
+5868148,2026-11-28,La Liga,518525,Mariano Díaz,9866,Alavés,8633,Real Madrid,0,DEL,1,77.0,0.0,0.0,0.0,0.0,2.0
+5868148,2026-11-28,La Liga,530468,Antonio Sivera,9866,Alavés,8633,Real Madrid,0,POR,1,90.0,0.0,0.0,0.0,2.0,0.0
+5868148,2026-11-28,La Liga,640123,Toni Martínez,9866,Alavés,8633,Real Madrid,0,DEL,1,90.0,3.0,1.0,0.0,0.0,0.0
+5868148,2026-11-28,La Liga,701154,Kylian Mbappé,8633,Real Madrid,9866,Deportivo Alavés,1,DEL,1,90.0,5.0,4.0,0.0,1.0,1.0
+5868148,2026-11-28,La Liga,743533,Federico Valverde,8633,Real Madrid,9866,Deportivo Alavés,1,MED,1,90.0,3.0,0.0,0.0,2.0,0.0
+5868148,2026-11-28,La Liga,750027,Brahim Díaz,8633,Real Madrid,9866,Deportivo Alavés,1,DEL,1,45.0,0.0,0.0,1.0,1.0,0.0
+5868148,2026-11-28,La Liga,820140,Ibrahima Konaté,8633,Real Madrid,9866,Deportivo Alavés,1,DEF,1,90.0,0.0,0.0,2.0,1.0,1.0
+5868148,2026-11-28,La Liga,845998,Antonio Blanco,9866,Alavés,8633,Real Madrid,0,MED,1,90.0,0.0,0.0,5.0,0.0,0.0
+5868148,2026-11-28,La Liga,846033,Vinícius Júnior,8633,Real Madrid,9866,Deportivo Alavés,1,DEL,1,90.0,4.0,1.0,3.0,1.0,2.0
+5868148,2026-11-28,La Liga,860314,Nahuel Tenaglia,9866,Alavés,8633,Real Madrid,0,DEF,1,90.0,0.0,0.0,3.0,0.0,1.0
+5868148,2026-11-28,La Liga,873289,Marc Cucurella,8633,Real Madrid,9866,Deportivo Alavés,1,DEF,1,90.0,1.0,0.0,8.0,0.0,2.0
+5868148,2026-11-28,La Liga,873827,Ander Guevara,9866,Alavés,8633,Real Madrid,0,MED,0,31.0,0.0,0.0,1.0,0.0,1.0
+5868148,2026-11-28,La Liga,914458,Aurélien Tchouaméni,8633,Real Madrid,9866,Deportivo Alavés,1,MED,1,45.0,1.0,1.0,1.0,0.0,0.0
+5868148,2026-11-28,La Liga,1056461,Ville Koski,9866,Alavés,8633,Real Madrid,0,DEF,1,90.0,0.0,0.0,1.0,1.0,0.0
+5868148,2026-11-28,La Liga,1077894,Jude Bellingham,8633,Real Madrid,9866,Deportivo Alavés,1,MED,1,88.0,5.0,0.0,3.0,1.0,2.0
+5868148,2026-11-28,La Liga,1200941,Abderrahman Rebbach,9866,Alavés,8633,Real Madrid,0,MED,1,64.0,0.0,0.0,2.0,0.0,2.0
+5868148,2026-11-28,La Liga,1238154,Pablo Ibáñez,9866,Alavés,8633,Real Madrid,0,MED,1,64.0,4.0,0.0,2.0,3.0,0.0
+5868148,2026-11-28,La Liga,1249665,Nicolás Valentini,9866,Alavés,8633,Real Madrid,0,DEF,0,26.0,0.0,0.0,1.0,0.0,0.0
+5868148,2026-11-28,La Liga,1253890,Arda Güler,8633,Real Madrid,9866,Deportivo Alavés,1,MED,1,60.0,0.0,0.0,3.0,0.0,0.0
+5868148,2026-11-28,La Liga,1367619,Dean Huijsen,8633,Real Madrid,9866,Deportivo Alavés,1,DEF,1,90.0,0.0,0.0,2.0,2.0,0.0
+5868148,2026-11-28,La Liga,1403692,Youssef Enríquez,9866,Alavés,8633,Real Madrid,0,DEF,0,13.0,0.0,0.0,0.0,0.0,1.0
+5868148,2026-11-28,La Liga,1431307,Selu Diallo,9866,Alavés,8633,Real Madrid,0,MED,0,26.0,0.0,0.0,1.0,0.0,1.0
+5868148,2026-11-28,La Liga,1553663,Aitor Mañas,9866,Alavés,8633,Real Madrid,0,DEL,0,13.0,0.0,0.0,0.0,0.0,1.0
+5868148,2026-11-28,La Liga,1563022,Ángel Pérez,9866,Alavés,8633,Real Madrid,0,MED,1,77.0,1.0,1.0,0.0,2.0,0.0
+5868148,2026-11-28,La Liga,1610744,Carlos Espí,8633,Real Madrid,9866,Deportivo Alavés,1,DEL,0,30.0,4.0,1.0,0.0,0.0,0.0
+5868148,2026-11-28,La Liga,1735453,Yan Diomande,8633,Real Madrid,9866,Deportivo Alavés,1,DEL,0,45.0,0.0,0.0,0.0,2.0,0.0
+5795531,2026-11-28,Premier League,478357,Matt Grimes,8669,Coventry City,8463,Leeds United,0,MED,0,27.0,0.0,0.0,0.0,0.0,1.0
+5795531,2026-11-28,Premier League,494417,Harry Wilson,8463,Leeds United,8669,Coventry City,1,DEL,0,20.0,1.0,0.0,1.0,1.0,1.0
+5795531,2026-11-28,Premier League,517346,Nico Elvedi,8463,Leeds United,8669,Coventry City,1,DEF,1,90.0,1.0,0.0,1.0,0.0,0.0
+5795531,2026-11-28,Premier League,612150,Dominic Calvert-Lewin,8463,Leeds United,8669,Coventry City,1,DEL,1,77.0,2.0,2.0,0.0,3.0,0.0
+5795531,2026-11-28,Premier League,710158,James Justin,8463,Leeds United,8669,Coventry City,1,DEF,1,90.0,2.0,0.0,2.0,1.0,2.0
+5795531,2026-11-28,Premier League,711357,Ethan Pinnock,8669,Coventry City,8463,Leeds United,0,DEF,1,90.0,0.0,0.0,1.0,0.0,0.0
+5795531,2026-11-28,Premier League,744494,Gabriel Gudmundsson,8463,Leeds United,8669,Coventry City,1,MED,1,83.0,0.0,0.0,1.0,0.0,0.0
+5795531,2026-11-28,Premier League,759814,Jay Dasilva,8669,Coventry City,8463,Leeds United,0,DEF,1,90.0,0.0,0.0,2.0,0.0,1.0
+5795531,2026-11-28,Premier League,775355,Gustavo Hamer,8669,Coventry City,8463,Leeds United,0,DEL,1,77.0,3.0,0.0,2.0,2.0,1.0
+5795531,2026-11-28,Premier League,776184,Brandon Thomas-Asante,8669,Coventry City,8463,Leeds United,0,DEL,0,26.0,1.0,1.0,0.0,1.0,0.0
+5795531,2026-11-28,Premier League,780432,Ethan Ampadu,8463,Leeds United,8669,Coventry City,1,MED,1,90.0,3.0,0.0,0.0,1.0,2.0
+5795531,2026-11-28,Premier League,789646,Jayden Bogle,8463,Leeds United,8669,Coventry City,1,MED,1,90.0,3.0,1.0,2.0,1.0,2.0
+5795531,2026-11-28,Premier League,820024,Sean Longstaff,8463,Leeds United,8669,Coventry City,1,MED,1,70.0,2.0,2.0,4.0,1.0,2.0
+5795531,2026-11-28,Premier League,845985,Victor Torp,8669,Coventry City,8463,Leeds United,0,MED,0,13.0,0.0,0.0,0.0,1.0,1.0
+5795531,2026-11-28,Premier League,856685,Frank Onyeka,8669,Coventry City,8463,Leeds United,0,MED,1,63.0,0.0,0.0,2.0,2.0,0.0
+5795531,2026-11-28,Premier League,861197,Lukas Nmecha,8463,Leeds United,8669,Coventry City,1,DEL,0,13.0,1.0,0.0,0.0,0.0,0.0
+5795531,2026-11-28,Premier League,881735,Anton Stach,8463,Leeds United,8669,Coventry City,1,MED,0,20.0,0.0,0.0,2.0,0.0,1.0
+5795531,2026-11-28,Premier League,915797,Noah Okafor,8463,Leeds United,8669,Coventry City,1,MED,1,70.0,4.0,1.0,1.0,2.0,0.0
+5795531,2026-11-28,Premier League,935728,Ao Tanaka,8463,Leeds United,8669,Coventry City,1,MED,1,70.0,1.0,0.0,2.0,0.0,0.0
+5795531,2026-11-28,Premier League,952322,Brenden Aaronson,8463,Leeds United,8669,Coventry City,1,MED,0,20.0,0.0,0.0,0.0,0.0,0.0
+5795531,2026-11-28,Premier League,955411,Yann Gboho,8669,Coventry City,8463,Leeds United,0,MED,0,27.0,2.0,1.0,1.0,0.0,0.0
+5795531,2026-11-28,Premier League,982284,Ellis Simms,8669,Coventry City,8463,Leeds United,0,DEL,0,27.0,0.0,0.0,0.0,0.0,0.0
+5795531,2026-11-28,Premier League,1025603,Tatsuhiro Sakamoto,8669,Coventry City,8463,Leeds United,0,DEL,1,64.0,0.0,0.0,2.0,1.0,0.0
+5795531,2026-11-28,Premier League,1030830,Jack Rudoni,8669,Coventry City,8463,Leeds United,0,MED,1,63.0,0.0,0.0,0.0,1.0,1.0
+5795531,2026-11-28,Premier League,1074750,Milan van Ewijk,8669,Coventry City,8463,Leeds United,0,DEF,1,90.0,0.0,0.0,4.0,1.0,1.0
+5795531,2026-11-28,Premier League,1092403,Melvin Bard,8463,Leeds United,8669,Coventry City,1,DEF,0,7.0,0.0,0.0,1.0,0.0,1.0
+5795531,2026-11-28,Premier League,1161885,Bobby Thomas,8669,Coventry City,8463,Leeds United,0,DEF,1,90.0,0.0,0.0,1.0,1.0,2.0
+5795531,2026-11-28,Premier League,1187213,James Trafford,8463,Leeds United,8669,Coventry City,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5795531,2026-11-28,Premier League,1187236,Carl Rushworth,8669,Coventry City,8463,Leeds United,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5795531,2026-11-28,Premier League,1250485,Tarik Muharemović,8463,Leeds United,8669,Coventry City,1,DEF,1,90.0,2.0,0.0,1.0,1.0,1.0
+5795531,2026-11-28,Premier League,1524069,Sidiki Cherif,8669,Coventry City,8463,Leeds United,0,DEL,1,63.0,1.0,0.0,0.0,0.0,0.0
+5795531,2026-11-28,Premier League,1613300,Stephen Mfuni,8669,Coventry City,8463,Leeds United,0,DEF,1,90.0,1.0,1.0,3.0,2.0,3.0
+5795532,2026-11-28,Premier League,184321,Callum Wilson,9937,Brentford,10260,Manchester United,0,DEL,1,53.0,2.0,2.0,0.0,1.0,0.0
+5795532,2026-11-28,Premier League,255610,Harry Maguire,10260,Manchester United,9937,Brentford,1,DEF,1,90.0,4.0,2.0,0.0,0.0,3.0
+5795532,2026-11-28,Premier League,362694,Luke Shaw,10260,Manchester United,9937,Brentford,1,DEF,0,45.0,0.0,0.0,1.0,0.0,0.0
+5795532,2026-11-28,Premier League,422685,Bruno Fernandes,10260,Manchester United,9937,Brentford,1,MED,1,90.0,5.0,0.0,1.0,3.0,0.0
+5795532,2026-11-28,Premier League,465960,Youri Tielemans,10260,Manchester United,9937,Brentford,1,MED,1,83.0,1.0,0.0,1.0,3.0,0.0
+5795532,2026-11-28,Premier League,552718,Kristoffer Ajer,9937,Brentford,10260,Manchester United,0,DEF,1,90.0,1.0,1.0,1.0,0.0,2.0
+5795532,2026-11-28,Premier League,650616,Mathias Jensen,9937,Brentford,10260,Manchester United,0,MED,0,20.0,0.0,0.0,0.0,0.0,1.0
+5795532,2026-11-28,Premier League,688273,Vitaly Janelt,9937,Brentford,10260,Manchester United,0,MED,1,90.0,0.0,0.0,0.0,0.0,0.0
+5795532,2026-11-28,Premier League,750032,Mason Mount,10260,Manchester United,9937,Brentford,1,MED,0,7.0,0.0,0.0,0.0,0.0,0.0
+5795532,2026-11-28,Premier League,751550,Diogo Dalot,10260,Manchester United,9937,Brentford,1,DEF,1,90.0,0.0,0.0,3.0,0.0,0.0
+5795532,2026-11-28,Premier League,776689,Caoimhín Kelleher,9937,Brentford,10260,Manchester United,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5795532,2026-11-28,Premier League,847983,Lisandro Martínez,10260,Manchester United,9937,Brentford,1,DEF,1,45.0,1.0,0.0,1.0,0.0,1.0
+5795532,2026-11-28,Premier League,863098,Matheus Cunha,10260,Manchester United,9937,Brentford,1,DEL,0,27.0,2.0,1.0,0.0,3.0,0.0
+5795532,2026-11-28,Premier League,888912,Mikkel Damsgaard,9937,Brentford,10260,Manchester United,0,MED,1,70.0,0.0,0.0,2.0,0.0,0.0
+5795532,2026-11-28,Premier League,919435,Sepp van den Berg,9937,Brentford,10260,Manchester United,0,DEF,1,90.0,0.0,0.0,2.0,1.0,1.0
+5795532,2026-11-28,Premier League,923312,Bryan Mbeumo,10260,Manchester United,9937,Brentford,1,DEL,0,45.0,2.0,0.0,1.0,0.0,0.0
+5795532,2026-11-28,Premier League,950830,Joshua Zirkzee,10260,Manchester United,9937,Brentford,1,DEL,1,63.0,2.0,1.0,0.0,0.0,3.0
+5795532,2026-11-28,Premier League,963965,Fábio Carvalho,9937,Brentford,10260,Manchester United,0,MED,0,3.0,0.0,0.0,1.0,0.0,0.0
+5795532,2026-11-28,Premier League,1010426,Keane Lewis-Potter,9937,Brentford,10260,Manchester United,0,DEF,1,90.0,2.0,0.0,1.0,0.0,1.0
+5795532,2026-11-28,Premier League,1070052,Amad Diallo,10260,Manchester United,9937,Brentford,1,DEL,1,45.0,1.0,1.0,2.0,0.0,0.0
+5795532,2026-11-28,Premier League,1083796,Kevin Schade,9937,Brentford,10260,Manchester United,0,DEL,0,37.0,2.0,1.0,0.0,1.0,2.0
+5795532,2026-11-28,Premier League,1171140,Jaidon Anthony,9937,Brentford,10260,Manchester United,0,DEL,1,87.0,3.0,0.0,0.0,0.0,1.0
+5795532,2026-11-28,Premier League,1178602,Senne Lammens,10260,Manchester United,9937,Brentford,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5795532,2026-11-28,Premier League,1185211,Mamadou Sangaré,9937,Brentford,10260,Manchester United,0,MED,1,90.0,1.0,0.0,2.0,1.0,6.0
+5795532,2026-11-28,Premier League,1250253,Dango Ouattara,9937,Brentford,10260,Manchester United,0,DEL,1,87.0,1.0,0.0,2.0,5.0,0.0
+5795532,2026-11-28,Premier League,1292810,Kobbie Mainoo,10260,Manchester United,9937,Brentford,1,MED,1,90.0,2.0,0.0,1.0,2.0,0.0
+5795532,2026-11-28,Premier League,1358581,Leny Yoro,10260,Manchester United,9937,Brentford,1,DEF,1,90.0,0.0,0.0,3.0,1.0,1.0
+5795532,2026-11-28,Premier League,1429912,Michael Kayode,9937,Brentford,10260,Manchester United,0,DEF,1,90.0,0.0,0.0,0.0,0.0,3.0
+5795532,2026-11-28,Premier League,1436260,Shea Lacey,10260,Manchester United,9937,Brentford,1,DEL,0,20.0,2.0,2.0,0.0,1.0,0.0
+5795532,2026-11-28,Premier League,1451265,Malick Diouf,9937,Brentford,10260,Manchester United,0,DEF,0,3.0,0.0,0.0,0.0,0.0,0.0
+5795532,2026-11-28,Premier League,1526560,Patrick Dorgu,10260,Manchester United,9937,Brentford,1,DEL,1,70.0,3.0,1.0,0.0,3.0,1.0
+5795530,2026-11-28,Premier League,215384,Ross Barkley,10252,Aston Villa,9902,Ipswich Town,0,MED,0,12.0,0.0,0.0,0.0,0.0,1.0
+5795530,2026-11-28,Premier League,258269,Victor Nilsson Lindelöf,10252,Aston Villa,9902,Ipswich Town,0,DEF,1,90.0,1.0,0.0,0.0,0.0,2.0
+5795530,2026-11-28,Premier League,343748,Leon Goretzka,10252,Aston Villa,9902,Ipswich Town,0,MED,0,12.0,1.0,0.0,0.0,0.0,0.0
+5795530,2026-11-28,Premier League,356406,John McGinn,10252,Aston Villa,9902,Ipswich Town,0,DEL,1,78.0,2.0,1.0,1.0,3.0,3.0
+5795530,2026-11-28,Premier League,512013,Christian Walton,9902,Ipswich Town,10252,Aston Villa,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5795530,2026-11-28,Premier League,556972,Saša Lukić,9902,Ipswich Town,10252,Aston Villa,1,MED,1,90.0,0.0,0.0,3.0,4.0,4.0
+5795530,2026-11-28,Premier League,693599,Exequiel Palacios,9902,Ipswich Town,10252,Aston Villa,1,MED,1,68.0,0.0,0.0,1.0,0.0,0.0
+5795530,2026-11-28,Premier League,696443,Issa Diop,9902,Ipswich Town,10252,Aston Villa,1,DEF,1,90.0,1.0,0.0,2.0,0.0,2.0
+5795530,2026-11-28,Premier League,729731,Matty Cash,10252,Aston Villa,9902,Ipswich Town,0,DEF,0,22.0,0.0,0.0,1.0,1.0,1.0
+5795530,2026-11-28,Premier League,789578,Dara O'Shea,9902,Ipswich Town,10252,Aston Villa,1,DEF,1,90.0,0.0,0.0,0.0,0.0,1.0
+5795530,2026-11-28,Premier League,792645,Pau Torres,10252,Aston Villa,9902,Ipswich Town,0,DEF,1,90.0,2.0,2.0,0.0,1.0,0.0
+5795530,2026-11-28,Premier League,793255,Florentino,9902,Ipswich Town,10252,Aston Villa,1,MED,0,22.0,0.0,0.0,2.0,0.0,0.0
+5795530,2026-11-28,Premier League,816325,Boubacar Kamara,10252,Aston Villa,9902,Ipswich Town,0,MED,1,90.0,2.0,0.0,3.0,1.0,2.0
+5795530,2026-11-28,Premier League,873559,Zian Flemming,9902,Ipswich Town,10252,Aston Villa,1,DEL,0,16.0,1.0,0.0,0.0,3.0,0.0
+5795530,2026-11-28,Premier League,914402,Jack Clarke,9902,Ipswich Town,10252,Aston Villa,1,DEL,1,74.0,1.0,0.0,2.0,1.0,1.0
+5795530,2026-11-28,Premier League,966021,Taylor Harwood-Bellis,10252,Aston Villa,9902,Ipswich Town,0,DEF,1,68.0,1.0,0.0,1.0,0.0,0.0
+5795530,2026-11-28,Premier League,966026,Ian Maatsen,10252,Aston Villa,9902,Ipswich Town,0,DEF,1,90.0,1.0,0.0,7.0,1.0,0.0
+5795530,2026-11-28,Premier League,980381,Leif Davis,9902,Ipswich Town,10252,Aston Villa,1,DEF,1,90.0,3.0,1.0,4.0,0.0,0.0
+5795530,2026-11-28,Premier League,1053679,Zion Suzuki,10252,Aston Villa,9902,Ipswich Town,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5795530,2026-11-28,Premier League,1073742,Julio Enciso,9902,Ipswich Town,10252,Aston Villa,1,MED,1,90.0,5.0,3.0,0.0,2.0,0.0
+5795530,2026-11-28,Premier League,1089645,Jaden Philogene-Bidace,9902,Ipswich Town,10252,Aston Villa,1,DEL,0,16.0,0.0,0.0,1.0,1.0,0.0
+5795530,2026-11-28,Premier League,1174672,João Gomes,10252,Aston Villa,9902,Ipswich Town,0,MED,1,78.0,1.0,1.0,4.0,2.0,1.0
+5795530,2026-11-28,Premier League,1197347,Nicolas Jackson,10252,Aston Villa,9902,Ipswich Town,0,DEL,1,83.0,3.0,2.0,1.0,1.0,0.0
+5795530,2026-11-28,Premier League,1265626,Abdul Fatawu,9902,Ipswich Town,10252,Aston Villa,1,DEL,1,90.0,1.0,0.0,3.0,0.0,2.0
+5795530,2026-11-28,Premier League,1320949,Emersonn,9902,Ipswich Town,10252,Aston Villa,1,DEL,1,74.0,2.0,1.0,3.0,0.0,3.0
+5795530,2026-11-28,Premier League,1343053,Abdoul Ouattara,9902,Ipswich Town,10252,Aston Villa,1,DEF,1,90.0,0.0,0.0,1.0,0.0,3.0
+5795530,2026-11-28,Premier League,1520063,Johan Manzambi,10252,Aston Villa,9902,Ipswich Town,0,MED,1,90.0,5.0,1.0,7.0,4.0,0.0
+5795530,2026-11-28,Premier League,1593857,Ibrahim Mbaye,10252,Aston Villa,9902,Ipswich Town,0,DEL,0,22.0,0.0,0.0,0.0,0.0,0.0
+5795530,2026-11-28,Premier League,1656860,Alysson Edward,10252,Aston Villa,9902,Ipswich Town,0,DEL,1,68.0,2.0,1.0,1.0,0.0,1.0
+5795530,2026-11-28,Premier League,1729841,Brian Madjo,10252,Aston Villa,9902,Ipswich Town,0,DEL,0,7.0,0.0,0.0,0.0,2.0,0.0
+5881234,2026-11-28,Bundesliga,458602,Jan Gyamerah,8232,Elversberg,8722,1. FC Köln,0,DEF,1,60.0,1.0,0.0,4.0,0.0,1.0
+5881234,2026-11-28,Bundesliga,573465,Marvin Schwäbe,8722,1. FC Köln,8232,Elversberg,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,622091,Borna Sosa,8722,1. FC Köln,8232,Elversberg,1,MED,1,90.0,0.0,0.0,5.0,1.0,1.0
+5881234,2026-11-28,Bundesliga,626890,Marius Bülter,8722,1. FC Köln,8232,Elversberg,1,DEL,1,73.0,3.0,3.0,0.0,3.0,0.0
+5881234,2026-11-28,Bundesliga,763990,Amara Condé,8232,Elversberg,8722,1. FC Köln,0,MED,0,30.0,0.0,0.0,1.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,772193,Ragnar Ache,8722,1. FC Köln,8232,Elversberg,1,DEL,0,17.0,0.0,0.0,0.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,784175,Luka Lochoshvili,8722,1. FC Köln,8232,Elversberg,1,DEF,0,12.0,0.0,0.0,0.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,930035,Linton Maina,8722,1. FC Köln,8232,Elversberg,1,MED,1,90.0,2.0,0.0,4.0,1.0,1.0
+5881234,2026-11-28,Bundesliga,936140,Sebastian Sebulonsen,8722,1. FC Köln,8232,Elversberg,1,MED,1,73.0,1.0,1.0,1.0,1.0,1.0
+5881234,2026-11-28,Bundesliga,962113,Łukasz Poręba,8232,Elversberg,8722,1. FC Köln,0,MED,1,90.0,3.0,0.0,4.0,2.0,1.0
+5881234,2026-11-28,Bundesliga,992060,Tom Krauß,8722,1. FC Köln,8232,Elversberg,1,DEF,1,78.0,0.0,0.0,2.0,2.0,1.0
+5881234,2026-11-28,Bundesliga,1000428,Ísak Jóhannesson,8722,1. FC Köln,8232,Elversberg,1,MED,0,25.0,0.0,0.0,0.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1003254,Joël Schmied,8722,1. FC Köln,8232,Elversberg,1,DEF,1,90.0,1.0,0.0,7.0,0.0,1.0
+5881234,2026-11-28,Bundesliga,1077911,Maximilian Rohr,8232,Elversberg,8722,1. FC Köln,0,DEF,1,90.0,1.0,0.0,1.0,0.0,1.0
+5881234,2026-11-28,Bundesliga,1093782,Lukas Petkov,8232,Elversberg,8722,1. FC Köln,0,DEL,1,90.0,5.0,1.0,3.0,1.0,1.0
+5881234,2026-11-28,Bundesliga,1097361,Luca Sirch,8232,Elversberg,8722,1. FC Köln,0,DEF,0,21.0,0.0,0.0,2.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1119643,Jan Thielmann,8722,1. FC Köln,8232,Elversberg,1,MED,0,17.0,0.0,0.0,0.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1245692,Lasse Günther,8232,Elversberg,8722,1. FC Köln,0,DEF,1,89.0,1.0,1.0,3.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1280560,Lukas Pinckert,8232,Elversberg,8722,1. FC Köln,0,DEF,1,90.0,0.0,0.0,4.0,0.0,1.0
+5881234,2026-11-28,Bundesliga,1281256,Frederik Schmahl,8232,Elversberg,8722,1. FC Köln,0,MED,0,21.0,0.0,0.0,0.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1285926,Nicolas Kristof,8232,Elversberg,8722,1. FC Köln,0,POR,1,90.0,0.0,0.0,1.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1288195,Cole Campbell,8232,Elversberg,8722,1. FC Köln,0,DEL,0,30.0,2.0,1.0,0.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1366338,Felix Keidel,8232,Elversberg,8722,1. FC Köln,0,MED,1,69.0,2.0,1.0,2.0,1.0,1.0
+5881234,2026-11-28,Bundesliga,1407250,Mikey Moore,8722,1. FC Köln,8232,Elversberg,1,MED,1,65.0,3.0,0.0,0.0,1.0,0.0
+5881234,2026-11-28,Bundesliga,1412933,Maurice Krattenmacher,8232,Elversberg,8722,1. FC Köln,0,DEL,1,60.0,2.0,1.0,0.0,1.0,1.0
+5881234,2026-11-28,Bundesliga,1459758,David Mokwa,8232,Elversberg,8722,1. FC Köln,0,DEL,1,90.0,5.0,0.0,0.0,0.0,2.0
+5881234,2026-11-28,Bundesliga,1463271,Jahmai Simpson-Pusey,8722,1. FC Köln,8232,Elversberg,1,DEF,1,90.0,1.0,0.0,0.0,1.0,0.0
+5881234,2026-11-28,Bundesliga,1527363,Paul Okon-Engstler,8722,1. FC Köln,8232,Elversberg,1,MED,1,90.0,1.0,0.0,3.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1603681,Francis Onyeka,8232,Elversberg,8722,1. FC Köln,0,MED,1,69.0,2.0,1.0,0.0,0.0,1.0
+5881234,2026-11-28,Bundesliga,1613676,Saïd El Mala,8722,1. FC Köln,8232,Elversberg,1,DEL,1,78.0,7.0,2.0,3.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1665352,Reigan Heskey,8722,1. FC Köln,8232,Elversberg,1,DEL,0,12.0,0.0,0.0,1.0,0.0,0.0
+5881234,2026-11-28,Bundesliga,1730149,Raif Adam,8232,Elversberg,8722,1. FC Köln,0,DEL,0,1.0,0.0,0.0,0.0,0.0,0.0
+5881236,2026-11-28,Bundesliga,406501,Daniel Heuer Fernandes,9790,Hamburger SV,9823,Bayern München,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881236,2026-11-28,Bundesliga,460632,Joshua Kimmich,9823,Bayern München,9790,Hamburger SV,0,MED,1,44.0,1.0,0.0,0.0,0.0,1.0
+5881236,2026-11-28,Bundesliga,469700,Jonathan Tah,9823,Bayern München,9790,Hamburger SV,0,DEF,1,90.0,0.0,0.0,0.0,0.0,1.0
+5881236,2026-11-28,Bundesliga,526827,Konrad Laimer,9823,Bayern München,9790,Hamburger SV,0,MED,0,35.0,0.0,0.0,0.0,2.0,0.0
+5881236,2026-11-28,Bundesliga,644459,Patson Daka,9790,Hamburger SV,9823,Bayern München,1,DEL,1,76.0,1.0,0.0,1.0,0.0,1.0
+5881236,2026-11-28,Bundesliga,763998,Bakery Jatta,9790,Hamburger SV,9823,Bayern München,1,MED,0,26.0,0.0,0.0,1.0,0.0,1.0
+5881236,2026-11-28,Bundesliga,828159,Kim Min-Jae,9823,Bayern München,9790,Hamburger SV,0,DEF,1,90.0,0.0,0.0,3.0,0.0,1.0
+5881236,2026-11-28,Bundesliga,860914,Luis Díaz,9823,Bayern München,9790,Hamburger SV,0,DEL,0,45.0,1.0,0.0,0.0,1.0,2.0
+5881236,2026-11-28,Bundesliga,885005,Terem Moffi,9790,Hamburger SV,9823,Bayern München,1,DEL,0,14.0,0.0,0.0,0.0,0.0,0.0
+5881236,2026-11-28,Bundesliga,922892,Sebastiaan Bornauw,9790,Hamburger SV,9823,Bayern München,1,DEF,1,90.0,2.0,1.0,3.0,1.0,0.0
+5881236,2026-11-28,Bundesliga,950824,Josip Stanišić,9823,Bayern München,9790,Hamburger SV,0,DEF,1,90.0,0.0,0.0,3.0,2.0,1.0
+5881236,2026-11-28,Bundesliga,1025462,Fábio Vieira,9790,Hamburger SV,9823,Bayern München,1,MED,0,26.0,0.0,0.0,1.0,0.0,0.0
+5881236,2026-11-28,Bundesliga,1034808,Sacha Boey,9823,Bayern München,9790,Hamburger SV,0,DEF,1,90.0,1.0,0.0,0.0,1.0,1.0
+5881236,2026-11-28,Bundesliga,1049679,David Møller Wolfe,9790,Hamburger SV,9823,Bayern München,1,DEF,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881236,2026-11-28,Bundesliga,1066260,Mario Vušković,9790,Hamburger SV,9823,Bayern München,1,DEF,1,90.0,1.0,1.0,1.0,1.0,2.0
+5881236,2026-11-28,Bundesliga,1133381,Albert Grønbæk,9790,Hamburger SV,9823,Bayern München,1,DEL,1,90.0,2.0,1.0,2.0,0.0,1.0
+5881236,2026-11-28,Bundesliga,1202595,Warmed Omari,9790,Hamburger SV,9823,Bayern München,1,DEF,1,90.0,0.0,0.0,2.0,0.0,1.0
+5881236,2026-11-28,Bundesliga,1285872,Jonas Urbig,9823,Bayern München,9790,Hamburger SV,0,POR,1,90.0,0.0,0.0,0.0,2.0,0.0
+5881236,2026-11-28,Bundesliga,1286183,Tom Bischof,9823,Bayern München,9790,Hamburger SV,0,MED,1,90.0,5.0,0.0,3.0,3.0,0.0
+5881236,2026-11-28,Bundesliga,1287871,Zakaria El Ouahdi,9790,Hamburger SV,9823,Bayern München,1,DEF,1,64.0,1.0,0.0,3.0,1.0,0.0
+5881236,2026-11-28,Bundesliga,1324082,Martin Adeline,9790,Hamburger SV,9823,Bayern München,1,MED,1,90.0,1.0,0.0,3.0,0.0,5.0
+5881236,2026-11-28,Bundesliga,1395447,Nathaniel Brown,9823,Bayern München,9790,Hamburger SV,0,DEF,0,3.0,0.0,0.0,0.0,0.0,0.0
+5881236,2026-11-28,Bundesliga,1473580,Aleksandar Pavlović,9823,Bayern München,9790,Hamburger SV,0,MED,1,90.0,0.0,0.0,1.0,2.0,0.0
+5881236,2026-11-28,Bundesliga,1576487,Otto Stange,9790,Hamburger SV,9823,Bayern München,1,DEL,0,25.0,0.0,0.0,0.0,2.0,3.0
+5881236,2026-11-28,Bundesliga,1644278,Alexander Røssing,9790,Hamburger SV,9823,Bayern München,1,MED,1,65.0,1.0,0.0,5.0,2.0,1.0
+5881236,2026-11-28,Bundesliga,1737700,Lennart Karl,9823,Bayern München,9790,Hamburger SV,0,DEL,1,52.0,1.0,0.0,0.0,0.0,0.0
+5881236,2026-11-28,Bundesliga,1798782,Bara Ndiaye,9823,Bayern München,9790,Hamburger SV,0,DEL,1,45.0,1.0,0.0,4.0,0.0,0.0
+5881236,2026-11-28,Bundesliga,1845066,Noah Codjo-Evora,9823,Bayern München,9790,Hamburger SV,0,DEL,1,90.0,1.0,0.0,2.0,1.0,1.0
+5881236,2026-11-28,Bundesliga,1899791,Louis Lemke,9790,Hamburger SV,9823,Bayern München,1,MED,1,64.0,0.0,0.0,2.0,1.0,0.0
+5881238,2026-11-28,Bundesliga,166733,Christopher Trimmel,8149,Union Berlin,9905,Mainz 05,0,DEF,0,14.0,0.0,0.0,0.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,186557,Frederik Rønnow,8149,Union Berlin,9905,Mainz 05,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,240537,Danny da Costa,9905,Mainz 05,8149,Union Berlin,1,DEF,0,46.0,0.0,0.0,0.0,1.0,0.0
+5881238,2026-11-28,Bundesliga,275034,Silvan Widmer,9905,Mainz 05,8149,Union Berlin,1,MED,1,78.0,2.0,0.0,1.0,0.0,1.0
+5881238,2026-11-28,Bundesliga,304354,Janik Haberer,8149,Union Berlin,9905,Mainz 05,0,DEF,1,89.0,1.0,1.0,0.0,1.0,1.0
+5881238,2026-11-28,Bundesliga,495222,Sheraldo Becker,9905,Mainz 05,8149,Union Berlin,1,DEL,1,66.0,0.0,0.0,2.0,0.0,3.0
+5881238,2026-11-28,Bundesliga,523749,Lee Jae-Sung,9905,Mainz 05,8149,Union Berlin,1,MED,0,12.0,0.0,0.0,0.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,530858,Marvin Friedrich,8149,Union Berlin,9905,Mainz 05,0,DEF,1,90.0,0.0,0.0,2.0,1.0,0.0
+5881238,2026-11-28,Bundesliga,556505,Robin Zentner,9905,Mainz 05,8149,Union Berlin,1,POR,1,90.0,0.0,0.0,0.0,1.0,0.0
+5881238,2026-11-28,Bundesliga,557325,Stefan Posch,9905,Mainz 05,8149,Union Berlin,1,DEF,1,90.0,1.0,1.0,2.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,609504,Oliver Burke,8149,Union Berlin,9905,Mainz 05,0,DEL,1,76.0,0.0,0.0,1.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,614449,Nadiem Amiri,9905,Mainz 05,8149,Union Berlin,1,MED,1,90.0,3.0,0.0,1.0,1.0,0.0
+5881238,2026-11-28,Bundesliga,658440,Tim Skarke,8149,Union Berlin,9905,Mainz 05,0,MED,0,7.0,0.0,0.0,0.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,686315,Phillip Tietz,9905,Mainz 05,8149,Union Berlin,1,DEL,0,24.0,2.0,2.0,0.0,0.0,1.0
+5881238,2026-11-28,Bundesliga,771401,Anthony Caci,9905,Mainz 05,8149,Union Berlin,1,MED,1,90.0,1.0,1.0,2.0,1.0,1.0
+5881238,2026-11-28,Bundesliga,792756,Michel Aebischer,8149,Union Berlin,9905,Mainz 05,0,MED,1,90.0,0.0,0.0,1.0,2.0,0.0
+5881238,2026-11-28,Bundesliga,836726,András Schäfer,8149,Union Berlin,9905,Mainz 05,0,MED,1,90.0,2.0,0.0,3.0,2.0,4.0
+5881238,2026-11-28,Bundesliga,852049,Kastriot Imeri,8149,Union Berlin,9905,Mainz 05,0,MED,1,76.0,1.0,1.0,2.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,860260,Derrick Köhn,8149,Union Berlin,9905,Mainz 05,0,DEF,1,90.0,2.0,1.0,3.0,0.0,1.0
+5881238,2026-11-28,Bundesliga,949673,Jeong Woo-Yeong,8149,Union Berlin,9905,Mainz 05,0,MED,1,83.0,1.0,1.0,0.0,1.0,1.0
+5881238,2026-11-28,Bundesliga,1033111,Kaishu Sano,9905,Mainz 05,8149,Union Berlin,1,MED,1,90.0,0.0,0.0,2.0,2.0,0.0
+5881238,2026-11-28,Bundesliga,1047670,Andrej Ilić,8149,Union Berlin,9905,Mainz 05,0,DEL,1,83.0,0.0,0.0,0.0,0.0,3.0
+5881238,2026-11-28,Bundesliga,1121170,Ransford Königsdörffer,9905,Mainz 05,8149,Union Berlin,1,DEL,1,78.0,2.0,0.0,0.0,1.0,3.0
+5881238,2026-11-28,Bundesliga,1175939,Paul Nebel,9905,Mainz 05,8149,Union Berlin,1,MED,0,12.0,1.0,1.0,0.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,1185568,Benedict Hollerbach,9905,Mainz 05,8149,Union Berlin,1,DEL,0,24.0,3.0,1.0,0.0,1.0,0.0
+5881238,2026-11-28,Bundesliga,1199283,Eric Martel,9905,Mainz 05,8149,Union Berlin,1,MED,1,66.0,0.0,0.0,2.0,1.0,1.0
+5881238,2026-11-28,Bundesliga,1199947,Leopold Querfeld,8149,Union Berlin,9905,Mainz 05,0,DEF,1,90.0,3.0,0.0,0.0,1.0,1.0
+5881238,2026-11-28,Bundesliga,1242198,Marin Ljubičić,8149,Union Berlin,9905,Mainz 05,0,DEL,0,1.0,0.0,0.0,0.0,0.0,0.0
+5881238,2026-11-28,Bundesliga,1362417,Fabio Gruber,9905,Mainz 05,8149,Union Berlin,1,DEF,1,90.0,2.0,0.0,1.0,2.0,0.0
+5881238,2026-11-28,Bundesliga,1403332,Aljoscha Kemlein,8149,Union Berlin,9905,Mainz 05,0,MED,0,14.0,0.0,0.0,0.0,0.0,1.0
+5881238,2026-11-28,Bundesliga,1800401,Kacper Potulski,9905,Mainz 05,8149,Union Berlin,1,DEF,1,44.0,0.0,0.0,0.0,1.0,0.0
+5881238,2026-11-28,Bundesliga,2062767,Mekhi Gray,8149,Union Berlin,9905,Mainz 05,0,DEL,0,7.0,0.0,0.0,0.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,15403,Edin Džeko,10189,Schalke 04,8460,Paderborn,0,DEL,1,75.0,3.0,1.0,0.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,287894,Loris Karius,10189,Schalke 04,8460,Paderborn,0,POR,1,90.0,0.0,0.0,1.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,419774,Sven Michel,8460,Paderborn,10189,Schalke 04,1,DEL,0,9.0,0.0,0.0,1.0,1.0,0.0
+5881239,2026-11-28,Bundesliga,469763,Kenan Karaman,10189,Schalke 04,8460,Paderborn,0,MED,1,69.0,1.0,0.0,0.0,0.0,1.0
+5881239,2026-11-28,Bundesliga,518346,Robin Gosens,10189,Schalke 04,8460,Paderborn,0,DEF,0,15.0,0.0,0.0,0.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,620026,Hwang Hee-Chan,10189,Schalke 04,8460,Paderborn,0,DEL,0,21.0,0.0,0.0,0.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,658444,Tom Baack,8460,Paderborn,10189,Schalke 04,1,MED,1,76.0,0.0,0.0,1.0,0.0,3.0
+5881239,2026-11-28,Bundesliga,706500,Steffen Tigges,8460,Paderborn,10189,Schalke 04,1,DEL,1,81.0,1.0,1.0,1.0,1.0,0.0
+5881239,2026-11-28,Bundesliga,725655,Nikola Katić,10189,Schalke 04,8460,Paderborn,0,DEF,1,90.0,0.0,0.0,2.0,1.0,0.0
+5881239,2026-11-28,Bundesliga,767790,Felix Götze,8460,Paderborn,10189,Schalke 04,1,DEF,0,14.0,1.0,1.0,0.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,784225,Raphael Obermair,8460,Paderborn,10189,Schalke 04,1,MED,1,76.0,1.0,0.0,2.0,0.0,2.0
+5881239,2026-11-28,Bundesliga,794619,Hasan Kuruçay,10189,Schalke 04,8460,Paderborn,0,DEF,1,90.0,1.0,0.0,4.0,0.0,1.0
+5881239,2026-11-28,Bundesliga,860056,Moussa Sylla,10189,Schalke 04,8460,Paderborn,0,DEL,0,21.0,0.0,0.0,1.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,861668,Dejan Ljubičić,10189,Schalke 04,8460,Paderborn,0,MED,1,90.0,0.0,0.0,0.0,1.0,1.0
+5881239,2026-11-28,Bundesliga,882163,Chukwubuike Adamu,10189,Schalke 04,8460,Paderborn,0,MED,1,69.0,1.0,1.0,0.0,1.0,2.0
+5881239,2026-11-28,Bundesliga,1040889,Junior Dina Ebimbe,10189,Schalke 04,8460,Paderborn,0,DEF,1,20.0,0.0,0.0,2.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1047664,Adil Aouchiche,10189,Schalke 04,8460,Paderborn,0,MED,1,90.0,1.0,1.0,1.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1155066,Satoshi Tanaka,10189,Schalke 04,8460,Paderborn,0,MED,0,15.0,0.0,0.0,0.0,0.0,1.0
+5881239,2026-11-28,Bundesliga,1249185,Soufian El-Faouzi,10189,Schalke 04,8460,Paderborn,0,MED,1,90.0,0.0,0.0,0.0,4.0,1.0
+5881239,2026-11-28,Bundesliga,1257826,Nahuel Noll,8460,Paderborn,10189,Schalke 04,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1276453,Gabriel Vidović,8460,Paderborn,10189,Schalke 04,1,DEL,0,31.0,3.0,2.0,0.0,1.0,0.0
+5881239,2026-11-28,Bundesliga,1321553,Stefano Marino,8460,Paderborn,10189,Schalke 04,1,MED,1,59.0,4.0,3.0,0.0,1.0,1.0
+5881239,2026-11-28,Bundesliga,1362492,Santiago Castañeda,8460,Paderborn,10189,Schalke 04,1,MED,1,90.0,0.0,0.0,1.0,1.0,1.0
+5881239,2026-11-28,Bundesliga,1415373,Tjark Scheller,8460,Paderborn,10189,Schalke 04,1,DEF,1,90.0,2.0,0.0,2.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1426060,Laurin Curda,8460,Paderborn,10189,Schalke 04,1,MED,1,90.0,3.0,1.0,0.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1515976,Mattes Hansen,8460,Paderborn,10189,Schalke 04,1,DEF,1,90.0,0.0,0.0,3.0,1.0,0.0
+5881239,2026-11-28,Bundesliga,1520469,Jano ter Horst,8460,Paderborn,10189,Schalke 04,1,DEF,1,90.0,1.0,1.0,2.0,1.0,0.0
+5881239,2026-11-28,Bundesliga,1520593,Jonah Sticker,8460,Paderborn,10189,Schalke 04,1,DEF,0,14.0,1.0,1.0,1.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1580112,Deniz Zeitler,8460,Paderborn,10189,Schalke 04,1,DEL,0,31.0,4.0,1.0,1.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1659420,Vitalie Becker,10189,Schalke 04,8460,Paderborn,0,DEF,1,75.0,0.0,0.0,0.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1688956,Ruben Müller,8460,Paderborn,10189,Schalke 04,1,MED,1,59.0,3.0,0.0,1.0,0.0,0.0
+5881239,2026-11-28,Bundesliga,1755657,Mertcan Ayhan,10189,Schalke 04,8460,Paderborn,0,DEF,0,70.0,1.0,0.0,4.0,0.0,1.0
+5881240,2026-11-28,Bundesliga,177714,Mario Götze,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,MED,1,73.0,0.0,0.0,0.0,1.0,2.0
+5881240,2026-11-28,Bundesliga,614384,Maximilian Mittelstädt,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,MED,1,90.0,1.0,1.0,5.0,1.0,2.0
+5881240,2026-11-28,Bundesliga,625175,Grischa Prömel,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,MED,1,90.0,2.0,1.0,5.0,2.0,3.0
+5881240,2026-11-28,Bundesliga,628201,Robin Koch,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,DEF,1,90.0,0.0,0.0,0.0,1.0,1.0
+5881240,2026-11-28,Bundesliga,629805,Ritsu Doan,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,MED,1,78.0,2.0,1.0,0.0,3.0,0.0
+5881240,2026-11-28,Bundesliga,661519,Deniz Undav,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,DEL,1,85.0,4.0,1.0,2.0,1.0,0.0
+5881240,2026-11-28,Bundesliga,684983,Atakan Karazor,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,MED,1,67.0,0.0,0.0,0.0,0.0,2.0
+5881240,2026-11-28,Bundesliga,840241,Ermedin Demirović,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,DEL,1,85.0,2.0,1.0,0.0,0.0,1.0
+5881240,2026-11-28,Bundesliga,867080,Jeff Chabot,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,DEF,1,90.0,1.0,0.0,4.0,2.0,3.0
+5881240,2026-11-28,Bundesliga,869298,Nikolas Nartey,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,MED,1,57.0,1.0,0.0,2.0,1.0,0.0
+5881240,2026-11-28,Bundesliga,892679,Chris Führich,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,MED,0,23.0,0.0,0.0,1.0,0.0,0.0
+5881240,2026-11-28,Bundesliga,947901,Jonathan Burkardt,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,DEL,1,90.0,4.0,3.0,2.0,1.0,2.0
+5881240,2026-11-28,Bundesliga,1071186,Angelo Stiller,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,MED,0,33.0,0.0,0.0,0.0,1.0,0.0
+5881240,2026-11-28,Bundesliga,1073941,Lilian Brassier,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,DEF,1,90.0,1.0,0.0,0.0,1.0,0.0
+5881240,2026-11-28,Bundesliga,1074968,Jamie Leweling,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,MED,1,90.0,5.0,0.0,3.0,1.0,0.0
+5881240,2026-11-28,Bundesliga,1125187,Ramon Hendriks,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,DEF,1,67.0,0.0,0.0,2.0,0.0,0.0
+5881240,2026-11-28,Bundesliga,1126768,Raphael Onyedika,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,MED,1,90.0,0.0,0.0,4.0,1.0,2.0
+5881240,2026-11-28,Bundesliga,1164506,Tiago Tomás,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,DEL,0,5.0,0.0,0.0,2.0,0.0,1.0
+5881240,2026-11-28,Bundesliga,1175708,Ansgar Knauff,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,DEF,1,90.0,3.0,1.0,6.0,1.0,0.0
+5881240,2026-11-28,Bundesliga,1270002,Luca Jaquez,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,DEF,1,90.0,1.0,1.0,1.0,0.0,1.0
+5881240,2026-11-28,Bundesliga,1281100,Noah Atubolu,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881240,2026-11-28,Bundesliga,1340895,Bilal El Khannouss,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,MED,0,23.0,2.0,0.0,0.0,0.0,0.0
+5881240,2026-11-28,Bundesliga,1345875,Farès Chaïbi,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,MED,1,90.0,5.0,1.0,0.0,0.0,0.0
+5881240,2026-11-28,Bundesliga,1366602,Dženan Pejčinović,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,DEL,0,5.0,0.0,0.0,1.0,0.0,0.0
+5881240,2026-11-28,Bundesliga,1421821,Elias Baum,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,DEF,1,90.0,1.0,0.0,2.0,0.0,1.0
+5881240,2026-11-28,Bundesliga,1447050,Younes Ebnoutalib,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,DEL,1,78.0,3.0,1.0,0.0,2.0,1.0
+5881240,2026-11-28,Bundesliga,1478098,Dennis Seimen,10269,VfB Stuttgart,9810,Eintracht Frankfurt,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881240,2026-11-28,Bundesliga,1596359,Noël Aséko,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,MED,0,17.0,0.0,0.0,1.0,0.0,0.0
+5881240,2026-11-28,Bundesliga,1680173,Ayoube Amaimouni-Echghouyab,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,DEL,0,12.0,1.0,0.0,1.0,2.0,0.0
+5881240,2026-11-28,Bundesliga,1844912,Niko Iličević,9810,Eintracht Frankfurt,10269,VfB Stuttgart,0,MED,0,12.0,0.0,0.0,0.0,0.0,0.0
+5749763,2026-11-28,Serie A,746829,Giacomo Calò,9891,Frosinone,10167,Parma,1,MED,1,78.0,4.0,0.0,1.0,2.0,0.0
+5749763,2026-11-28,Serie A,749488,Romano Schmid,9891,Frosinone,10167,Parma,1,MED,1,90.0,2.0,2.0,1.0,0.0,3.0
+5749763,2026-11-28,Serie A,822589,Pontus Almqvist,10167,Parma,9891,Frosinone,0,MED,0,31.0,0.0,0.0,2.0,2.0,0.0
+5749763,2026-11-28,Serie A,845994,Hans Nicolussi Caviglia,10167,Parma,9891,Frosinone,0,MED,1,60.0,2.0,0.0,1.0,2.0,1.0
+5749763,2026-11-28,Serie A,850295,Alessio Zerbin,9891,Frosinone,10167,Parma,1,MED,0,16.0,0.0,0.0,1.0,0.0,0.0
+5749763,2026-11-28,Serie A,935380,Enrico Del Prato,10167,Parma,9891,Frosinone,0,DEF,1,90.0,0.0,0.0,2.0,2.0,0.0
+5749763,2026-11-28,Serie A,951714,Adrián Bernabé,10167,Parma,9891,Frosinone,0,MED,0,30.0,1.0,1.0,0.0,1.0,0.0
+5749763,2026-11-28,Serie A,992025,Aleksa Terzić,9891,Frosinone,10167,Parma,1,DEF,0,11.0,0.0,0.0,0.0,0.0,1.0
+5749763,2026-11-28,Serie A,1024946,Tomás Bobček,9891,Frosinone,10167,Parma,1,DEL,1,82.0,6.0,4.0,0.0,0.0,4.0
+5749763,2026-11-28,Serie A,1053676,Abdoulaye Ndiaye,10167,Parma,9891,Frosinone,0,DEF,1,90.0,1.0,1.0,4.0,3.0,0.0
+5749763,2026-11-28,Serie A,1054114,El Bilal Touré,10167,Parma,9891,Frosinone,0,DEL,1,90.0,2.0,0.0,1.0,1.0,0.0
+5749763,2026-11-28,Serie A,1117058,Ilario Monterisi,9891,Frosinone,10167,Parma,1,DEF,1,45.0,1.0,0.0,1.0,1.0,1.0
+5749763,2026-11-28,Serie A,1189223,Patrizio Masini,9891,Frosinone,10167,Parma,1,MED,1,90.0,2.0,1.0,3.0,0.0,2.0
+5749763,2026-11-28,Serie A,1190371,Matija Frigan,10167,Parma,9891,Frosinone,0,DEL,0,19.0,2.0,1.0,0.0,1.0,0.0
+5749763,2026-11-28,Serie A,1199360,Franco Carboni,10167,Parma,9891,Frosinone,0,DEF,1,59.0,1.0,0.0,2.0,0.0,0.0
+5749763,2026-11-28,Serie A,1235421,Anthony Oyono,9891,Frosinone,10167,Parma,1,DEF,1,90.0,3.0,1.0,7.0,1.0,0.0
+5749763,2026-11-28,Serie A,1239749,Mandela Keita,10167,Parma,9891,Frosinone,0,MED,1,90.0,3.0,0.0,5.0,1.0,0.0
+5749763,2026-11-28,Serie A,1276505,Giovanni Fabbian,10167,Parma,9891,Frosinone,0,MED,1,59.0,0.0,0.0,0.0,2.0,2.0
+5749763,2026-11-28,Serie A,1289655,Lorenzo Palmisani,9891,Frosinone,10167,Parma,1,POR,1,90.0,0.0,0.0,0.0,2.0,0.0
+5749763,2026-11-28,Serie A,1327513,Giorgio Cittadini,9891,Frosinone,10167,Parma,1,?,0,45.0,0.0,0.0,3.0,0.0,3.0
+5749763,2026-11-28,Serie A,1342748,Giorgi Kvernadze,9891,Frosinone,10167,Parma,1,DEL,1,74.0,1.0,1.0,2.0,1.0,1.0
+5749763,2026-11-28,Serie A,1354177,Benjamín Cremaschi,10167,Parma,9891,Frosinone,0,MED,1,71.0,0.0,0.0,3.0,1.0,0.0
+5749763,2026-11-28,Serie A,1396091,Gabriele Bracaglia,9891,Frosinone,10167,Parma,1,DEF,1,79.0,0.0,0.0,2.0,0.0,1.0
+5749763,2026-11-28,Serie A,1415326,Gabriele Calvani,9891,Frosinone,10167,Parma,1,DEF,1,90.0,1.0,0.0,0.0,0.0,1.0
+5749763,2026-11-28,Serie A,1445163,Seydou Fini,9891,Frosinone,10167,Parma,1,DEL,0,8.0,0.0,0.0,0.0,0.0,1.0
+5749763,2026-11-28,Serie A,1460253,Nesta Elphege,10167,Parma,9891,Frosinone,0,DEL,1,90.0,2.0,1.0,1.0,2.0,4.0
+5749763,2026-11-28,Serie A,1519035,Giovanni Daffara,10167,Parma,9891,Frosinone,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5749763,2026-11-28,Serie A,1520184,Mariano Troilo,10167,Parma,9891,Frosinone,0,DEF,1,90.0,0.0,0.0,2.0,0.0,0.0
+5749763,2026-11-28,Serie A,1523327,Farès Ghedjemis,9891,Frosinone,10167,Parma,1,DEL,1,90.0,2.0,1.0,0.0,0.0,0.0
+5749763,2026-11-28,Serie A,1670272,Matteo Cichella,9891,Frosinone,10167,Parma,1,MED,0,12.0,0.0,0.0,1.0,0.0,1.0
+5749763,2026-11-28,Serie A,1693531,Sascha Britschgi,10167,Parma,9891,Frosinone,0,MED,0,31.0,0.0,0.0,0.0,0.0,0.0
+5749767,2026-11-28,Serie A,116555,Duván Zapata,9804,Torino,8543,Lazio,1,DEL,0,32.0,0.0,0.0,0.0,1.0,0.0
+5749767,2026-11-28,Serie A,469615,Giovanni Simeone,9804,Torino,8543,Lazio,1,DEL,1,58.0,3.0,3.0,0.0,0.0,2.0
+5749767,2026-11-28,Serie A,541555,Mattia Zaccagni,8543,Lazio,9804,Torino,0,DEL,1,70.0,2.0,0.0,3.0,3.0,0.0
+5749767,2026-11-28,Serie A,557677,Nikola Vlašić,9804,Torino,8543,Lazio,1,MED,1,58.0,1.0,1.0,1.0,1.0,0.0
+5749767,2026-11-28,Serie A,577911,Rolando Mandragora,9804,Torino,8543,Lazio,1,MED,1,80.0,1.0,0.0,1.0,2.0,2.0
+5749767,2026-11-28,Serie A,599353,Ché Adams,9804,Torino,8543,Lazio,1,DEL,1,80.0,3.0,2.0,0.0,1.0,0.0
+5749767,2026-11-28,Serie A,629594,Alfonso Pedraza,8543,Lazio,9804,Torino,0,DEF,1,90.0,2.0,1.0,1.0,1.0,0.0
+5749767,2026-11-28,Serie A,637656,Lucas Perri,9804,Torino,8543,Lazio,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5749767,2026-11-28,Serie A,662205,Manuel Lazzari,8543,Lazio,9804,Torino,0,DEF,0,8.0,0.0,0.0,0.0,0.0,1.0
+5749767,2026-11-28,Serie A,665188,Albert Guðmundsson,8543,Lazio,9804,Torino,0,DEL,0,20.0,1.0,0.0,0.0,0.0,0.0
+5749767,2026-11-28,Serie A,724196,Danilho Doekhi,8543,Lazio,9804,Torino,0,DEF,1,90.0,0.0,0.0,3.0,0.0,2.0
+5749767,2026-11-28,Serie A,750030,Andrea Pinamonti,8543,Lazio,9804,Torino,0,DEL,0,20.0,2.0,0.0,0.0,0.0,0.0
+5749767,2026-11-28,Serie A,815431,Davide Frattesi,8543,Lazio,9804,Torino,0,MED,1,90.0,5.0,1.0,4.0,1.0,2.0
+5749767,2026-11-28,Serie A,817844,Pietro Pellegri,9804,Torino,8543,Lazio,1,DEL,0,10.0,0.0,0.0,0.0,1.0,0.0
+5749767,2026-11-28,Serie A,915156,Christos Mandas,8543,Lazio,9804,Torino,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5749767,2026-11-28,Serie A,941953,Saúl Coco,9804,Torino,8543,Lazio,1,DEF,1,90.0,0.0,0.0,0.0,1.0,1.0
+5749767,2026-11-28,Serie A,1014980,Daniel Bragança,9804,Torino,8543,Lazio,1,MED,0,10.0,0.0,0.0,3.0,0.0,0.0
+5749767,2026-11-28,Serie A,1016093,Gustav Isaksen,8543,Lazio,9804,Torino,0,DEL,1,82.0,2.0,1.0,0.0,3.0,1.0
+5749767,2026-11-28,Serie A,1020963,Nicolò Rovella,8543,Lazio,9804,Torino,0,MED,0,14.0,1.0,0.0,0.0,1.0,1.0
+5749767,2026-11-28,Serie A,1091907,Fisayo Dele-Bashiru,8543,Lazio,9804,Torino,0,MED,1,76.0,2.0,0.0,1.0,0.0,0.0
+5749767,2026-11-28,Serie A,1110045,Gaetano Oristanio,9804,Torino,8543,Lazio,1,DEL,0,32.0,1.0,0.0,0.0,2.0,1.0
+5749767,2026-11-28,Serie A,1112684,Nathan Patterson,9804,Torino,8543,Lazio,1,DEF,1,90.0,0.0,0.0,0.0,0.0,2.0
+5749767,2026-11-28,Serie A,1146500,Matteo Cancellieri,8543,Lazio,9804,Torino,0,DEL,0,8.0,0.0,0.0,1.0,0.0,0.0
+5749767,2026-11-28,Serie A,1282285,Tijjani Noslin,8543,Lazio,9804,Torino,0,DEL,1,70.0,1.0,0.0,0.0,0.0,0.0
+5749767,2026-11-28,Serie A,1307957,Romano Floriani,8543,Lazio,9804,Torino,0,DEF,1,82.0,0.0,0.0,0.0,2.0,1.0
+5749767,2026-11-28,Serie A,1333331,Oliver Provstgaard,8543,Lazio,9804,Torino,0,DEF,1,90.0,2.0,1.0,1.0,0.0,2.0
+5749767,2026-11-28,Serie A,1339372,Cesare Casadei,9804,Torino,8543,Lazio,1,MED,1,90.0,1.0,0.0,3.0,0.0,1.0
+5749767,2026-11-28,Serie A,1388071,Reda Belahyane,8543,Lazio,9804,Torino,0,MED,1,90.0,0.0,0.0,2.0,0.0,1.0
+5749767,2026-11-28,Serie A,1421505,Gvidas Gineitis,9804,Torino,8543,Lazio,1,MED,1,90.0,0.0,0.0,4.0,1.0,1.0
+5749767,2026-11-28,Serie A,1529222,Pietro Comuzzo,9804,Torino,8543,Lazio,1,DEF,1,90.0,1.0,0.0,2.0,0.0,1.0
+5749767,2026-11-28,Serie A,1642351,Niccolò Fortini,9804,Torino,8543,Lazio,1,MED,0,16.0,0.0,0.0,1.0,1.0,0.0
+5749767,2026-11-28,Serie A,1746591,Alessio Cacciamani,9804,Torino,8543,Lazio,1,MED,1,74.0,1.0,1.0,0.0,0.0,2.0
+5749764,2026-11-28,Serie A,263653,John Stones,8636,Internazionale,10233,Genoa,1,DEF,0,31.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,362212,Piotr Zieliński,8636,Internazionale,10233,Genoa,1,MED,0,32.0,2.0,0.0,0.0,0.0,1.0
+5749764,2026-11-28,Serie A,364822,Ivan Provedel,8636,Internazionale,10233,Genoa,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,521318,Manuel Akanji,8636,Internazionale,10233,Genoa,1,DEF,1,90.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,541820,Nicolò Barella,8636,Internazionale,10233,Genoa,1,MED,1,58.0,1.0,0.0,1.0,1.0,1.0
+5749764,2026-11-28,Serie A,586474,Kingsley Ehizibue,10233,Genoa,8636,Inter,0,MED,1,90.0,0.0,0.0,2.0,0.0,0.0
+5749764,2026-11-28,Serie A,605224,Federico Dimarco,8636,Internazionale,10233,Genoa,1,MED,1,83.0,1.0,0.0,1.0,0.0,0.0
+5749764,2026-11-28,Serie A,621562,Marcus Thuram,8636,Internazionale,10233,Genoa,1,DEL,1,83.0,4.0,2.0,0.0,1.0,0.0
+5749764,2026-11-28,Serie A,690230,Lautaro Martínez,8636,Internazionale,10233,Genoa,1,DEL,1,59.0,2.0,1.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,721533,Justin Bijlow,10233,Genoa,8636,Inter,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,875672,Hamed Traorè,10233,Genoa,8636,Inter,0,MED,1,56.0,0.0,0.0,3.0,1.0,0.0
+5749764,2026-11-28,Serie A,889535,Yann Aurel Bisseck,8636,Internazionale,10233,Genoa,1,DEF,1,90.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,914103,Johan Vásquez,10233,Genoa,8636,Inter,0,DEF,1,90.0,1.0,0.0,3.0,0.0,1.0
+5749764,2026-11-28,Serie A,921543,Morten Frendrup,10233,Genoa,8636,Inter,0,MED,0,34.0,0.0,0.0,2.0,0.0,0.0
+5749764,2026-11-28,Serie A,933768,Curtis Jones,8636,Internazionale,10233,Genoa,1,MED,1,90.0,0.0,0.0,3.0,1.0,0.0
+5749764,2026-11-28,Serie A,936603,Milutin Osmajić,10233,Genoa,8636,Inter,0,DEL,1,66.0,2.0,2.0,0.0,0.0,1.0
+5749764,2026-11-28,Serie A,940829,Carlos Augusto,8636,Internazionale,10233,Genoa,1,DEF,1,59.0,2.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,942193,Mikael Egill Ellertsson,10233,Genoa,8636,Inter,0,MED,1,82.0,2.0,0.0,0.0,2.0,0.0
+5749764,2026-11-28,Serie A,1003368,Junior Messias,10233,Genoa,8636,Inter,0,MED,1,56.0,2.0,0.0,1.0,1.0,1.0
+5749764,2026-11-28,Serie A,1114635,Luis Henrique,8636,Internazionale,10233,Genoa,1,MED,0,7.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,1184458,Mario Mitaj,10233,Genoa,8636,Inter,0,DEF,1,66.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,1215057,Vítinha,10233,Genoa,8636,Inter,0,DEL,0,34.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,1231904,Elias Havel,10233,Genoa,8636,Inter,0,DEL,0,8.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,1254297,Andy Diouf,8636,Internazionale,10233,Genoa,1,MED,1,90.0,1.0,0.0,1.0,0.0,1.0
+5749764,2026-11-28,Serie A,1367618,Francesco Pio Esposito,8636,Internazionale,10233,Genoa,1,DEL,0,31.0,1.0,0.0,0.0,1.0,0.0
+5749764,2026-11-28,Serie A,1382000,Petar Sučić,8636,Internazionale,10233,Genoa,1,MED,1,90.0,1.0,1.0,1.0,0.0,1.0
+5749764,2026-11-28,Serie A,1404077,Sebastian Otoa,10233,Genoa,8636,Inter,0,DEF,1,90.0,0.0,0.0,1.0,1.0,1.0
+5749764,2026-11-28,Serie A,1436436,Alessandro Marcandalli,10233,Genoa,8636,Inter,0,DEF,1,90.0,1.0,0.0,1.0,1.0,1.0
+5749764,2026-11-28,Serie A,1677025,Franz-Ethan Meichtry,10233,Genoa,8636,Inter,0,MED,0,24.0,1.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,1682320,Matteo Lavelli,8636,Internazionale,10233,Genoa,1,DEL,0,7.0,0.0,0.0,0.0,0.0,2.0
+5749764,2026-11-28,Serie A,1707510,Lorenzo Venturino,10233,Genoa,8636,Inter,0,DEL,0,24.0,0.0,0.0,0.0,0.0,0.0
+5749764,2026-11-28,Serie A,1902062,Samuel Wiafe,10233,Genoa,8636,Inter,0,MED,1,90.0,2.0,1.0,1.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,167035,Anthony Lopes,8121,Angers,8588,Lens,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,254308,Florian Thauvin,8588,Lens,8121,Angers,0,MED,1,90.0,2.0,1.0,0.0,0.0,1.0
+5803000,2026-11-28,Ligue 1,492116,Jordan Lefort,8121,Angers,8588,Lens,1,DEF,1,90.0,0.0,0.0,5.0,0.0,1.0
+5803000,2026-11-28,Ligue 1,505059,Branco van den Boomen,8121,Angers,8588,Lens,1,MED,1,82.0,3.0,1.0,3.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,561869,Haris Belkebla,8121,Angers,8588,Lens,1,MED,1,90.0,0.0,0.0,0.0,1.0,1.0
+5803000,2026-11-28,Ligue 1,612699,Florian Sotoca,8588,Lens,8121,Angers,0,DEL,0,28.0,0.0,0.0,0.0,0.0,2.0
+5803000,2026-11-28,Ligue 1,634110,Carlens Arcus,8121,Angers,8588,Lens,1,DEF,0,7.0,0.0,0.0,0.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,660326,Matthieu Udol,8588,Lens,8121,Angers,0,MED,1,90.0,1.0,0.0,3.0,2.0,1.0
+5803000,2026-11-28,Ligue 1,688830,Amadou Haidara,8588,Lens,8121,Angers,0,MED,1,84.0,2.0,0.0,2.0,1.0,1.0
+5803000,2026-11-28,Ligue 1,861445,Michaël Cuisance,8588,Lens,8121,Angers,0,MED,1,62.0,0.0,0.0,1.0,0.0,1.0
+5803000,2026-11-28,Ligue 1,955214,Jean-Clair Todibo,8588,Lens,8121,Angers,0,DEF,1,74.0,0.0,0.0,2.0,1.0,1.0
+5803000,2026-11-28,Ligue 1,1002617,Saud Abdulhamid,8588,Lens,8121,Angers,0,MED,1,90.0,0.0,0.0,1.0,0.0,1.0
+5803000,2026-11-28,Ligue 1,1011026,Jim Allevinah,8121,Angers,8588,Lens,1,DEL,0,1.0,0.0,0.0,0.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,1123505,Amine El Ouazzani,8121,Angers,8588,Lens,1,DEL,1,82.0,3.0,2.0,1.0,4.0,2.0
+5803000,2026-11-28,Ligue 1,1178325,Ousmane Camara,8121,Angers,8588,Lens,1,DEF,1,90.0,0.0,0.0,0.0,1.0,1.0
+5803000,2026-11-28,Ligue 1,1189856,Abdallah Sima,8588,Lens,8121,Angers,0,DEL,1,84.0,8.0,5.0,0.0,1.0,1.0
+5803000,2026-11-28,Ligue 1,1191194,Jhoanner Chávez,8588,Lens,8121,Angers,0,DEF,1,90.0,1.0,0.0,1.0,0.0,3.0
+5803000,2026-11-28,Ligue 1,1242587,Amine Sbaï,8121,Angers,8588,Lens,1,DEL,0,17.0,0.0,0.0,1.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,1276626,Samson Baidoo,8588,Lens,8121,Angers,0,DEF,1,90.0,1.0,1.0,1.0,0.0,1.0
+5803000,2026-11-28,Ligue 1,1288907,Yacine Titraoui,8588,Lens,8121,Angers,0,MED,0,28.0,0.0,0.0,1.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,1329255,Louis Mouton,8121,Angers,8588,Lens,1,MED,0,8.0,0.0,0.0,1.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,1347791,Yassin Belkhdim,8121,Angers,8588,Lens,1,MED,1,90.0,0.0,0.0,2.0,2.0,1.0
+5803000,2026-11-28,Ligue 1,1390336,Robin Risser,8588,Lens,8121,Angers,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,1406419,Franjo Ivanović,8588,Lens,8121,Angers,0,DEL,0,6.0,0.0,0.0,0.0,2.0,1.0
+5803000,2026-11-28,Ligue 1,1406645,Ismaëlo Ganiou,8588,Lens,8121,Angers,0,DEF,0,16.0,0.0,0.0,1.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,1428420,Emmanuel Biumla,8121,Angers,8588,Lens,1,DEF,1,73.0,1.0,0.0,0.0,3.0,1.0
+5803000,2026-11-28,Ligue 1,1431818,Lilian Rao-Lisoa,8121,Angers,8588,Lens,1,DEF,1,90.0,0.0,0.0,2.0,1.0,2.0
+5803000,2026-11-28,Ligue 1,1610106,Joseph Kalulu,8121,Angers,8588,Lens,1,DEF,1,83.0,0.0,0.0,3.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,1634789,Andrija Bulatović,8588,Lens,8121,Angers,0,MED,0,6.0,1.0,0.0,1.0,0.0,0.0
+5803000,2026-11-28,Ligue 1,1748405,Prosper Peter,8121,Angers,8588,Lens,1,DEL,1,89.0,4.0,1.0,1.0,1.0,0.0
+5803000,2026-11-28,Ligue 1,1832893,Harouna Djibirin,8121,Angers,8588,Lens,1,DEL,0,8.0,0.0,0.0,0.0,0.0,1.0
+5803000,2026-11-28,Ligue 1,1980586,Mezian Mesloub,8588,Lens,8121,Angers,0,MED,1,62.0,6.0,1.0,1.0,3.0,0.0
+5803003,2026-11-28,Ligue 1,437329,Mbwana Samatta,9746,Le Havre,9848,Strasbourg,1,MED,1,49.0,1.0,0.0,1.0,1.0,3.0
+5803003,2026-11-28,Ligue 1,791805,Josh Maja,9746,Le Havre,9848,Strasbourg,1,DEL,1,69.0,1.0,1.0,0.0,2.0,0.0
+5803003,2026-11-28,Ligue 1,792653,Ahmed Touba,9746,Le Havre,9848,Strasbourg,1,DEF,1,90.0,0.0,0.0,1.0,1.0,2.0
+5803003,2026-11-28,Ligue 1,841705,Arnaud Bodart,9746,Le Havre,9848,Strasbourg,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,857120,Ayumu Seko,9746,Le Havre,9848,Strasbourg,1,DEF,1,90.0,2.0,0.0,0.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1071179,Giovanni Reyna,9848,Strasbourg,9746,Le Havre,0,MED,0,24.0,0.0,0.0,2.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1072117,Kaito Mizuta,9746,Le Havre,9848,Strasbourg,1,DEL,1,90.0,3.0,0.0,1.0,1.0,1.0
+5803003,2026-11-28,Ligue 1,1073905,Rassoul Ndiaye,9746,Le Havre,9848,Strasbourg,1,MED,0,21.0,1.0,0.0,4.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1156569,Sebastian Nanasi,9848,Strasbourg,9746,Le Havre,0,MED,1,66.0,6.0,4.0,1.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1178332,Ismaël Doukouré,9848,Strasbourg,9746,Le Havre,0,DEF,1,34.0,0.0,0.0,0.0,0.0,1.0
+5803003,2026-11-28,Ligue 1,1200984,Filip Jörgensen,9848,Strasbourg,9746,Le Havre,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1255860,Amir Richardson,9746,Le Havre,9848,Strasbourg,1,MED,1,69.0,0.0,0.0,6.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1302715,Martial Godo,9848,Strasbourg,9746,Le Havre,0,DEL,1,79.0,3.0,1.0,0.0,1.0,1.0
+5803003,2026-11-28,Ligue 1,1305787,Elias Jelert,9746,Le Havre,9848,Strasbourg,1,DEF,1,69.0,0.0,0.0,1.0,1.0,1.0
+5803003,2026-11-28,Ligue 1,1336846,Mateo Del Blanco,9848,Strasbourg,9746,Le Havre,0,DEF,1,90.0,3.0,0.0,4.0,2.0,1.0
+5803003,2026-11-28,Ligue 1,1362622,Junior Mwanga,9746,Le Havre,9848,Strasbourg,1,MED,1,86.0,0.0,0.0,2.0,0.0,1.0
+5803003,2026-11-28,Ligue 1,1417802,Pape Demba Diop,9848,Strasbourg,9746,Le Havre,0,MED,1,90.0,5.0,4.0,1.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1418073,Samuel Amo-Ameyaw,9848,Strasbourg,9746,Le Havre,0,DEL,0,11.0,2.0,2.0,0.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1436942,Lucas Høgsberg,9848,Strasbourg,9746,Le Havre,0,DEF,1,90.0,0.0,0.0,3.0,2.0,2.0
+5803003,2026-11-28,Ligue 1,1482294,Conrad Harder,9848,Strasbourg,9746,Le Havre,0,DEL,1,66.0,4.0,2.0,0.0,2.0,1.0
+5803003,2026-11-28,Ligue 1,1586559,Rayan Fofana,9746,Le Havre,9848,Strasbourg,1,DEL,0,21.0,1.0,0.0,0.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1598170,Samir El Mourabet,9848,Strasbourg,9746,Le Havre,0,MED,1,90.0,2.0,1.0,2.0,1.0,2.0
+5803003,2026-11-28,Ligue 1,1603755,Gessime Yassine,9848,Strasbourg,9746,Le Havre,0,DEL,1,79.0,1.0,0.0,0.0,3.0,0.0
+5803003,2026-11-28,Ligue 1,1643851,Karim Coulibaly,9848,Strasbourg,9746,Le Havre,0,DEF,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1667648,Guy Zohouri,9746,Le Havre,9848,Strasbourg,1,MED,0,4.0,0.0,0.0,1.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1677224,Jacobo Ortega,9848,Strasbourg,9746,Le Havre,0,DEL,0,24.0,0.0,0.0,0.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1701117,Diogo Sousa,9848,Strasbourg,9746,Le Havre,0,MED,0,11.0,0.0,0.0,1.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1714197,Sota Nakamura,9746,Le Havre,9848,Strasbourg,1,DEL,0,21.0,1.0,1.0,3.0,0.0,0.0
+5803003,2026-11-28,Ligue 1,1787357,Lamine N'Diaye,9746,Le Havre,9848,Strasbourg,1,DEF,0,21.0,0.0,0.0,1.0,0.0,1.0
+5803003,2026-11-28,Ligue 1,1900030,Tyrese Noubissie,9848,Strasbourg,9746,Le Havre,0,MED,0,56.0,0.0,0.0,2.0,1.0,2.0
+5803003,2026-11-28,Ligue 1,2156004,Djibril Ouziad,9746,Le Havre,9848,Strasbourg,1,DEF,1,90.0,0.0,0.0,1.0,3.0,1.0
+5803003,2026-11-28,Ligue 1,2221625,Hakim Dongopandji,9746,Le Havre,9848,Strasbourg,1,MED,1,69.0,0.0,0.0,2.0,1.0,2.0
+5803004,2026-11-28,Ligue 1,46469,Olivier Giroud,8639,Lille,8682,Le Mans,0,DEL,0,8.0,1.0,0.0,0.0,0.0,0.0
+5803004,2026-11-28,Ligue 1,148830,Benjamin André,8639,Lille,8682,Le Mans,0,MED,1,71.0,0.0,0.0,2.0,2.0,1.0
+5803004,2026-11-28,Ligue 1,500520,Nabil Bentaleb,8639,Lille,8682,Le Mans,0,MED,1,90.0,0.0,0.0,0.0,1.0,1.0
+5803004,2026-11-28,Ligue 1,622137,Calvin Verdonk,8639,Lille,8682,Le Mans,0,DEF,0,19.0,0.0,0.0,2.0,0.0,1.0
+5803004,2026-11-28,Ligue 1,660565,Samuel Yohou,8682,Le Mans,8639,Lille,1,DEF,1,90.0,0.0,0.0,0.0,0.0,1.0
+5803004,2026-11-28,Ligue 1,717270,Antoine Rabillard,8682,Le Mans,8639,Lille,1,DEL,0,19.0,1.0,1.0,0.0,0.0,0.0
+5803004,2026-11-28,Ligue 1,722531,Nicolas Kocik,8682,Le Mans,8639,Lille,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803004,2026-11-28,Ligue 1,725256,Dame Gueye,8682,Le Mans,8639,Lille,1,DEL,1,62.0,3.0,0.0,1.0,0.0,2.0
+5803004,2026-11-28,Ligue 1,807955,Louis Mafouta,8682,Le Mans,8639,Lille,1,DEL,1,82.0,2.0,1.0,1.0,2.0,1.0
+5803004,2026-11-28,Ligue 1,815465,Romain Perraud,8639,Lille,8682,Le Mans,0,DEF,1,71.0,0.0,0.0,1.0,2.0,0.0
+5803004,2026-11-28,Ligue 1,815912,Berke Özer,8639,Lille,8682,Le Mans,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803004,2026-11-28,Ligue 1,874319,Lucas Buadés,8682,Le Mans,8639,Lille,1,MED,1,90.0,2.0,0.0,2.0,2.0,3.0
+5803004,2026-11-28,Ligue 1,942393,Ayase Ueda,8639,Lille,8682,Le Mans,0,DEL,1,90.0,2.0,1.0,0.0,1.0,1.0
+5803004,2026-11-28,Ligue 1,1039807,Alexandre Lauray,8682,Le Mans,8639,Lille,1,MED,0,8.0,0.0,0.0,0.0,0.0,0.0
+5803004,2026-11-28,Ligue 1,1044470,Hákon Arnar Haraldsson,8639,Lille,8682,Le Mans,0,MED,1,82.0,0.0,0.0,0.0,0.0,0.0
+5803004,2026-11-28,Ligue 1,1070404,Maurits Kjærgaard,8639,Lille,8682,Le Mans,0,MED,0,8.0,0.0,0.0,2.0,0.0,0.0
+5803004,2026-11-28,Ligue 1,1079539,Dilane Bakwa,8639,Lille,8682,Le Mans,0,DEL,0,28.0,2.0,1.0,0.0,2.0,2.0
+5803004,2026-11-28,Ligue 1,1202891,Raúl Torrente,8682,Le Mans,8639,Lille,1,DEF,0,28.0,0.0,0.0,1.0,1.0,0.0
+5803004,2026-11-28,Ligue 1,1244864,Jean Vercruysse,8682,Le Mans,8639,Lille,1,MED,1,71.0,1.0,0.0,1.0,1.0,1.0
+5803004,2026-11-28,Ligue 1,1252070,Nathan Ngoy,8639,Lille,8682,Le Mans,0,DEF,1,90.0,1.0,1.0,2.0,1.0,1.0
+5803004,2026-11-28,Ligue 1,1311670,Harold Voyer,8682,Le Mans,8639,Lille,1,DEF,1,62.0,1.0,0.0,2.0,1.0,1.0
+5803004,2026-11-28,Ligue 1,1317318,Lucas Calodat,8682,Le Mans,8639,Lille,1,MED,1,90.0,2.0,1.0,2.0,2.0,0.0
+5803004,2026-11-28,Ligue 1,1347229,Başar Önal,8639,Lille,8682,Le Mans,0,DEL,0,19.0,1.0,0.0,1.0,0.0,1.0
+5803004,2026-11-28,Ligue 1,1388072,Daouda Traoré,8682,Le Mans,8639,Lille,1,MED,1,82.0,1.0,1.0,0.0,0.0,2.0
+5803004,2026-11-28,Ligue 1,1426809,Ethan Mbappé,8639,Lille,8682,Le Mans,0,DEL,1,62.0,0.0,0.0,0.0,1.0,0.0
+5803004,2026-11-28,Ligue 1,1438609,Erwan Colas,8682,Le Mans,8639,Lille,1,DEL,0,28.0,0.0,0.0,1.0,0.0,2.0
+5803004,2026-11-28,Ligue 1,1523312,Lucas Bretelle,8682,Le Mans,8639,Lille,1,MED,1,90.0,1.0,0.0,3.0,0.0,1.0
+5803004,2026-11-28,Ligue 1,1632788,Rayan Bamba,8682,Le Mans,8639,Lille,1,DEF,1,90.0,0.0,0.0,3.0,0.0,0.0
+5803004,2026-11-28,Ligue 1,1680590,Isaac Cossier,8639,Lille,8682,Le Mans,0,DEF,1,90.0,0.0,0.0,1.0,3.0,1.0
+5803004,2026-11-28,Ligue 1,1684579,Soriba Diaoune,8639,Lille,8682,Le Mans,0,DEL,1,82.0,2.0,0.0,2.0,2.0,0.0
+5803004,2026-11-28,Ligue 1,1791882,William Harhouz,8682,Le Mans,8639,Lille,1,DEL,0,8.0,1.0,1.0,0.0,1.0,1.0
+5803004,2026-11-28,Ligue 1,1793784,Maxima Goffi,8639,Lille,8682,Le Mans,0,DEF,1,90.0,1.0,0.0,3.0,0.0,2.0
+5803006,2026-11-28,Ligue 1,39591,Axel Witsel,9831,Nice,10242,Troyes,1,MED,1,74.0,0.0,0.0,3.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,348420,Renaud Ripart,10242,Troyes,9831,Nice,0,DEL,0,24.0,1.0,0.0,0.0,1.0,1.0
+5803006,2026-11-28,Ligue 1,355901,Morgan Sanson,9831,Nice,10242,Troyes,1,MED,0,16.0,1.0,0.0,0.0,1.0,2.0
+5803006,2026-11-28,Ligue 1,465719,Adrien Monfray,10242,Troyes,9831,Nice,0,DEF,1,90.0,1.0,0.0,1.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,560896,Hillel Konaté,10242,Troyes,9831,Nice,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,566187,Ali Abdi,9831,Nice,10242,Troyes,1,DEF,0,16.0,0.0,0.0,0.0,0.0,1.0
+5803006,2026-11-28,Ligue 1,715301,Jonathan Clauss,9831,Nice,10242,Troyes,1,MED,1,90.0,2.0,1.0,1.0,0.0,1.0
+5803006,2026-11-28,Ligue 1,763974,Gauthier Hein,9831,Nice,10242,Troyes,1,MED,0,29.0,0.0,0.0,0.0,1.0,0.0
+5803006,2026-11-28,Ligue 1,766574,Yéhvann Diouf,9831,Nice,10242,Troyes,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,917808,Jérémy Le Douaron,10242,Troyes,9831,Nice,0,DEL,1,66.0,2.0,1.0,2.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,953812,Sofiane Diop,9831,Nice,10242,Troyes,1,MED,1,74.0,2.0,1.0,0.0,1.0,2.0
+5803006,2026-11-28,Ligue 1,979759,Nathan N'Goumou,9831,Nice,10242,Troyes,1,DEL,0,8.0,0.0,0.0,0.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,992082,Alexandre Phliponeau,10242,Troyes,9831,Nice,0,MED,0,3.0,0.0,0.0,0.0,0.0,1.0
+5803006,2026-11-28,Ligue 1,1030945,Iron Gomis,10242,Troyes,9831,Nice,0,MED,0,12.0,0.0,0.0,0.0,0.0,1.0
+5803006,2026-11-28,Ligue 1,1033099,Hicham Boudaoui,9831,Nice,10242,Troyes,1,MED,1,90.0,1.0,0.0,3.0,4.0,2.0
+5803006,2026-11-28,Ligue 1,1057703,Youssouf Ndayishimiye,9831,Nice,10242,Troyes,1,DEF,1,90.0,1.0,1.0,0.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,1104441,Niels Nkounkou,9831,Nice,10242,Troyes,1,MED,1,74.0,2.0,0.0,1.0,0.0,1.0
+5803006,2026-11-28,Ligue 1,1108031,Kandet Diawara,10242,Troyes,9831,Nice,0,DEL,1,78.0,2.0,0.0,0.0,1.0,1.0
+5803006,2026-11-28,Ligue 1,1134206,Mohamed Amoura,9831,Nice,10242,Troyes,1,MED,1,61.0,2.0,0.0,1.0,0.0,1.0
+5803006,2026-11-28,Ligue 1,1177359,Ismaël Boura,10242,Troyes,9831,Nice,0,DEF,1,90.0,1.0,0.0,0.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,1177779,Alidu Seidu,9831,Nice,10242,Troyes,1,DEF,1,90.0,0.0,0.0,2.0,2.0,1.0
+5803006,2026-11-28,Ligue 1,1179331,Mohamed Abdelmonem,9831,Nice,10242,Troyes,1,DEF,1,90.0,0.0,0.0,0.0,0.0,2.0
+5803006,2026-11-28,Ligue 1,1213430,Elye Wahi,9831,Nice,10242,Troyes,1,DEL,1,82.0,5.0,4.0,0.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,1276315,Dermane Karim,10242,Troyes,9831,Nice,0,MED,1,87.0,0.0,0.0,2.0,3.0,1.0
+5803006,2026-11-28,Ligue 1,1321149,Mouhamed Diop,10242,Troyes,9831,Nice,0,MED,1,78.0,3.0,1.0,0.0,2.0,2.0
+5803006,2026-11-28,Ligue 1,1330942,Lucas Maronnier,10242,Troyes,9831,Nice,0,DEF,1,90.0,0.0,0.0,3.0,1.0,0.0
+5803006,2026-11-28,Ligue 1,1342983,Antoine Mille,10242,Troyes,9831,Nice,0,MED,1,90.0,0.0,0.0,0.0,2.0,2.0
+5803006,2026-11-28,Ligue 1,1411553,Hugo Picard,10242,Troyes,9831,Nice,0,MED,0,24.0,0.0,0.0,0.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,1523321,Merwan Ifnaou,10242,Troyes,9831,Nice,0,DEL,1,66.0,1.0,0.0,0.0,1.0,0.0
+5803006,2026-11-28,Ligue 1,1763598,Djibril Coulibaly,9831,Nice,10242,Troyes,1,MED,0,16.0,1.0,0.0,1.0,0.0,0.0
+5803006,2026-11-28,Ligue 1,1797614,Anis Ouzenadji,10242,Troyes,9831,Nice,0,DEF,1,90.0,0.0,0.0,0.0,2.0,0.0
+5803006,2026-11-28,Ligue 1,2155239,Idrissa Soukouna,10242,Troyes,9831,Nice,0,MED,0,12.0,1.0,0.0,1.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,210111,Lucas Digne,9847,Paris Saint-Germain,8689,Lorient,1,DEF,0,15.0,0.0,0.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,267365,Marquinhos,9847,Paris Saint-Germain,8689,Lorient,1,DEF,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,274787,Yvon Mvogo,8689,Lorient,9847,Paris Saint-Germain,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,504606,Lucas Hernández,9847,Paris Saint-Germain,8689,Lorient,1,DEF,1,75.0,0.0,0.0,0.0,1.0,0.0
+5803007,2026-11-28,Ligue 1,692984,Ousmane Dembélé,9847,Paris Saint-Germain,8689,Lorient,1,DEL,1,75.0,9.0,5.0,0.0,0.0,1.0
+5803007,2026-11-28,Ligue 1,699461,Jean-Victor Makengo,8689,Lorient,9847,Paris Saint-Germain,0,MED,1,76.0,0.0,0.0,0.0,2.0,0.0
+5803007,2026-11-28,Ligue 1,770881,Achraf Hakimi,9847,Paris Saint-Germain,8689,Lorient,1,DEF,1,90.0,0.0,0.0,1.0,1.0,0.0
+5803007,2026-11-28,Ligue 1,800880,Matvey Safonov,9847,Paris Saint-Germain,8689,Lorient,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,846392,Montassar Talbi,8689,Lorient,9847,Paris Saint-Germain,0,DEF,1,90.0,0.0,0.0,2.0,1.0,0.0
+5803007,2026-11-28,Ligue 1,881771,Ferrán Torres,9847,Paris Saint-Germain,8689,Lorient,1,DEL,0,15.0,0.0,0.0,0.0,1.0,0.0
+5803007,2026-11-28,Ligue 1,1061249,Vítinha,9847,Paris Saint-Germain,8689,Lorient,1,MED,1,80.0,2.0,0.0,0.0,0.0,2.0
+5803007,2026-11-28,Ligue 1,1097446,Noah Cadiou,8689,Lorient,9847,Paris Saint-Germain,0,MED,1,90.0,0.0,0.0,1.0,1.0,1.0
+5803007,2026-11-28,Ligue 1,1107257,Souleymane Faye,8689,Lorient,9847,Paris Saint-Germain,0,MED,1,62.0,0.0,0.0,1.0,0.0,2.0
+5803007,2026-11-28,Ligue 1,1137670,Willian Pacho,9847,Paris Saint-Germain,8689,Lorient,1,DEF,1,90.0,0.0,0.0,2.0,0.0,1.0
+5803007,2026-11-28,Ligue 1,1225704,Noah Mbamba,8689,Lorient,9847,Paris Saint-Germain,0,MED,0,14.0,2.0,1.0,1.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1255209,Beraldo,9847,Paris Saint-Germain,8689,Lorient,1,DEF,0,15.0,0.0,0.0,2.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1282665,Ibrahima Baldé,8689,Lorient,9847,Paris Saint-Germain,0,DEL,0,28.0,1.0,0.0,1.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1292354,Théo Le Bris,8689,Lorient,9847,Paris Saint-Germain,0,MED,0,19.0,1.0,0.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1305618,Maghnes Akliouche,9847,Paris Saint-Germain,8689,Lorient,1,MED,0,22.0,2.0,2.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1351065,Nathaniel Adjei,8689,Lorient,9847,Paris Saint-Germain,0,DEF,1,71.0,1.0,0.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1367615,Warren Zaïre-Emery,9847,Paris Saint-Germain,8689,Lorient,1,MED,1,90.0,3.0,2.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1382364,Srdjan Kuzmić,8689,Lorient,9847,Paris Saint-Germain,0,DEF,0,19.0,0.0,0.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1396372,Mika Godts,9847,Paris Saint-Germain,8689,Lorient,1,DEL,1,90.0,5.0,1.0,1.0,0.0,1.0
+5803007,2026-11-28,Ligue 1,1399999,Dembo Sylla,8689,Lorient,9847,Paris Saint-Germain,0,MED,1,90.0,1.0,0.0,4.0,1.0,1.0
+5803007,2026-11-28,Ligue 1,1526621,Nosa Edward Obaretin,8689,Lorient,9847,Paris Saint-Germain,0,DEF,1,90.0,0.0,0.0,2.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1565010,Arthur Avom,8689,Lorient,9847,Paris Saint-Germain,0,MED,1,90.0,0.0,0.0,7.0,3.0,0.0
+5803007,2026-11-28,Ligue 1,1574189,Senny Mayulu,9847,Paris Saint-Germain,8689,Lorient,1,DEL,1,75.0,2.0,1.0,0.0,1.0,0.0
+5803007,2026-11-28,Ligue 1,1640832,Arsène Kouassi,8689,Lorient,9847,Paris Saint-Germain,0,MED,1,71.0,0.0,0.0,1.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1668294,Gabin Bernardeau,8689,Lorient,9847,Paris Saint-Germain,0,MED,0,28.0,0.0,0.0,0.0,0.0,0.0
+5803007,2026-11-28,Ligue 1,1682313,Dro Fernández,9847,Paris Saint-Germain,8689,Lorient,1,MED,1,68.0,2.0,0.0,2.0,1.0,4.0
+5803007,2026-11-28,Ligue 1,1699549,Quentin Ndjantou,9847,Paris Saint-Germain,8689,Lorient,1,DEL,0,10.0,1.0,1.0,0.0,0.0,1.0
+5803007,2026-11-28,Ligue 1,1888816,Mamadou Koné,8689,Lorient,9847,Paris Saint-Germain,0,DEL,1,62.0,0.0,0.0,0.0,2.0,1.0
+5868558,2026-11-28,Segunda,174529,Marc Mateu,9867,Tenerife,8393,Albacete,0,DEF,0,45.0,0.0,0.0,0.0,0.0,0.0
+5868558,2026-11-28,Segunda,213504,Diego Mariño,8393,Albacete,9867,Tenerife,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868558,2026-11-28,Segunda,522579,Munir El Haddadi,8393,Albacete,9867,Tenerife,1,DEL,0,27.0,1.0,0.0,0.0,3.0,0.0
+5868558,2026-11-28,Segunda,574186,Agus Medina,8393,Albacete,9867,Tenerife,1,MED,1,78.0,1.0,0.0,0.0,0.0,2.0
+5868558,2026-11-28,Segunda,574631,Jesús Vallejo,8393,Albacete,9867,Tenerife,1,DEF,1,90.0,0.0,0.0,0.0,0.0,1.0
+5868558,2026-11-28,Segunda,639136,Nacho Gil,9867,Tenerife,8393,Albacete,0,MED,1,68.0,0.0,0.0,1.0,2.0,1.0
+5868558,2026-11-28,Segunda,639458,Enric Gallego,9867,Tenerife,8393,Albacete,0,DEL,1,90.0,3.0,1.0,1.0,0.0,4.0
+5868558,2026-11-28,Segunda,670006,Lluís López,8393,Albacete,9867,Tenerife,1,DEF,1,78.0,0.0,0.0,1.0,1.0,1.0
+5868558,2026-11-28,Segunda,670416,Gerard Valentín,9867,Tenerife,8393,Albacete,0,MED,1,78.0,1.0,1.0,0.0,5.0,2.0
+5868558,2026-11-28,Segunda,676517,José Corpas,8393,Albacete,9867,Tenerife,1,DEL,1,63.0,2.0,1.0,0.0,1.0,1.0
+5868558,2026-11-28,Segunda,708877,Anthony Landázuri,9867,Tenerife,8393,Albacete,0,DEF,1,90.0,0.0,0.0,0.0,2.0,0.0
+5868558,2026-11-28,Segunda,874482,Roberto González,8393,Albacete,9867,Tenerife,1,DEL,1,63.0,4.0,4.0,1.0,3.0,0.0
+5868558,2026-11-28,Segunda,882408,Dani Martín,9867,Tenerife,8393,Albacete,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868558,2026-11-28,Segunda,889544,Carlos Neva,8393,Albacete,9867,Tenerife,1,DEF,1,90.0,0.0,0.0,1.0,1.0,2.0
+5868558,2026-11-28,Segunda,1059674,Jesús Álvarez,9867,Tenerife,8393,Albacete,0,MED,1,68.0,1.0,0.0,1.0,1.0,0.0
+5868558,2026-11-28,Segunda,1121204,Pepe Sánchez,8393,Albacete,9867,Tenerife,1,DEF,0,12.0,0.0,0.0,0.0,0.0,0.0
+5868558,2026-11-28,Segunda,1127223,Antonio Pacheco,8393,Albacete,9867,Tenerife,1,MED,1,90.0,1.0,0.0,4.0,4.0,2.0
+5868558,2026-11-28,Segunda,1130568,Iván Chapela,9867,Tenerife,8393,Albacete,0,DEL,0,45.0,3.0,0.0,1.0,1.0,1.0
+5868558,2026-11-28,Segunda,1197723,David Rodríguez,9867,Tenerife,8393,Albacete,0,DEF,1,90.0,0.0,0.0,0.0,0.0,1.0
+5868558,2026-11-28,Segunda,1204802,Christian Gomis,9867,Tenerife,8393,Albacete,0,DEL,1,45.0,0.0,0.0,1.0,0.0,1.0
+5868558,2026-11-28,Segunda,1285858,Martin Pečar,9867,Tenerife,8393,Albacete,0,MED,0,22.0,0.0,0.0,1.0,1.0,0.0
+5868558,2026-11-28,Segunda,1288206,Jorge Moreno,9867,Tenerife,8393,Albacete,0,DEF,1,90.0,0.0,0.0,1.0,0.0,2.0
+5868558,2026-11-28,Segunda,1292869,Noel López,9867,Tenerife,8393,Albacete,0,DEL,0,12.0,1.0,1.0,0.0,0.0,0.0
+5868558,2026-11-28,Segunda,1322880,Sergio Ortuño,8393,Albacete,9867,Tenerife,1,MED,1,90.0,0.0,0.0,1.0,1.0,0.0
+5868558,2026-11-28,Segunda,1323669,Lorenzo Aguado,8393,Albacete,9867,Tenerife,1,DEF,1,90.0,0.0,0.0,3.0,1.0,1.0
+5868558,2026-11-28,Segunda,1403393,Anes Krdžalić,9867,Tenerife,8393,Albacete,0,MED,0,22.0,1.0,0.0,0.0,0.0,0.0
+5868558,2026-11-28,Segunda,1426166,Neal Viereck,9867,Tenerife,8393,Albacete,0,DEF,1,45.0,0.0,0.0,0.0,0.0,4.0
+5868558,2026-11-28,Segunda,1446819,Víctor Valverde,8393,Albacete,9867,Tenerife,1,MED,1,67.0,2.0,1.0,1.0,0.0,0.0
+5868558,2026-11-28,Segunda,1532255,Álex Rubio,8393,Albacete,9867,Tenerife,1,DEL,0,27.0,2.0,2.0,0.0,0.0,0.0
+5868558,2026-11-28,Segunda,1693583,Fabricio,9867,Tenerife,8393,Albacete,0,MED,1,90.0,1.0,1.0,0.0,0.0,2.0
+5868558,2026-11-28,Segunda,1766338,Daniel Bernabéu,8393,Albacete,9867,Tenerife,1,DEF,0,23.0,0.0,0.0,0.0,1.0,2.0
+5868558,2026-11-28,Segunda,1997604,Fabio Garcia,8393,Albacete,9867,Tenerife,1,DEL,0,12.0,0.0,0.0,0.0,0.0,1.0
+5868562,2026-11-28,Segunda,215584,David López,7732,Girona,8288,Eldense,0,DEF,1,90.0,1.0,0.0,1.0,2.0,2.0
+5868562,2026-11-28,Segunda,278285,Paulo Gazzaniga,7732,Girona,8288,Eldense,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868562,2026-11-28,Segunda,282692,Portu,7732,Girona,8288,Eldense,0,DEL,0,25.0,1.0,0.0,0.0,1.0,0.0
+5868562,2026-11-28,Segunda,477588,Álex Moreno,7732,Girona,8288,Eldense,0,DEF,1,90.0,2.0,1.0,0.0,2.0,1.0
+5868562,2026-11-28,Segunda,612836,Donny van de Beek,7732,Girona,8288,Eldense,0,MED,0,36.0,1.0,1.0,0.0,0.0,0.0
+5868562,2026-11-28,Segunda,748380,Abel Ruiz,7732,Girona,8288,Eldense,0,DEL,0,25.0,0.0,0.0,0.0,0.0,0.0
+5868562,2026-11-28,Segunda,776591,Abdul Mumin,7732,Girona,8288,Eldense,0,DEF,1,90.0,0.0,0.0,1.0,0.0,1.0
+5868562,2026-11-28,Segunda,785511,Fran Beltrán,7732,Girona,8288,Eldense,0,MED,1,80.0,0.0,0.0,3.0,0.0,0.0
+5868562,2026-11-28,Segunda,844478,Mateu Morey,7732,Girona,8288,Eldense,0,DEF,1,90.0,0.0,0.0,1.0,3.0,1.0
+5868562,2026-11-28,Segunda,873297,Carles Pérez,7732,Girona,8288,Eldense,0,MED,1,65.0,0.0,0.0,2.0,0.0,1.0
+5868562,2026-11-28,Segunda,920741,Javi Martínez,8288,Eldense,7732,Girona,1,MED,0,7.0,1.0,0.0,0.0,0.0,0.0
+5868562,2026-11-28,Segunda,967085,Roberto López,8288,Eldense,7732,Girona,1,DEL,1,69.0,4.0,4.0,0.0,1.0,2.0
+5868562,2026-11-28,Segunda,1086527,Jordi Martín,8288,Eldense,7732,Girona,1,MED,1,69.0,2.0,2.0,0.0,0.0,2.0
+5868562,2026-11-28,Segunda,1093784,Manu Nieto,8288,Eldense,7732,Girona,1,DEL,1,90.0,7.0,2.0,0.0,2.0,0.0
+5868562,2026-11-28,Segunda,1167225,Iván Morante,7732,Girona,8288,Eldense,0,MED,1,54.0,2.0,0.0,1.0,1.0,1.0
+5868562,2026-11-28,Segunda,1195885,Juan Larios,8288,Eldense,7732,Girona,1,DEF,0,7.0,0.0,0.0,0.0,0.0,0.0
+5868562,2026-11-28,Segunda,1210310,Iker Recio,8288,Eldense,7732,Girona,1,DEF,1,90.0,5.0,2.0,1.0,1.0,1.0
+5868562,2026-11-28,Segunda,1231648,Vladyslav Vanat,7732,Girona,8288,Eldense,0,DEL,1,65.0,1.0,1.0,1.0,0.0,0.0
+5868562,2026-11-28,Segunda,1256502,David Ruiz,8288,Eldense,7732,Girona,1,DEF,1,83.0,2.0,0.0,2.0,0.0,2.0
+5868562,2026-11-28,Segunda,1277380,Yáser Asprilla,7732,Girona,8288,Eldense,0,MED,0,36.0,2.0,0.0,1.0,1.0,0.0
+5868562,2026-11-28,Segunda,1283073,Justin Smith,8288,Eldense,7732,Girona,1,MED,1,90.0,2.0,1.0,2.0,1.0,0.0
+5868562,2026-11-28,Segunda,1323239,Marcos Bustillo,8288,Eldense,7732,Girona,1,MED,1,83.0,0.0,0.0,3.0,2.0,2.0
+5868562,2026-11-28,Segunda,1326046,Unai Hernández,7732,Girona,8288,Eldense,0,MED,1,54.0,1.0,0.0,0.0,2.0,1.0
+5868562,2026-11-28,Segunda,1327414,Alejandro Ibarrondo,8288,Eldense,7732,Girona,1,DEF,1,90.0,2.0,1.0,3.0,1.0,0.0
+5868562,2026-11-28,Segunda,1393472,Floris Smand,8288,Eldense,7732,Girona,1,DEF,1,90.0,0.0,0.0,1.0,1.0,1.0
+5868562,2026-11-28,Segunda,1432918,Jorge Rastrojo,8288,Eldense,7732,Girona,1,DEL,0,21.0,1.0,1.0,1.0,0.0,0.0
+5868562,2026-11-28,Segunda,1575777,Aingeru Olabarrieta,8288,Eldense,7732,Girona,1,DEL,0,27.0,2.0,0.0,0.0,1.0,2.0
+5868562,2026-11-28,Segunda,1643963,Lass Kourouma,7732,Girona,8288,Eldense,0,MED,0,10.0,0.0,0.0,0.0,1.0,1.0
+5868562,2026-11-28,Segunda,1646375,Pau Cabanes,8288,Eldense,7732,Girona,1,MED,1,63.0,2.0,0.0,1.0,0.0,2.0
+5868562,2026-11-28,Segunda,1658531,Ramón Vilà,8288,Eldense,7732,Girona,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868562,2026-11-28,Segunda,1665022,Oleksandr Pyshchur,7732,Girona,8288,Eldense,0,DEL,1,25.0,1.0,0.0,0.0,0.0,1.0
+5868562,2026-11-28,Segunda,1669636,Carlos Guirao,8288,Eldense,7732,Girona,1,MED,0,21.0,0.0,0.0,2.0,0.0,0.0
+5868561,2026-11-28,Segunda,202639,Sergio Álvarez,8372,Eibar,7876,Burgos CF,1,MED,0,34.0,0.0,0.0,2.0,0.0,0.0
+5868561,2026-11-28,Segunda,213814,Anaitz Arbilla,8372,Eibar,7876,Burgos CF,1,DEF,1,90.0,2.0,0.0,1.0,2.0,0.0
+5868561,2026-11-28,Segunda,518534,Ander Cantero,7876,Burgos CF,8372,Eibar,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868561,2026-11-28,Segunda,522083,Pablo Galdames,7876,Burgos CF,8372,Eibar,0,MED,0,21.0,0.0,0.0,0.0,0.0,0.0
+5868561,2026-11-28,Segunda,640217,Jair Amador,8372,Eibar,7876,Burgos CF,1,DEF,0,6.0,0.0,0.0,0.0,0.0,1.0
+5868561,2026-11-28,Segunda,640725,Curro Sánchez,7876,Burgos CF,8372,Eibar,0,DEL,1,69.0,1.0,0.0,0.0,1.0,0.0
+5868561,2026-11-28,Segunda,693736,Unai Elgezabal,8372,Eibar,7876,Burgos CF,1,DEF,1,90.0,0.0,0.0,0.0,0.0,1.0
+5868561,2026-11-28,Segunda,715347,Grego Sierra,7876,Burgos CF,8372,Eibar,0,DEF,1,78.0,0.0,0.0,2.0,1.0,1.0
+5868561,2026-11-28,Segunda,792071,Peru Nolaskoain,8372,Eibar,7876,Burgos CF,1,DEF,1,84.0,1.0,0.0,1.0,1.0,1.0
+5868561,2026-11-28,Segunda,820259,Álvaro Rodríguez,8372,Eibar,7876,Burgos CF,1,DEF,1,56.0,0.0,0.0,0.0,0.0,0.0
+5868561,2026-11-28,Segunda,884262,Oier Luengo,7876,Burgos CF,8372,Eibar,0,DEF,1,59.0,0.0,0.0,1.0,0.0,2.0
+5868561,2026-11-28,Segunda,915168,Sergio González,7876,Burgos CF,8372,Eibar,0,MED,1,90.0,1.0,0.0,2.0,2.0,0.0
+5868561,2026-11-28,Segunda,920095,Pejiño,8372,Eibar,7876,Burgos CF,1,DEL,0,13.0,1.0,0.0,1.0,0.0,0.0
+5868561,2026-11-28,Segunda,964579,Kévin Appin,7876,Burgos CF,8372,Eibar,0,MED,1,69.0,1.0,0.0,0.0,0.0,2.0
+5868561,2026-11-28,Segunda,1007717,Unai Vencedor,7876,Burgos CF,8372,Eibar,0,MED,1,90.0,0.0,0.0,1.0,1.0,1.0
+5868561,2026-11-28,Segunda,1033116,Ignasi Vilarrasa,7876,Burgos CF,8372,Eibar,0,DEF,1,49.0,2.0,1.0,1.0,0.0,2.0
+5868561,2026-11-28,Segunda,1110836,Iván Gil,8372,Eibar,7876,Burgos CF,1,MED,0,45.0,3.0,0.0,0.0,1.0,1.0
+5868561,2026-11-28,Segunda,1119684,Sergio Cubero,8372,Eibar,7876,Burgos CF,1,DEF,0,34.0,1.0,0.0,0.0,2.0,1.0
+5868561,2026-11-28,Segunda,1198494,Jon Guruzeta,8372,Eibar,7876,Burgos CF,1,DEL,1,90.0,3.0,2.0,2.0,0.0,0.0
+5868561,2026-11-28,Segunda,1205433,Javi Martón,8372,Eibar,7876,Burgos CF,1,DEL,1,90.0,4.0,2.0,0.0,3.0,0.0
+5868561,2026-11-28,Segunda,1233601,Jonmi Magunagoitia,8372,Eibar,7876,Burgos CF,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868561,2026-11-28,Segunda,1287788,Jon Magunazelaia,8372,Eibar,7876,Burgos CF,1,MED,1,77.0,1.0,1.0,1.0,3.0,4.0
+5868561,2026-11-28,Segunda,1304120,Álex Forés,7876,Burgos CF,8372,Eibar,0,DEL,1,90.0,3.0,2.0,1.0,3.0,1.0
+5868561,2026-11-28,Segunda,1315828,Javi Llabrés,7876,Burgos CF,8372,Eibar,0,MED,1,90.0,2.0,1.0,1.0,0.0,1.0
+5868561,2026-11-28,Segunda,1323828,Alberto Dadie,7876,Burgos CF,8372,Eibar,0,DEF,0,31.0,0.0,0.0,0.0,0.0,2.0
+5868561,2026-11-28,Segunda,1327733,Aleix Garrido,8372,Eibar,7876,Burgos CF,1,MED,1,56.0,0.0,0.0,0.0,0.0,0.0
+5868561,2026-11-28,Segunda,1331037,Adu Ares,8372,Eibar,7876,Burgos CF,1,DEL,1,45.0,0.0,0.0,0.0,1.0,1.0
+5868561,2026-11-28,Segunda,1336008,Marcelo Expósito,7876,Burgos CF,8372,Eibar,0,MED,0,12.0,0.0,0.0,0.0,0.0,0.0
+5868561,2026-11-28,Segunda,1396101,Saúl del Cerro,7876,Burgos CF,8372,Eibar,0,MED,0,31.0,0.0,0.0,0.0,0.0,1.0
+5868561,2026-11-28,Segunda,1526604,Mada,8372,Eibar,7876,Burgos CF,1,MED,1,90.0,2.0,0.0,0.0,0.0,0.0
+5868561,2026-11-28,Segunda,1666511,Santiago Lencina,7876,Burgos CF,8372,Eibar,0,MED,0,21.0,0.0,0.0,1.0,0.0,0.0
+5868561,2026-11-28,Segunda,1755863,Álex Lizancos,7876,Burgos CF,8372,Eibar,0,DEF,1,59.0,0.0,0.0,1.0,2.0,0.0
+5868568,2026-11-28,Segunda,640089,Iván Alejo,10281,Real Valladolid,161744,Real Sociedad B,1,DEF,1,90.0,1.0,0.0,2.0,2.0,0.0
+5868568,2026-11-28,Segunda,926293,Kaj de Rooij,10281,Real Valladolid,161744,Real Sociedad B,1,DEL,0,6.0,0.0,0.0,0.0,0.0,0.0
+5868568,2026-11-28,Segunda,938564,Miguel Rubio,10281,Real Valladolid,161744,Real Sociedad B,1,DEF,1,90.0,2.0,1.0,0.0,0.0,0.0
+5868568,2026-11-28,Segunda,953065,Stanko Jurić,10281,Real Valladolid,161744,Real Sociedad B,1,MED,0,16.0,0.0,0.0,0.0,0.0,0.0
+5868568,2026-11-28,Segunda,955206,Julien Ponceau,10281,Real Valladolid,161744,Real Sociedad B,1,DEL,1,90.0,2.0,0.0,2.0,3.0,1.0
+5868568,2026-11-28,Segunda,1231032,Juanmi Latasa,10281,Real Valladolid,161744,Real Sociedad B,1,DEL,0,16.0,0.0,0.0,0.0,2.0,2.0
+5868568,2026-11-28,Segunda,1323983,Jon Balda,161744,Real Sociedad B,10281,Real Valladolid,0,DEF,1,90.0,3.0,1.0,3.0,0.0,1.0
+5868568,2026-11-28,Segunda,1357591,Álvaro Aceves,10281,Real Valladolid,161744,Real Sociedad B,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868568,2026-11-28,Segunda,1377639,Tay Abed,10281,Real Valladolid,161744,Real Sociedad B,1,DEL,0,15.0,2.0,1.0,1.0,0.0,0.0
+5868568,2026-11-28,Segunda,1392303,Thiago Ojeda,10281,Real Valladolid,161744,Real Sociedad B,1,MED,1,74.0,0.0,0.0,1.0,0.0,0.0
+5868568,2026-11-28,Segunda,1395716,David Torres,10281,Real Valladolid,161744,Real Sociedad B,1,DEF,1,90.0,0.0,0.0,2.0,0.0,3.0
+5868568,2026-11-28,Segunda,1403392,Víctor Barberà,10281,Real Valladolid,161744,Real Sociedad B,1,DEL,1,62.0,3.0,1.0,0.0,0.0,0.0
+5868568,2026-11-28,Segunda,1411822,Luis Chacón,10281,Real Valladolid,161744,Real Sociedad B,1,DEL,0,28.0,1.0,0.0,0.0,0.0,0.0
+5868568,2026-11-28,Segunda,1418942,Dani Pérez,10281,Real Valladolid,161744,Real Sociedad B,1,DEL,1,75.0,0.0,0.0,1.0,6.0,0.0
+5868568,2026-11-28,Segunda,1436231,Arkaitz Mariezkurrena,161744,Real Sociedad B,10281,Real Valladolid,0,DEL,0,24.0,0.0,0.0,1.0,1.0,0.0
+5868568,2026-11-28,Segunda,1526226,Iván Garriel,10281,Real Valladolid,161744,Real Sociedad B,1,DEF,1,90.0,1.0,0.0,5.0,0.0,2.0
+5868568,2026-11-28,Segunda,1529105,Aitor Fraga,161744,Real Sociedad B,10281,Real Valladolid,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5868568,2026-11-28,Segunda,1553774,Adrián Arnuncio,10281,Real Valladolid,161744,Real Sociedad B,1,DEL,1,74.0,0.0,0.0,2.0,0.0,0.0
+5868568,2026-11-28,Segunda,1553777,Jon Garro,161744,Real Sociedad B,10281,Real Valladolid,0,DEF,1,90.0,0.0,0.0,0.0,1.0,0.0
+5868568,2026-11-28,Segunda,1560755,Jon Eceizabarrena,161744,Real Sociedad B,10281,Real Valladolid,0,MED,0,24.0,1.0,1.0,0.0,0.0,0.0
+5868568,2026-11-28,Segunda,1579469,Gorka Gorosabel,161744,Real Sociedad B,10281,Real Valladolid,0,DEL,1,74.0,2.0,0.0,0.0,0.0,1.0
+5868568,2026-11-28,Segunda,1596085,Sydney Osazuwa,161744,Real Sociedad B,10281,Real Valladolid,0,DEL,0,16.0,1.0,1.0,0.0,1.0,1.0
+5868568,2026-11-28,Segunda,1670167,Víctor Fernández,10281,Real Valladolid,161744,Real Sociedad B,1,MED,1,84.0,6.0,3.0,3.0,1.0,1.0
+5868568,2026-11-28,Segunda,1697334,Luken Beitia,161744,Real Sociedad B,10281,Real Valladolid,0,DEF,1,90.0,1.0,1.0,2.0,1.0,1.0
+5868568,2026-11-28,Segunda,1697371,Lander Astiazarán,161744,Real Sociedad B,10281,Real Valladolid,0,MED,1,90.0,4.0,2.0,3.0,0.0,4.0
+5868568,2026-11-28,Segunda,1697390,Joan Oleaga,161744,Real Sociedad B,10281,Real Valladolid,0,MED,0,6.0,0.0,0.0,0.0,0.0,1.0
+5868568,2026-11-28,Segunda,1706627,Javier Soroeta,161744,Real Sociedad B,10281,Real Valladolid,0,DEL,1,66.0,4.0,1.0,0.0,1.0,0.0
+5868568,2026-11-28,Segunda,1712125,Dani Díaz,161744,Real Sociedad B,10281,Real Valladolid,0,MED,1,45.0,2.0,1.0,0.0,1.0,1.0
+5868568,2026-11-28,Segunda,1796849,Tomy Carbonell,161744,Real Sociedad B,10281,Real Valladolid,0,MED,1,84.0,0.0,0.0,3.0,1.0,1.0
+5868568,2026-11-28,Segunda,1810849,Ibai Aguirre,161744,Real Sociedad B,10281,Real Valladolid,0,MED,1,66.0,0.0,0.0,1.0,1.0,2.0
+5868568,2026-11-28,Segunda,1819365,Iker Calderón,161744,Real Sociedad B,10281,Real Valladolid,0,DEF,1,90.0,0.0,0.0,0.0,0.0,1.0
+5868568,2026-11-28,Segunda,1897363,Andrews Adjabeng,161744,Real Sociedad B,10281,Real Valladolid,0,DEL,0,45.0,0.0,0.0,1.0,1.0,1.0
+5836958,2026-11-28,Championship,172284,Ryan Allsop,8658,Birmingham City,8559,Bolton Wanderers,1,POR,0,59.0,0.0,0.0,0.0,0.0,0.0
+5836958,2026-11-28,Championship,343757,Marvin Ducksch,8658,Birmingham City,8559,Bolton Wanderers,1,DEL,0,4.0,0.0,0.0,0.0,0.0,0.0
+5836958,2026-11-28,Championship,424609,Ben Davies,8559,Bolton Wanderers,8658,Birmingham City,0,DEF,1,90.0,1.0,0.0,1.0,1.0,1.0
+5836958,2026-11-28,Championship,489335,Josh Sheehan,8559,Bolton Wanderers,8658,Birmingham City,0,MED,1,90.0,4.0,1.0,1.0,3.0,1.0
+5836958,2026-11-28,Championship,527549,Patrick Roberts,8658,Birmingham City,8559,Bolton Wanderers,1,DEL,1,45.0,0.0,0.0,0.0,0.0,1.0
+5836958,2026-11-28,Championship,618718,Bright Osayi-Samuel,8658,Birmingham City,8559,Bolton Wanderers,1,DEF,1,86.0,0.0,0.0,3.0,5.0,0.0
+5836958,2026-11-28,Championship,648393,Tomoki Iwata,8658,Birmingham City,8559,Bolton Wanderers,1,MED,1,90.0,0.0,0.0,1.0,3.0,1.0
+5836958,2026-11-28,Championship,664826,Dael Fry,8658,Birmingham City,8559,Bolton Wanderers,1,DEF,0,45.0,0.0,0.0,0.0,0.0,1.0
+5836958,2026-11-28,Championship,768169,Phil Neumann,8658,Birmingham City,8559,Bolton Wanderers,1,DEF,1,90.0,2.0,1.0,2.0,0.0,1.0
+5836958,2026-11-28,Championship,789566,Sam Dalby,8559,Bolton Wanderers,8658,Birmingham City,0,DEL,1,90.0,3.0,1.0,1.0,2.0,0.0
+5836958,2026-11-28,Championship,802329,Gaizka Larrazabal,8559,Bolton Wanderers,8658,Birmingham City,0,DEL,1,90.0,4.0,1.0,1.0,1.0,1.0
+5836958,2026-11-28,Championship,877701,Christoph Klarer,8658,Birmingham City,8559,Bolton Wanderers,1,DEF,1,90.0,1.0,1.0,0.0,1.0,1.0
+5836958,2026-11-28,Championship,881558,Max Bird,8658,Birmingham City,8559,Bolton Wanderers,1,MED,0,4.0,0.0,0.0,0.0,0.0,0.0
+5836958,2026-11-28,Championship,932160,Thierry Gale,8559,Bolton Wanderers,8658,Birmingham City,0,DEL,0,28.0,2.0,0.0,1.0,0.0,0.0
+5836958,2026-11-28,Championship,932308,Liam Millar,8658,Birmingham City,8559,Bolton Wanderers,1,DEL,1,31.0,0.0,0.0,0.0,0.0,0.0
+5836958,2026-11-28,Championship,939390,Gavin Bazunu,8559,Bolton Wanderers,8658,Birmingham City,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836958,2026-11-28,Championship,955974,Rúben Rodrigues,8559,Bolton Wanderers,8658,Birmingham City,0,MED,1,87.0,3.0,2.0,2.0,2.0,1.0
+5836958,2026-11-28,Championship,1077905,Ethan Laird,8658,Birmingham City,8559,Bolton Wanderers,1,DEF,0,23.0,1.0,0.0,1.0,0.0,0.0
+5836958,2026-11-28,Championship,1089592,Lewis Brunt,8559,Bolton Wanderers,8658,Birmingham City,0,DEF,0,3.0,0.0,0.0,1.0,0.0,0.0
+5836958,2026-11-28,Championship,1096398,Xavier Simons,8559,Bolton Wanderers,8658,Birmingham City,0,MED,1,80.0,1.0,0.0,1.0,0.0,2.0
+5836958,2026-11-28,Championship,1113816,Jay Stansfield,8658,Birmingham City,8559,Bolton Wanderers,1,MED,1,90.0,1.0,0.0,1.0,1.0,3.0
+5836958,2026-11-28,Championship,1127293,Chris Forino-Joseph,8559,Bolton Wanderers,8658,Birmingham City,0,DEF,1,90.0,1.0,0.0,1.0,0.0,0.0
+5836958,2026-11-28,Championship,1194102,Max Conway,8559,Bolton Wanderers,8658,Birmingham City,0,DEF,1,90.0,1.0,0.0,0.0,0.0,1.0
+5836958,2026-11-28,Championship,1203619,Luca Stephenson,8559,Bolton Wanderers,8658,Birmingham City,0,DEF,1,80.0,1.0,0.0,0.0,1.0,1.0
+5836958,2026-11-28,Championship,1227813,Atsuki Ito,8559,Bolton Wanderers,8658,Birmingham City,0,MED,0,10.0,1.0,1.0,1.0,0.0,0.0
+5836958,2026-11-28,Championship,1235086,Kristoffer Lund Hansen,8658,Birmingham City,8559,Bolton Wanderers,1,DEF,1,67.0,1.0,0.0,1.0,0.0,1.0
+5836958,2026-11-28,Championship,1311533,August Priske,8658,Birmingham City,8559,Bolton Wanderers,1,DEL,1,86.0,1.0,1.0,0.0,3.0,1.0
+5836958,2026-11-28,Championship,1368061,Samuel Iling-Junior,8559,Bolton Wanderers,8658,Birmingham City,0,DEL,1,62.0,3.0,2.0,2.0,0.0,5.0
+5836958,2026-11-28,Championship,1431281,James Beadle,8658,Birmingham City,8559,Bolton Wanderers,1,POR,1,28.0,0.0,0.0,0.0,0.0,1.0
+5836958,2026-11-28,Championship,1433032,Jhon Solís,8658,Birmingham City,8559,Bolton Wanderers,1,MED,1,90.0,0.0,0.0,1.0,0.0,0.0
+5836958,2026-11-28,Championship,1838529,Max Matthew Lott,8559,Bolton Wanderers,8658,Birmingham City,0,DEL,0,10.0,0.0,0.0,0.0,0.0,0.0
+5836960,2026-11-28,Championship,202181,Jack Robinson,10170,Derby County,9817,Watford,1,DEF,1,90.0,1.0,0.0,2.0,1.0,0.0
+5836960,2026-11-28,Championship,488624,Alex Mowatt,10170,Derby County,9817,Watford,1,MED,0,28.0,0.0,0.0,3.0,1.0,0.0
+5836960,2026-11-28,Championship,491827,Sammie Szmodics,10170,Derby County,9817,Watford,1,DEL,0,14.0,1.0,1.0,0.0,0.0,0.0
+5836960,2026-11-28,Championship,562725,Carlton Morris,10170,Derby County,9817,Watford,1,DEL,1,90.0,3.0,1.0,0.0,1.0,0.0
+5836960,2026-11-28,Championship,568573,Matthew Clarke,10170,Derby County,9817,Watford,1,DEF,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836960,2026-11-28,Championship,574841,Lars-Jørgen Salvesen,10170,Derby County,9817,Watford,1,DEL,1,62.0,0.0,0.0,1.0,1.0,3.0
+5836960,2026-11-28,Championship,611489,Ryan Hedges,10170,Derby County,9817,Watford,1,MED,1,82.0,1.0,0.0,3.0,2.0,0.0
+5836960,2026-11-28,Championship,613892,Joe Ward,10170,Derby County,9817,Watford,1,MED,1,90.0,2.0,0.0,3.0,0.0,0.0
+5836960,2026-11-28,Championship,793041,Federico Ravaglia,9817,Watford,10170,Derby County,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836960,2026-11-28,Championship,866517,Myron Boadu,9817,Watford,10170,Derby County,0,DEL,0,16.0,0.0,0.0,1.0,0.0,0.0
+5836960,2026-11-28,Championship,874621,Martín Payero,9817,Watford,10170,Derby County,0,MED,1,74.0,1.0,0.0,2.0,1.0,1.0
+5836960,2026-11-28,Championship,909803,Edo Kayembe,9817,Watford,10170,Derby County,0,DEF,1,90.0,1.0,0.0,0.0,0.0,0.0
+5836960,2026-11-28,Championship,1014602,Jacob Widell Zetterström,10170,Derby County,9817,Watford,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836960,2026-11-28,Championship,1070973,Dion Sanderson,10170,Derby County,9817,Watford,1,DEF,1,90.0,0.0,0.0,0.0,0.0,3.0
+5836960,2026-11-28,Championship,1076138,Hector Kyprianou,9817,Watford,10170,Derby County,0,MED,1,90.0,1.0,0.0,2.0,1.0,0.0
+5836960,2026-11-28,Championship,1080917,Omar Traoré,9817,Watford,10170,Derby County,0,DEF,1,90.0,1.0,0.0,2.0,0.0,2.0
+5836960,2026-11-28,Championship,1097753,Kwadwo Baah,9817,Watford,10170,Derby County,0,DEL,0,30.0,1.0,1.0,0.0,0.0,2.0
+5836960,2026-11-28,Championship,1235431,Kévin Keben,9817,Watford,10170,Derby County,0,DEF,1,90.0,1.0,0.0,3.0,1.0,3.0
+5836960,2026-11-28,Championship,1273294,Oscar Fraulo,10170,Derby County,9817,Watford,1,MED,1,62.0,2.0,0.0,2.0,1.0,0.0
+5836960,2026-11-28,Championship,1282000,Soumaïla Coulibaly,9817,Watford,10170,Derby County,0,DEF,1,34.0,0.0,0.0,2.0,1.0,0.0
+5836960,2026-11-28,Championship,1296625,Bobby Clark,10170,Derby County,9817,Watford,1,MED,1,76.0,2.0,0.0,2.0,1.0,1.0
+5836960,2026-11-28,Championship,1308892,Iker Bravo,9817,Watford,10170,Derby County,0,MED,1,90.0,6.0,2.0,3.0,1.0,2.0
+5836960,2026-11-28,Championship,1330872,David Ozoh,10170,Derby County,9817,Watford,1,MED,1,90.0,1.0,0.0,3.0,1.0,0.0
+5836960,2026-11-28,Championship,1365254,Jack Grieves,9817,Watford,10170,Derby County,0,DEL,0,16.0,0.0,0.0,1.0,0.0,1.0
+5836960,2026-11-28,Championship,1381571,Luca Kjerrumgaard,9817,Watford,10170,Derby County,0,DEL,1,74.0,1.0,0.0,1.0,1.0,1.0
+5836960,2026-11-28,Championship,1385177,Mohammed Fuseini,10170,Derby County,9817,Watford,1,DEL,0,8.0,0.0,0.0,0.0,2.0,0.0
+5836960,2026-11-28,Championship,1394402,Rocco Vata,9817,Watford,10170,Derby County,0,DEL,1,60.0,4.0,0.0,1.0,0.0,0.0
+5836960,2026-11-28,Championship,1439800,Patrick Agyemang,10170,Derby County,9817,Watford,1,DEL,0,28.0,3.0,0.0,0.0,1.0,0.0
+5836960,2026-11-28,Championship,1579894,Othmane Maamma,9817,Watford,10170,Derby County,0,DEL,0,30.0,1.0,0.0,0.0,0.0,0.0
+5836960,2026-11-28,Championship,1609716,Amin Nabizada,9817,Watford,10170,Derby County,0,DEL,1,60.0,0.0,0.0,4.0,1.0,1.0
+5836960,2026-11-28,Championship,1712223,Branimir Mlačić,9817,Watford,10170,Derby County,0,DEF,0,56.0,0.0,0.0,3.0,0.0,0.0
+5836962,2026-11-28,Championship,159833,Kyle Walker,8191,Burnley,10004,Millwall,0,DEF,1,90.0,0.0,0.0,4.0,0.0,0.0
+5836962,2026-11-28,Championship,523193,Josh Laurent,8191,Burnley,10004,Millwall,0,MED,1,90.0,1.0,0.0,4.0,1.0,0.0
+5836962,2026-11-28,Championship,552569,Mark Sykes,10004,Millwall,8191,Burnley,1,DEF,1,90.0,1.0,0.0,2.0,0.0,1.0
+5836962,2026-11-28,Championship,568577,Jake Cooper,10004,Millwall,8191,Burnley,1,DEF,1,90.0,2.0,0.0,1.0,0.0,0.0
+5836962,2026-11-28,Championship,623716,Josh Cullen,8191,Burnley,10004,Millwall,0,MED,1,90.0,0.0,0.0,1.0,4.0,2.0
+5836962,2026-11-28,Championship,688991,Casper de Norre,10004,Millwall,8191,Burnley,1,MED,1,45.0,0.0,0.0,0.0,1.0,1.0
+5836962,2026-11-28,Championship,768635,Lyndon Dykes,10004,Millwall,8191,Burnley,1,DEL,1,60.0,2.0,1.0,0.0,1.0,2.0
+5836962,2026-11-28,Championship,793820,Anel Ahmedhodžić,8191,Burnley,10004,Millwall,0,DEF,1,90.0,0.0,0.0,1.0,1.0,0.0
+5836962,2026-11-28,Championship,831044,Hjalmar Ekdal,8191,Burnley,10004,Millwall,0,DEF,1,90.0,0.0,0.0,2.0,1.0,0.0
+5836962,2026-11-28,Championship,937535,Lukas Bornhøft Jensen,10004,Millwall,8191,Burnley,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836962,2026-11-28,Championship,968944,Luke Cundle,10004,Millwall,8191,Burnley,1,MED,1,77.0,2.0,1.0,0.0,0.0,0.0
+5836962,2026-11-28,Championship,980792,Reo Hatate,8191,Burnley,10004,Millwall,0,MED,1,75.0,0.0,0.0,2.0,0.0,0.0
+5836962,2026-11-28,Championship,1067168,Zeki Amdouni,8191,Burnley,10004,Millwall,0,DEL,1,45.0,1.0,0.0,0.0,0.0,0.0
+5836962,2026-11-28,Championship,1077915,Largie Ramazani,8191,Burnley,10004,Millwall,0,DEL,1,90.0,4.0,2.0,1.0,1.0,3.0
+5836962,2026-11-28,Championship,1113907,Josh Coburn,10004,Millwall,8191,Burnley,1,DEL,0,30.0,2.0,0.0,0.0,0.0,1.0
+5836962,2026-11-28,Championship,1194286,Caleb Taylor,10004,Millwall,8191,Burnley,1,DEF,1,90.0,1.0,0.0,2.0,1.0,0.0
+5836962,2026-11-28,Championship,1203447,Camiel Neghli,10004,Millwall,8191,Burnley,1,DEL,1,90.0,2.0,1.0,2.0,0.0,0.0
+5836962,2026-11-28,Championship,1234653,Taïryk Arconte,10004,Millwall,8191,Burnley,1,DEL,0,13.0,0.0,0.0,0.0,0.0,1.0
+5836962,2026-11-28,Championship,1238058,Bashir Humphreys,8191,Burnley,10004,Millwall,0,DEF,0,9.0,0.0,0.0,0.0,0.0,0.0
+5836962,2026-11-28,Championship,1243571,Andréas Hountondji,8191,Burnley,10004,Millwall,0,DEL,1,81.0,2.0,2.0,0.0,0.0,0.0
+5836962,2026-11-28,Championship,1249605,Jenson Metcalfe,10004,Millwall,8191,Burnley,1,MED,0,13.0,1.0,0.0,1.0,0.0,1.0
+5836962,2026-11-28,Championship,1285497,Derek Mazou-Sacko,10004,Millwall,8191,Burnley,1,MED,0,45.0,0.0,0.0,1.0,0.0,0.0
+5836962,2026-11-28,Championship,1291325,Lucas Pires,8191,Burnley,10004,Millwall,0,DEF,1,90.0,0.0,0.0,1.0,0.0,0.0
+5836962,2026-11-28,Championship,1307639,Max Weiß,8191,Burnley,10004,Millwall,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836962,2026-11-28,Championship,1327789,Jaydon Banel,8191,Burnley,10004,Millwall,0,DEL,0,45.0,2.0,2.0,2.0,0.0,1.0
+5836962,2026-11-28,Championship,1335102,Ugo Raghouber,8191,Burnley,10004,Millwall,0,MED,0,15.0,0.0,0.0,1.0,0.0,0.0
+5836962,2026-11-28,Championship,1421813,Zak Sturge,10004,Millwall,8191,Burnley,1,DEF,1,90.0,0.0,0.0,5.0,2.0,0.0
+5836962,2026-11-28,Championship,1428401,Romain Esse,10004,Millwall,8191,Burnley,1,MED,0,22.0,0.0,0.0,1.0,0.0,0.0
+5836962,2026-11-28,Championship,1469332,Kyrell Lisbie,10004,Millwall,8191,Burnley,1,DEL,1,68.0,1.0,1.0,2.0,0.0,0.0
+5836962,2026-11-28,Championship,1586395,Daniel Kelly,10004,Millwall,8191,Burnley,1,MED,1,77.0,4.0,0.0,0.0,1.0,2.0
+5836964,2026-11-28,Championship,154280,Jordan Ayew,8657,Sheffield United,10172,Queens Park Rangers,0,DEL,0,32.0,1.0,0.0,2.0,2.0,2.0
+5836964,2026-11-28,Championship,302241,Patrick Bamford,8657,Sheffield United,10172,Queens Park Rangers,0,DEL,1,70.0,4.0,2.0,0.0,0.0,2.0
+5836964,2026-11-28,Championship,604783,Glen Kamara,10172,Queens Park Rangers,8657,Sheffield United,1,MED,1,90.0,0.0,0.0,0.0,2.0,2.0
+5836964,2026-11-28,Championship,609755,Kalvin Phillips,8657,Sheffield United,10172,Queens Park Rangers,0,MED,1,77.0,0.0,0.0,2.0,2.0,2.0
+5836964,2026-11-28,Championship,676504,Ilias Chair,10172,Queens Park Rangers,8657,Sheffield United,1,DEL,1,88.0,2.0,0.0,0.0,0.0,1.0
+5836964,2026-11-28,Championship,712737,Paul Smyth,10172,Queens Park Rangers,8657,Sheffield United,1,DEL,0,45.0,1.0,0.0,0.0,2.0,0.0
+5836964,2026-11-28,Championship,728123,Hamza Choudhury,8657,Sheffield United,10172,Queens Park Rangers,0,DEF,1,90.0,0.0,0.0,4.0,0.0,0.0
+5836964,2026-11-28,Championship,729721,Jake Clarke-Salter,10172,Queens Park Rangers,8657,Sheffield United,1,DEF,1,90.0,1.0,0.0,0.0,0.0,0.0
+5836964,2026-11-28,Championship,751066,Tahith Chong,8657,Sheffield United,10172,Queens Park Rangers,0,DEL,0,20.0,0.0,0.0,0.0,1.0,1.0
+5836964,2026-11-28,Championship,807728,Tyrese Campbell,8657,Sheffield United,10172,Queens Park Rangers,0,DEL,0,20.0,0.0,0.0,0.0,0.0,0.0
+5836964,2026-11-28,Championship,820581,Ben Brereton,8657,Sheffield United,10172,Queens Park Rangers,0,MED,1,81.0,2.0,1.0,0.0,1.0,0.0
+5836964,2026-11-28,Championship,873018,Japhet Tanganga,8657,Sheffield United,10172,Queens Park Rangers,0,DEF,1,90.0,0.0,0.0,1.0,0.0,1.0
+5836964,2026-11-28,Championship,873572,Boy Kemper,10172,Queens Park Rangers,8657,Sheffield United,1,DEF,1,90.0,1.0,1.0,0.0,2.0,2.0
+5836964,2026-11-28,Championship,876161,Michael Cooper,8657,Sheffield United,10172,Queens Park Rangers,0,POR,1,90.0,0.0,0.0,0.0,1.0,0.0
+5836964,2026-11-28,Championship,877697,Harrison Burrows,8657,Sheffield United,10172,Queens Park Rangers,0,DEF,1,90.0,1.0,0.0,5.0,1.0,1.0
+5836964,2026-11-28,Championship,914399,Liam Kitching,8657,Sheffield United,10172,Queens Park Rangers,0,DEF,1,90.0,0.0,0.0,0.0,1.0,2.0
+5836964,2026-11-28,Championship,917830,Nicolas Madsen,10172,Queens Park Rangers,8657,Sheffield United,1,MED,1,90.0,0.0,0.0,0.0,1.0,1.0
+5836964,2026-11-28,Championship,950861,Koki Saito,10172,Queens Park Rangers,8657,Sheffield United,1,DEL,0,2.0,0.0,0.0,1.0,1.0,1.0
+5836964,2026-11-28,Championship,955139,Tariq Lamptey,10172,Queens Park Rangers,8657,Sheffield United,1,DEF,0,29.0,1.0,0.0,0.0,3.0,0.0
+5836964,2026-11-28,Championship,968935,Rumarn Burrell,10172,Queens Park Rangers,8657,Sheffield United,1,DEL,0,45.0,3.0,2.0,0.0,0.0,1.0
+5836964,2026-11-28,Championship,1052689,Karamoko Dembélé,10172,Queens Park Rangers,8657,Sheffield United,1,MED,1,45.0,1.0,0.0,0.0,2.0,1.0
+5836964,2026-11-28,Championship,1090202,Kwame Poku,10172,Queens Park Rangers,8657,Sheffield United,1,MED,0,45.0,0.0,0.0,1.0,0.0,1.0
+5836964,2026-11-28,Championship,1109477,Mark McGuinness,8657,Sheffield United,10172,Queens Park Rangers,0,DEF,1,58.0,0.0,0.0,0.0,0.0,0.0
+5836964,2026-11-28,Championship,1121314,Ronnie Edwards,10172,Queens Park Rangers,8657,Sheffield United,1,DEF,1,90.0,1.0,0.0,0.0,0.0,0.0
+5836964,2026-11-28,Championship,1180500,Harvey Vale,10172,Queens Park Rangers,8657,Sheffield United,1,MED,1,45.0,0.0,0.0,1.0,0.0,1.0
+5836964,2026-11-28,Championship,1344572,Ollie Arblaster,8657,Sheffield United,10172,Queens Park Rangers,0,MED,0,9.0,0.0,0.0,0.0,0.0,0.0
+5836964,2026-11-28,Championship,1420144,Pierce Charles,10172,Queens Park Rangers,8657,Sheffield United,1,POR,1,90.0,0.0,0.0,1.0,0.0,0.0
+5836964,2026-11-28,Championship,1420818,Sydie Peck,8657,Sheffield United,10172,Queens Park Rangers,0,MED,1,90.0,0.0,0.0,0.0,1.0,2.0
+5836964,2026-11-28,Championship,1433230,Romelle Donovan,8657,Sheffield United,10172,Queens Park Rangers,0,MED,1,70.0,1.0,0.0,1.0,2.0,2.0
+5836964,2026-11-28,Championship,1601917,Richard Kone,10172,Queens Park Rangers,8657,Sheffield United,1,DEL,1,45.0,0.0,0.0,1.0,0.0,1.0
+5836964,2026-11-28,Championship,1603284,Kealey Adamson,10172,Queens Park Rangers,8657,Sheffield United,1,DEF,1,61.0,0.0,0.0,1.0,2.0,1.0
+5836967,2026-11-28,Championship,287892,Jed Wallace,8427,Bristol City,8659,West Bromwich Albion,0,DEL,1,62.0,1.0,0.0,1.0,0.0,4.0
+5836967,2026-11-28,Championship,295069,Conor Townsend,8659,West Bromwich Albion,8427,Bristol City,1,DEF,1,62.0,0.0,0.0,1.0,1.0,1.0
+5836967,2026-11-28,Championship,496732,Max O'Leary,8659,West Bromwich Albion,8427,Bristol City,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836967,2026-11-28,Championship,605260,Joe Williams,8427,Bristol City,8659,West Bromwich Albion,0,MED,1,90.0,1.0,0.0,2.0,1.0,3.0
+5836967,2026-11-28,Championship,621182,Rob Dickie,8427,Bristol City,8659,West Bromwich Albion,0,DEF,1,90.0,0.0,0.0,1.0,0.0,1.0
+5836967,2026-11-28,Championship,632885,Felix Horn Myhre,8659,West Bromwich Albion,8427,Bristol City,1,DEL,1,63.0,0.0,0.0,0.0,1.0,1.0
+5836967,2026-11-28,Championship,746406,Scott Twine,8427,Bristol City,8659,West Bromwich Albion,0,DEL,1,74.0,0.0,0.0,1.0,2.0,3.0
+5836967,2026-11-28,Championship,748856,Callum Styles,8659,West Bromwich Albion,8427,Bristol City,1,MED,1,90.0,0.0,0.0,2.0,2.0,1.0
+5836967,2026-11-28,Championship,759811,Bradley Collins,8427,Bristol City,8659,West Bromwich Albion,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836967,2026-11-28,Championship,766622,Michael Johnston,8659,West Bromwich Albion,8427,Bristol City,1,DEL,0,5.0,0.0,0.0,0.0,0.0,0.0
+5836967,2026-11-28,Championship,789574,Jayson Molumby,8659,West Bromwich Albion,8427,Bristol City,1,MED,1,90.0,2.0,0.0,1.0,0.0,0.0
+5836967,2026-11-28,Championship,819762,Chris Mepham,8659,West Bromwich Albion,8427,Bristol City,1,DEF,1,90.0,0.0,0.0,2.0,2.0,1.0
+5836967,2026-11-28,Championship,873237,Elijah Adebayo,8427,Bristol City,8659,West Bromwich Albion,0,DEL,0,16.0,1.0,0.0,1.0,1.0,0.0
+5836967,2026-11-28,Championship,894804,Robert Atkinson,8427,Bristol City,8659,West Bromwich Albion,0,DEF,1,28.0,0.0,0.0,0.0,0.0,0.0
+5836967,2026-11-28,Championship,935502,Aune Selland Heggebø,8659,West Bromwich Albion,8427,Bristol City,1,DEL,1,71.0,1.0,1.0,0.0,1.0,3.0
+5836967,2026-11-28,Championship,948567,Nathaniel Phillips,8659,West Bromwich Albion,8427,Bristol City,1,DEF,1,90.0,3.0,0.0,2.0,2.0,1.0
+5836967,2026-11-28,Championship,1051415,Jason Knight,8427,Bristol City,8659,West Bromwich Albion,0,MED,1,90.0,1.0,0.0,3.0,2.0,1.0
+5836967,2026-11-28,Championship,1077922,George Tanner,8427,Bristol City,8659,West Bromwich Albion,0,DEF,1,90.0,0.0,0.0,7.0,1.0,0.0
+5836967,2026-11-28,Championship,1113899,Lorent Tolaj,8427,Bristol City,8659,West Bromwich Albion,0,DEL,1,45.0,2.0,1.0,1.0,0.0,2.0
+5836967,2026-11-28,Championship,1122563,Sam Bell,8427,Bristol City,8659,West Bromwich Albion,0,DEL,0,16.0,0.0,0.0,0.0,0.0,0.0
+5836967,2026-11-28,Championship,1192053,Brayann Pereira,8659,West Bromwich Albion,8427,Bristol City,1,DEF,1,90.0,0.0,0.0,0.0,2.0,2.0
+5836967,2026-11-28,Championship,1214556,Tammer Bany,8659,West Bromwich Albion,8427,Bristol City,1,DEL,0,27.0,0.0,0.0,0.0,2.0,0.0
+5836967,2026-11-28,Championship,1231794,Noah Eile,8427,Bristol City,8659,West Bromwich Albion,0,DEF,0,45.0,0.0,0.0,0.0,0.0,0.0
+5836967,2026-11-28,Championship,1254208,Dominic Ballard,8427,Bristol City,8659,West Bromwich Albion,0,MED,1,74.0,0.0,0.0,0.0,1.0,1.0
+5836967,2026-11-28,Championship,1296772,Jimmy-Jay Morgan,8659,West Bromwich Albion,8427,Bristol City,1,MED,1,85.0,8.0,2.0,1.0,2.0,0.0
+5836967,2026-11-28,Championship,1319774,Yu Hirakawa,8427,Bristol City,8659,West Bromwich Albion,0,MED,0,28.0,1.0,0.0,1.0,1.0,0.0
+5836967,2026-11-28,Championship,1360349,Harry Whitwell,8659,West Bromwich Albion,8427,Bristol City,1,MED,1,90.0,2.0,1.0,0.0,1.0,1.0
+5836967,2026-11-28,Championship,1413851,Lisav Naif Eissat,8427,Bristol City,8659,West Bromwich Albion,0,DEF,0,17.0,0.0,0.0,0.0,0.0,2.0
+5836967,2026-11-28,Championship,1422586,Rio Cardines,8427,Bristol City,8659,West Bromwich Albion,0,DEF,1,90.0,0.0,0.0,2.0,2.0,0.0
+5836967,2026-11-28,Championship,1705068,Barney Stewart,8659,West Bromwich Albion,8427,Bristol City,1,DEL,0,19.0,0.0,0.0,1.0,0.0,0.0
+5836967,2026-11-28,Championship,1875615,Kareem Tunde,8659,West Bromwich Albion,8427,Bristol City,1,DEL,0,28.0,1.0,0.0,1.0,0.0,1.0
+5836968,2026-11-28,Championship,502421,Sam Gallagher,10194,Stoke City,8654,West Ham United,0,DEL,0,26.0,0.0,0.0,0.0,1.0,1.0
+5836968,2026-11-28,Championship,523825,Jarrod Bowen,8654,West Ham United,10194,Stoke City,1,DEL,1,10.0,0.0,0.0,0.0,0.0,0.0
+5836968,2026-11-28,Championship,524437,Tomás Souček,8654,West Ham United,10194,Stoke City,1,MED,1,90.0,2.0,1.0,1.0,2.0,2.0
+5836968,2026-11-28,Championship,546252,Viktor Johansson,10194,Stoke City,8654,West Ham United,0,POR,1,90.0,0.0,0.0,0.0,2.0,0.0
+5836968,2026-11-28,Championship,668793,Svante Ingelsson,10194,Stoke City,8654,West Ham United,0,MED,0,14.0,0.0,0.0,0.0,0.0,0.0
+5836968,2026-11-28,Championship,719219,Konstantinos Mavropanos,8654,West Ham United,10194,Stoke City,1,DEF,1,90.0,3.0,2.0,2.0,0.0,1.0
+5836968,2026-11-28,Championship,750033,George Hirst,10194,Stoke City,8654,West Ham United,0,DEL,1,64.0,0.0,0.0,0.0,0.0,0.0
+5836968,2026-11-28,Championship,770267,Ben Johnson,10194,Stoke City,8654,West Ham United,0,MED,1,89.0,0.0,0.0,1.0,0.0,1.0
+5836968,2026-11-28,Championship,783505,Edson Álvarez,8654,West Ham United,10194,Stoke City,1,MED,1,90.0,1.0,0.0,2.0,4.0,3.0
+5836968,2026-11-28,Championship,792540,Joël Piroe,8654,West Ham United,10194,Stoke City,1,DEL,0,15.0,2.0,1.0,0.0,1.0,0.0
+5836968,2026-11-28,Championship,798603,Ben Wilmot,10194,Stoke City,8654,West Ham United,0,DEF,1,90.0,1.0,0.0,1.0,0.0,1.0
+5836968,2026-11-28,Championship,823658,Valentín Castellanos,8654,West Ham United,10194,Stoke City,1,DEL,1,75.0,2.0,0.0,0.0,1.0,3.0
+5836968,2026-11-28,Championship,922622,Róbert Bozeník,10194,Stoke City,8654,West Ham United,0,DEL,0,1.0,0.0,0.0,0.0,0.0,0.0
+5836968,2026-11-28,Championship,967941,Mads Hermansen,8654,West Ham United,10194,Stoke City,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836968,2026-11-28,Championship,1053838,Morato,8654,West Ham United,10194,Stoke City,1,DEF,1,90.0,0.0,0.0,1.0,0.0,1.0
+5836968,2026-11-28,Championship,1077926,Ethan Galbraith,10194,Stoke City,8654,West Ham United,0,MED,1,90.0,1.0,1.0,1.0,1.0,0.0
+5836968,2026-11-28,Championship,1171013,Jack McGlynn,10194,Stoke City,8654,West Ham United,0,MED,1,90.0,2.0,1.0,1.0,1.0,2.0
+5836968,2026-11-28,Championship,1178443,Arne Engels,8654,West Ham United,10194,Stoke City,1,DEF,1,90.0,1.0,0.0,0.0,0.0,1.0
+5836968,2026-11-28,Championship,1183512,Million Manhoef,10194,Stoke City,8654,West Ham United,0,DEL,0,14.0,0.0,0.0,0.0,0.0,1.0
+5836968,2026-11-28,Championship,1213403,Junior Tchamadeu,10194,Stoke City,8654,West Ham United,0,DEF,0,15.0,1.0,1.0,3.0,0.0,0.0
+5836968,2026-11-28,Championship,1227326,Pablo,8654,West Ham United,10194,Stoke City,1,DEL,0,4.0,0.0,0.0,0.0,1.0,0.0
+5836968,2026-11-28,Championship,1276045,Bosun Lawal,10194,Stoke City,8654,West Ham United,0,DEF,1,75.0,1.0,1.0,2.0,1.0,1.0
+5836968,2026-11-28,Championship,1315319,Oliver Scarles,8654,West Ham United,10194,Stoke City,1,DEF,1,90.0,0.0,0.0,3.0,0.0,0.0
+5836968,2026-11-28,Championship,1336751,Justin Devenny,10194,Stoke City,8654,West Ham United,0,DEL,1,76.0,1.0,0.0,0.0,1.0,0.0
+5836968,2026-11-28,Championship,1367620,Edvin Austbø,8654,West Ham United,10194,Stoke City,1,DEL,1,86.0,1.0,0.0,0.0,0.0,0.0
+5836968,2026-11-28,Championship,1385894,Soungoutou Magassa,8654,West Ham United,10194,Stoke City,1,MED,0,4.0,0.0,0.0,1.0,0.0,0.0
+5836968,2026-11-28,Championship,1386482,Bae Jun-Ho,10194,Stoke City,8654,West Ham United,0,DEL,1,76.0,0.0,0.0,1.0,2.0,1.0
+5836968,2026-11-28,Championship,1410414,Luke Graham,10194,Stoke City,8654,West Ham United,0,DEF,1,90.0,0.0,0.0,3.0,1.0,3.0
+5836968,2026-11-28,Championship,1463282,Divine Mukasa,8654,West Ham United,10194,Stoke City,1,MED,1,86.0,3.0,2.0,0.0,2.0,3.0
+5836968,2026-11-28,Championship,1529203,Mohamadou Kanté,8654,West Ham United,10194,Stoke City,1,MED,0,80.0,4.0,1.0,0.0,1.0,0.0
+5836968,2026-11-28,Championship,1617160,Luca Bombino,10194,Stoke City,8654,West Ham United,0,MED,1,90.0,1.0,1.0,2.0,4.0,1.0
+5836969,2026-11-28,Championship,173408,Matty James,9841,Wrexham,8462,Portsmouth,1,MED,0,46.0,0.0,0.0,1.0,0.0,0.0
+5836969,2026-11-28,Championship,183420,Marlon Pack,8462,Portsmouth,9841,Wrexham,0,MED,0,11.0,1.0,0.0,0.0,0.0,0.0
+5836969,2026-11-28,Championship,469202,Kieffer Moore,9841,Wrexham,8462,Portsmouth,1,DEL,1,78.0,1.0,0.0,0.0,1.0,3.0
+5836969,2026-11-28,Championship,492045,Josh Murphy,8462,Portsmouth,9841,Wrexham,0,MED,0,51.0,0.0,0.0,1.0,0.0,0.0
+5836969,2026-11-28,Championship,538329,Ebou Adams,8462,Portsmouth,9841,Wrexham,0,MED,1,90.0,0.0,0.0,2.0,3.0,0.0
+5836969,2026-11-28,Championship,582414,Regan Poole,8462,Portsmouth,9841,Wrexham,0,DEF,1,90.0,0.0,0.0,0.0,1.0,2.0
+5836969,2026-11-28,Championship,600812,Ben Whiteman,9841,Wrexham,8462,Portsmouth,1,MED,1,78.0,1.0,0.0,1.0,0.0,1.0
+5836969,2026-11-28,Championship,658770,Nicolas Schmid,8462,Portsmouth,9841,Wrexham,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836969,2026-11-28,Championship,660170,George Dobson,9841,Wrexham,8462,Portsmouth,1,MED,0,12.0,0.0,0.0,2.0,0.0,0.0
+5836969,2026-11-28,Championship,689302,Ben Sheaf,9841,Wrexham,8462,Portsmouth,1,MED,1,44.0,0.0,0.0,2.0,2.0,0.0
+5836969,2026-11-28,Championship,716687,Joe Worrall,9841,Wrexham,8462,Portsmouth,1,DEF,1,90.0,1.0,0.0,1.0,1.0,0.0
+5836969,2026-11-28,Championship,761834,Oliver Rathbone,9841,Wrexham,8462,Portsmouth,1,MED,1,78.0,0.0,0.0,1.0,0.0,1.0
+5836969,2026-11-28,Championship,838174,Tyrese Shade,8462,Portsmouth,9841,Wrexham,0,DEL,1,79.0,2.0,1.0,0.0,0.0,1.0
+5836969,2026-11-28,Championship,886155,Ryan Longman,9841,Wrexham,8462,Portsmouth,1,MED,0,24.0,1.0,0.0,1.0,0.0,0.0
+5836969,2026-11-28,Championship,914134,Lewis O'Brien,9841,Wrexham,8462,Portsmouth,1,MED,1,90.0,1.0,0.0,0.0,5.0,0.0
+5836969,2026-11-28,Championship,932610,Odin Bailey,8462,Portsmouth,9841,Wrexham,0,MED,1,90.0,0.0,0.0,0.0,0.0,1.0
+5836969,2026-11-28,Championship,968912,Anthony Patterson,9841,Wrexham,8462,Portsmouth,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5836969,2026-11-28,Championship,1086713,Zak Swanson,8462,Portsmouth,9841,Wrexham,0,DEF,1,39.0,0.0,0.0,1.0,0.0,0.0
+5836969,2026-11-28,Championship,1112701,Max Cleworth,9841,Wrexham,8462,Portsmouth,1,DEF,1,90.0,1.0,0.0,1.0,0.0,0.0
+5836969,2026-11-28,Championship,1124212,George Thomason,9841,Wrexham,8462,Portsmouth,1,MED,1,90.0,0.0,0.0,2.0,1.0,1.0
+5836969,2026-11-28,Championship,1132342,Daniel Imray,9841,Wrexham,8462,Portsmouth,1,MED,1,66.0,0.0,0.0,1.0,1.0,1.0
+5836969,2026-11-28,Championship,1136450,Abu Kamara,8462,Portsmouth,9841,Wrexham,0,DEL,1,73.0,2.0,2.0,1.0,0.0,1.0
+5836969,2026-11-28,Championship,1207954,Callum Doyle,9841,Wrexham,8462,Portsmouth,1,DEF,1,90.0,1.0,1.0,0.0,0.0,1.0
+5836969,2026-11-28,Championship,1265460,Adrian Segečić,8462,Portsmouth,9841,Wrexham,0,MED,0,11.0,0.0,0.0,0.0,0.0,0.0
+5836969,2026-11-28,Championship,1280355,Iyad Mohamed,8462,Portsmouth,9841,Wrexham,0,MED,1,79.0,0.0,0.0,0.0,0.0,2.0
+5836969,2026-11-28,Championship,1327156,Jacques Ekomié,9841,Wrexham,8462,Portsmouth,1,DEF,0,12.0,0.0,0.0,1.0,0.0,0.0
+5836969,2026-11-28,Championship,1367703,Terry Devlin,8462,Portsmouth,9841,Wrexham,0,DEF,1,90.0,2.0,0.0,0.0,1.0,1.0
+5836969,2026-11-28,Championship,1420266,Bailey Cadamarteri,9841,Wrexham,8462,Portsmouth,1,DEL,0,12.0,0.0,0.0,0.0,0.0,1.0
+5836969,2026-11-28,Championship,1431456,Thomas Waddingham,8462,Portsmouth,9841,Wrexham,0,DEL,0,17.0,0.0,0.0,0.0,1.0,0.0
+5836969,2026-11-28,Championship,1562733,Madiodio Dia,8462,Portsmouth,9841,Wrexham,0,DEF,1,90.0,1.0,0.0,1.0,3.0,3.0
+5836969,2026-11-28,Championship,1681979,Ryan Kavuma-McQueen,8462,Portsmouth,9841,Wrexham,0,DEL,1,90.0,2.0,1.0,2.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,391679,Bjarke Jacobsen,9775,VfL Osnabrück,9904,Hannover 96,1,MED,0,1.0,0.0,0.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,458620,Jannik Müller,9775,VfL Osnabrück,9904,Hannover 96,1,DEF,1,90.0,0.0,0.0,3.0,0.0,1.0
+5881743,2026-11-28,2. Bundesliga,620577,Daniel-Kofi Kyereh,9775,VfL Osnabrück,9904,Hannover 96,1,DEL,1,67.0,2.0,1.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,673045,Maurice Neubauer,9904,Hannover 96,9775,VfL Osnabrück,0,MED,1,90.0,1.0,0.0,2.0,0.0,1.0
+5881743,2026-11-28,2. Bundesliga,726692,Marcel Hartel,9904,Hannover 96,9775,VfL Osnabrück,0,MED,1,79.0,1.0,0.0,1.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,745912,Stefán Thórdarson,9904,Hannover 96,9775,VfL Osnabrück,0,MED,1,90.0,2.0,0.0,0.0,1.0,1.0
+5881743,2026-11-28,2. Bundesliga,775691,Patrick Kammerbauer,9775,VfL Osnabrück,9904,Hannover 96,1,MED,1,89.0,1.0,0.0,1.0,1.0,1.0
+5881743,2026-11-28,2. Bundesliga,782704,Leo Weinkauf,9904,Hannover 96,9775,VfL Osnabrück,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,789638,Mustapha Bundu,9904,Hannover 96,9775,VfL Osnabrück,0,DEL,0,20.0,1.0,1.0,3.0,0.0,1.0
+5881743,2026-11-28,2. Bundesliga,794393,Adrian Beck,9775,VfL Osnabrück,9904,Hannover 96,1,MED,1,90.0,1.0,1.0,3.0,0.0,1.0
+5881743,2026-11-28,2. Bundesliga,860609,Boris Tomiak,9904,Hannover 96,9775,VfL Osnabrück,0,DEF,1,90.0,1.0,0.0,1.0,2.0,0.0
+5881743,2026-11-28,2. Bundesliga,1052358,Niklas Wiemann,9775,VfL Osnabrück,9904,Hannover 96,1,DEF,1,90.0,2.0,0.0,0.0,2.0,1.0
+5881743,2026-11-28,2. Bundesliga,1081230,Jean Hugonet,9904,Hannover 96,9775,VfL Osnabrück,0,DEF,1,90.0,0.0,0.0,4.0,1.0,1.0
+5881743,2026-11-28,2. Bundesliga,1171023,Jonathan Gómez,9775,VfL Osnabrück,9904,Hannover 96,1,DEF,1,90.0,1.0,0.0,2.0,1.0,1.0
+5881743,2026-11-28,2. Bundesliga,1178262,Waniss Taïbi,9904,Hannover 96,9775,VfL Osnabrück,0,DEL,1,61.0,0.0,0.0,2.0,0.0,1.0
+5881743,2026-11-28,2. Bundesliga,1185617,Leon Flach,9775,VfL Osnabrück,9904,Hannover 96,1,MED,1,84.0,1.0,0.0,3.0,1.0,0.0
+5881743,2026-11-28,2. Bundesliga,1199140,Jonas Krumrey,9775,VfL Osnabrück,9904,Hannover 96,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,1221941,Bastian Allgeier,9904,Hannover 96,9775,VfL Osnabrück,0,DEF,1,90.0,0.0,0.0,3.0,1.0,0.0
+5881743,2026-11-28,2. Bundesliga,1250794,Leonhard Münst,9775,VfL Osnabrück,9904,Hannover 96,1,MED,0,6.0,0.0,0.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,1263675,Lars Gindorf,9904,Hannover 96,9775,VfL Osnabrück,0,DEL,1,70.0,2.0,1.0,3.0,2.0,3.0
+5881743,2026-11-28,2. Bundesliga,1275289,Franz Roggow,9904,Hannover 96,9775,VfL Osnabrück,0,MED,1,70.0,2.0,0.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,1337351,Hayate Matsuda,9904,Hannover 96,9775,VfL Osnabrück,0,MED,0,29.0,0.0,0.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,1385830,Theo Janotta,9775,VfL Osnabrück,9904,Hannover 96,1,DEF,0,1.0,0.0,0.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,1436271,Kolja Oudenne,9904,Hannover 96,9775,VfL Osnabrück,0,MED,0,29.0,1.0,0.0,2.0,1.0,2.0
+5881743,2026-11-28,2. Bundesliga,1452488,Leon Opitz,9775,VfL Osnabrück,9904,Hannover 96,1,DEL,1,89.0,5.0,0.0,1.0,1.0,2.0
+5881743,2026-11-28,2. Bundesliga,1515922,Robin Fabinski,9775,VfL Osnabrück,9904,Hannover 96,1,DEF,1,90.0,0.0,0.0,2.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,1552927,Luca Raimund,9775,VfL Osnabrück,9904,Hannover 96,1,MED,0,6.0,0.0,0.0,0.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,1561242,Husseyn Chakroun,9904,Hannover 96,9775,VfL Osnabrück,0,MED,1,61.0,0.0,0.0,0.0,3.0,0.0
+5881743,2026-11-28,2. Bundesliga,1600334,Ime Okon,9904,Hannover 96,9775,VfL Osnabrück,0,DEF,0,20.0,0.0,0.0,1.0,0.0,0.0
+5881743,2026-11-28,2. Bundesliga,1663015,Bernd Riesselman,9775,VfL Osnabrück,9904,Hannover 96,1,MED,0,23.0,1.0,0.0,0.0,0.0,2.0
+5881743,2026-11-28,2. Bundesliga,1663016,Ismail Badjie,9775,VfL Osnabrück,9904,Hannover 96,1,MED,1,84.0,2.0,0.0,1.0,2.0,3.0
+5881743,2026-11-28,2. Bundesliga,1804038,Tom Hobrecht,9904,Hannover 96,9775,VfL Osnabrück,0,DEL,0,11.0,0.0,0.0,0.0,0.0,0.0
+5967170,2026-11-28,Serie B,299875,Matteo Brunori,8522,Ascoli,208932,Virtus Entella,1,DEL,1,86.0,1.0,1.0,1.0,3.0,0.0
+5967170,2026-11-28,Serie B,506248,Ivan Marconi,208932,Virtus Entella,8522,Ascoli,0,DEF,1,67.0,0.0,0.0,3.0,1.0,1.0
+5967170,2026-11-28,Serie B,519192,Lorenzo Venuti,8522,Ascoli,208932,Virtus Entella,1,DEF,1,90.0,0.0,0.0,2.0,0.0,0.0
+5967170,2026-11-28,Serie B,566560,Marcos Curado,8522,Ascoli,208932,Virtus Entella,1,DEF,1,90.0,1.0,1.0,1.0,1.0,1.0
+5967170,2026-11-28,Serie B,664607,Luca Vignali,208932,Virtus Entella,8522,Ascoli,0,DEF,1,75.0,2.0,1.0,2.0,0.0,0.0
+5967170,2026-11-28,Serie B,746835,Samuele Damiani,8522,Ascoli,208932,Virtus Entella,1,MED,1,90.0,0.0,0.0,3.0,0.0,0.0
+5967170,2026-11-28,Serie B,774643,Federico Del Frate,208932,Virtus Entella,8522,Ascoli,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5967170,2026-11-28,Serie B,794245,Don Bolsius,8522,Ascoli,208932,Virtus Entella,1,MED,1,68.0,1.0,0.0,0.0,1.0,1.0
+5967170,2026-11-28,Serie B,815733,Francesco Mezzoni,208932,Virtus Entella,8522,Ascoli,0,MED,1,90.0,2.0,0.0,0.0,1.0,0.0
+5967170,2026-11-28,Serie B,825823,Luigi Cuppone,208932,Virtus Entella,8522,Ascoli,0,DEL,1,67.0,5.0,1.0,2.0,2.0,1.0
+5967170,2026-11-28,Serie B,867418,Leonardo Benedetti,208932,Virtus Entella,8522,Ascoli,0,MED,1,75.0,0.0,0.0,1.0,0.0,2.0
+5967170,2026-11-28,Serie B,959370,Lucas Felippe,208932,Virtus Entella,8522,Ascoli,0,MED,1,79.0,1.0,1.0,1.0,0.0,1.0
+5967170,2026-11-28,Serie B,970922,Abdoul Guiébré,8522,Ascoli,208932,Virtus Entella,1,MED,1,90.0,1.0,0.0,2.0,2.0,1.0
+5967170,2026-11-28,Serie B,1059658,Bernat Guiu,208932,Virtus Entella,8522,Ascoli,0,DEL,0,15.0,1.0,0.0,0.0,0.0,0.0
+5967170,2026-11-28,Serie B,1066581,Nicholas Rizzo,8522,Ascoli,208932,Virtus Entella,1,DEF,1,90.0,0.0,0.0,0.0,1.0,5.0
+5967170,2026-11-28,Serie B,1128077,Mattia Tirelli,208932,Virtus Entella,8522,Ascoli,0,DEL,0,23.0,1.0,0.0,0.0,2.0,0.0
+5967170,2026-11-28,Serie B,1197040,Niccolò Squizzato,208932,Virtus Entella,8522,Ascoli,0,MED,0,11.0,1.0,0.0,0.0,0.0,1.0
+5967170,2026-11-28,Serie B,1201000,Tommaso Milanese,8522,Ascoli,208932,Virtus Entella,1,MED,0,22.0,1.0,0.0,0.0,1.0,0.0
+5967170,2026-11-28,Serie B,1201803,Samuele Vitale,8522,Ascoli,208932,Virtus Entella,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5967170,2026-11-28,Serie B,1217159,Amine Chakir,8522,Ascoli,208932,Virtus Entella,1,DEL,0,4.0,0.0,0.0,0.0,0.0,0.0
+5967170,2026-11-28,Serie B,1254184,Andrea Silipo,8522,Ascoli,208932,Virtus Entella,1,MED,1,67.0,2.0,0.0,0.0,0.0,1.0
+5967170,2026-11-28,Serie B,1270264,Simone D'Uffizi,8522,Ascoli,208932,Virtus Entella,1,DEL,1,75.0,1.0,1.0,1.0,3.0,1.0
+5967170,2026-11-28,Serie B,1289940,Giovanni Corradini,8522,Ascoli,208932,Virtus Entella,1,MED,1,90.0,2.0,0.0,2.0,0.0,2.0
+5967170,2026-11-28,Serie B,1483108,Giacomo De Pieri,8522,Ascoli,208932,Virtus Entella,1,MED,0,23.0,0.0,0.0,1.0,1.0,0.0
+5967170,2026-11-28,Serie B,1566363,Nicolas Previtali,208932,Virtus Entella,8522,Ascoli,0,DEF,1,90.0,0.0,0.0,4.0,0.0,3.0
+5967170,2026-11-28,Serie B,1572463,Andrea Franzoni,208932,Virtus Entella,8522,Ascoli,0,MED,1,90.0,2.0,0.0,3.0,0.0,0.0
+5967170,2026-11-28,Serie B,1603723,Giacomo Corona,208932,Virtus Entella,8522,Ascoli,0,DEL,1,90.0,2.0,1.0,0.0,4.0,3.0
+5967170,2026-11-28,Serie B,1682696,Marwane Kritta,208932,Virtus Entella,8522,Ascoli,0,DEF,0,23.0,0.0,0.0,1.0,0.0,1.0
+5967170,2026-11-28,Serie B,1685569,Stefano Di Mario,208932,Virtus Entella,8522,Ascoli,0,MED,1,90.0,1.0,0.0,5.0,0.0,1.0
+5967170,2026-11-28,Serie B,1700207,Sergiu Perciun,8522,Ascoli,208932,Virtus Entella,1,MED,0,15.0,0.0,0.0,0.0,0.0,0.0
+5967170,2026-11-28,Serie B,1784312,Mattia Valori,208932,Virtus Entella,8522,Ascoli,0,MED,0,15.0,1.0,0.0,1.0,1.0,0.0
+5967171,2026-11-28,Serie B,73873,Matteo Baldi,6106,Juve Stabia,6488,Carrarese,0,DEF,1,90.0,0.0,0.0,0.0,1.0,2.0
+5967171,2026-11-28,Serie B,413546,Niccolò Belloni,6488,Carrarese,6106,Juve Stabia,1,MED,1,60.0,1.0,0.0,1.0,0.0,1.0
+5967171,2026-11-28,Serie B,545703,Nicolás Schiavi,6488,Carrarese,6106,Juve Stabia,1,MED,1,90.0,2.0,0.0,1.0,5.0,1.0
+5967171,2026-11-28,Serie B,743743,Leonardo Candellone,6106,Juve Stabia,6488,Carrarese,0,DEL,1,59.0,1.0,0.0,1.0,0.0,1.0
+5967171,2026-11-28,Serie B,816781,Fabio Maistro,6106,Juve Stabia,6488,Carrarese,0,DEL,1,59.0,4.0,1.0,0.0,2.0,0.0
+5967171,2026-11-28,Serie B,836682,Antonio Di Nardo,6106,Juve Stabia,6488,Carrarese,0,DEL,0,31.0,1.0,1.0,1.0,1.0,1.0
+5967171,2026-11-28,Serie B,867796,Marco Bellich,6106,Juve Stabia,6488,Carrarese,0,DEF,1,90.0,0.0,0.0,2.0,0.0,3.0
+5967171,2026-11-28,Serie B,881770,Kevin Piscopo,6106,Juve Stabia,6488,Carrarese,0,DEL,1,90.0,0.0,0.0,0.0,2.0,3.0
+5967171,2026-11-28,Serie B,917464,Semuel Pizzignacco,6488,Carrarese,6106,Juve Stabia,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5967171,2026-11-28,Serie B,981048,Giuseppe Sibilli,6106,Juve Stabia,6488,Carrarese,0,DEL,0,31.0,1.0,0.0,0.0,3.0,2.0
+5967171,2026-11-28,Serie B,1031127,Thomas Battistella,6106,Juve Stabia,6488,Carrarese,0,MED,0,45.0,0.0,0.0,1.0,1.0,8.0
+5967171,2026-11-28,Serie B,1032823,Filippo Oliana,6488,Carrarese,6106,Juve Stabia,1,DEF,1,90.0,2.0,0.0,1.0,0.0,0.0
+5967171,2026-11-28,Serie B,1073496,Matthias Braunöder,6488,Carrarese,6106,Juve Stabia,1,MED,1,76.0,1.0,1.0,2.0,0.0,2.0
+5967171,2026-11-28,Serie B,1091015,Nermin Karić,6106,Juve Stabia,6488,Carrarese,0,MED,1,76.0,1.0,0.0,1.0,0.0,2.0
+5967171,2026-11-28,Serie B,1107281,Nicolò Cudrig,6488,Carrarese,6106,Juve Stabia,1,DEL,0,1.0,0.0,0.0,0.0,0.0,1.0
+5967171,2026-11-28,Serie B,1112769,Manuel Ricciardi,6106,Juve Stabia,6488,Carrarese,0,DEF,1,90.0,1.0,0.0,2.0,0.0,1.0
+5967171,2026-11-28,Serie B,1165467,Christian Pierobon,6106,Juve Stabia,6488,Carrarese,0,MED,1,45.0,1.0,0.0,4.0,0.0,0.0
+5967171,2026-11-28,Serie B,1189214,Tommaso Maggioni,6106,Juve Stabia,6488,Carrarese,0,DEF,1,90.0,0.0,0.0,0.0,1.0,0.0
+5967171,2026-11-28,Serie B,1189424,Fabio Abiuso,6488,Carrarese,6106,Juve Stabia,1,DEL,1,60.0,3.0,1.0,0.0,1.0,1.0
+5967171,2026-11-28,Serie B,1198009,Luigi Caccavo,6106,Juve Stabia,6488,Carrarese,0,DEL,0,31.0,0.0,0.0,0.0,1.0,1.0
+5967171,2026-11-28,Serie B,1243495,Federico Artioli,6106,Juve Stabia,6488,Carrarese,0,MED,0,14.0,0.0,0.0,1.0,1.0,0.0
+5967171,2026-11-28,Serie B,1326861,Justin Kumi,6106,Juve Stabia,6488,Carrarese,0,MED,1,59.0,0.0,0.0,1.0,1.0,1.0
+5967171,2026-11-28,Serie B,1344928,Moustapha Cissé,6488,Carrarese,6106,Juve Stabia,1,DEL,0,30.0,2.0,2.0,1.0,1.0,1.0
+5967171,2026-11-28,Serie B,1427017,Jonas Rouhi,6488,Carrarese,6106,Juve Stabia,1,MED,1,89.0,0.0,0.0,1.0,2.0,1.0
+5967171,2026-11-28,Serie B,1444197,Fabio Ruggeri,6488,Carrarese,6106,Juve Stabia,1,DEF,1,90.0,0.0,0.0,0.0,2.0,3.0
+5967171,2026-11-28,Serie B,1469656,Luka Topalović,6488,Carrarese,6106,Juve Stabia,1,MED,0,30.0,2.0,1.0,2.0,0.0,0.0
+5967171,2026-11-28,Serie B,1557497,Jacopo Martini,6488,Carrarese,6106,Juve Stabia,1,MED,0,30.0,0.0,0.0,0.0,0.0,0.0
+5967171,2026-11-28,Serie B,1594898,Paolo Vismara,6106,Juve Stabia,6488,Carrarese,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5967171,2026-11-28,Serie B,1596404,Gabriele Parlanti,6488,Carrarese,6106,Juve Stabia,1,DEL,1,90.0,2.0,1.0,7.0,7.0,1.0
+5967171,2026-11-28,Serie B,1606310,Filippo Reale,6488,Carrarese,6106,Juve Stabia,1,DEF,1,90.0,0.0,0.0,4.0,2.0,2.0
+5967171,2026-11-28,Serie B,1690267,Tommaso Rubino,6488,Carrarese,6106,Juve Stabia,1,MED,1,60.0,4.0,1.0,1.0,4.0,0.0
+5967171,2026-11-28,Serie B,1742992,Lorenzo Romani,6488,Carrarese,6106,Juve Stabia,1,DEF,0,14.0,0.0,0.0,0.0,0.0,0.0
+5967173,2026-11-28,Serie B,364515,Simone Perilli,9876,Hellas Verona,8534,Empoli,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5967173,2026-11-28,Serie B,424614,Caleb Ekuban,9876,Hellas Verona,8534,Empoli,0,DEL,0,25.0,1.0,0.0,0.0,0.0,0.0
+5967173,2026-11-28,Serie B,667790,Suat Serdar,9876,Hellas Verona,8534,Empoli,0,MED,0,26.0,0.0,0.0,0.0,1.0,0.0
+5967173,2026-11-28,Serie B,674829,Filippo Bandinelli,8534,Empoli,9876,Hellas Verona,1,MED,1,79.0,1.0,1.0,2.0,1.0,3.0
+5967173,2026-11-28,Serie B,754438,Joseph Ceesay,8534,Empoli,9876,Hellas Verona,1,DEL,1,86.0,1.0,0.0,2.0,1.0,2.0
+5967173,2026-11-28,Serie B,790725,Marco Curto,8534,Empoli,9876,Hellas Verona,1,DEF,1,90.0,0.0,0.0,2.0,1.0,0.0
+5967173,2026-11-28,Serie B,824623,Martin Frese,9876,Hellas Verona,8534,Empoli,0,DEF,1,90.0,3.0,1.0,2.0,1.0,3.0
+5967173,2026-11-28,Serie B,846006,Andrias Edmundsson,9876,Hellas Verona,8534,Empoli,0,DEF,1,90.0,2.0,0.0,1.0,0.0,1.0
+5967173,2026-11-28,Serie B,846647,Nunzio Lella,9876,Hellas Verona,8534,Empoli,0,MED,1,78.0,3.0,1.0,5.0,0.0,0.0
+5967173,2026-11-28,Serie B,909030,Abdou Harroui,9876,Hellas Verona,8534,Empoli,0,MED,1,65.0,3.0,1.0,1.0,1.0,0.0
+5967173,2026-11-28,Serie B,949731,Gabriele Zappa,9876,Hellas Verona,8534,Empoli,0,DEF,1,90.0,0.0,0.0,1.0,0.0,1.0
+5967173,2026-11-28,Serie B,1015263,Luca Belardinelli,8534,Empoli,9876,Hellas Verona,1,MED,0,18.0,0.0,0.0,1.0,0.0,0.0
+5967173,2026-11-28,Serie B,1031128,Karim Zedadka,8534,Empoli,9876,Hellas Verona,1,DEF,1,90.0,0.0,0.0,1.0,1.0,1.0
+5967173,2026-11-28,Serie B,1115001,Niccolò Corrado,8534,Empoli,9876,Hellas Verona,1,DEF,1,90.0,0.0,0.0,3.0,1.0,1.0
+5967173,2026-11-28,Serie B,1130732,Daniel Mosquera,9876,Hellas Verona,8534,Empoli,0,DEL,1,90.0,5.0,2.0,0.0,0.0,2.0
+5967173,2026-11-28,Serie B,1156568,Amin Sarr,9876,Hellas Verona,8534,Empoli,0,DEL,1,89.0,4.0,2.0,1.0,2.0,0.0
+5967173,2026-11-28,Serie B,1169327,Kacper Sezonienko,9876,Hellas Verona,8534,Empoli,0,DEL,0,1.0,0.0,0.0,0.0,0.0,1.0
+5967173,2026-11-28,Serie B,1189692,Edoardo Iannoni,9876,Hellas Verona,8534,Empoli,0,MED,1,64.0,0.0,0.0,4.0,0.0,1.0
+5967173,2026-11-28,Serie B,1289054,Gerard Yepes,8534,Empoli,9876,Hellas Verona,1,MED,1,90.0,0.0,0.0,3.0,1.0,0.0
+5967173,2026-11-28,Serie B,1309634,Dailon Livramento,9876,Hellas Verona,8534,Empoli,0,DEL,1,78.0,1.0,0.0,1.0,0.0,3.0
+5967173,2026-11-28,Serie B,1315426,Filippo Distefano,8534,Empoli,9876,Hellas Verona,1,DEL,1,72.0,0.0,0.0,1.0,1.0,0.0
+5967173,2026-11-28,Serie B,1367915,Tobias Slotsager,9876,Hellas Verona,8534,Empoli,0,DEF,1,90.0,0.0,0.0,1.0,3.0,0.0
+5967173,2026-11-28,Serie B,1368060,Duccio Degli Innocenti,8534,Empoli,9876,Hellas Verona,1,MED,0,11.0,0.0,0.0,0.0,0.0,0.0
+5967173,2026-11-28,Serie B,1402629,Stiven Shpendi,8534,Empoli,9876,Hellas Verona,1,DEL,1,90.0,1.0,0.0,1.0,2.0,3.0
+5967173,2026-11-28,Serie B,1414496,Jacopo Seghetti,8534,Empoli,9876,Hellas Verona,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5967173,2026-11-28,Serie B,1440966,Edoardo Saporiti,8534,Empoli,9876,Hellas Verona,1,MED,1,79.0,2.0,2.0,2.0,2.0,0.0
+5967173,2026-11-28,Serie B,1690112,Rubén Akalé,9876,Hellas Verona,8534,Empoli,0,MED,0,12.0,1.0,0.0,0.0,0.0,0.0
+5967173,2026-11-28,Serie B,1697239,Dawid Bembnista,8534,Empoli,9876,Hellas Verona,1,DEF,1,90.0,0.0,0.0,2.0,1.0,0.0
+5967173,2026-11-28,Serie B,1790181,Andréa Le Borgne,9876,Hellas Verona,8534,Empoli,0,MED,0,12.0,0.0,0.0,0.0,0.0,1.0
+5967173,2026-11-28,Serie B,2013009,Edoardo Biondini,8534,Empoli,9876,Hellas Verona,1,MED,0,4.0,0.0,0.0,0.0,1.0,0.0
+5967173,2026-11-28,Serie B,2155260,Matteo Egan,8534,Empoli,9876,Hellas Verona,1,DEF,0,11.0,1.0,0.0,0.0,0.0,0.0
+1000024312,2026-11-28,Serie B,244809,Mattia Valoti,9877,Vicenza,584022,Cesena,1,MED,0,33.0,4.0,0.0,1.0,0.0,1.0
+1000024312,2026-11-28,Serie B,421773,Filippo Costa,9877,Vicenza,584022,Cesena,1,DEF,0,14.0,0.0,0.0,0.0,0.0,0.0
+1000024312,2026-11-28,Serie B,491798,Alessandro Bellemo,9877,Vicenza,584022,Cesena,1,MED,1,57.0,0.0,0.0,2.0,1.0,0.0
+1000024312,2026-11-28,Serie B,521964,Gabriele Moncini,9877,Vicenza,584022,Cesena,1,DEL,0,15.0,0.0,0.0,0.0,0.0,0.0
+1000024312,2026-11-28,Serie B,695055,Riccardo Gagno,9877,Vicenza,584022,Cesena,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+1000024312,2026-11-28,Serie B,702395,Massimiliano Mangraviti,584022,Cesena,9877,Vicenza,0,DEF,1,90.0,0.0,0.0,0.0,0.0,0.0
+1000024312,2026-11-28,Serie B,719946,Riccardo Marchizza,9877,Vicenza,584022,Cesena,1,DEF,1,90.0,0.0,0.0,0.0,0.0,2.0
+1000024312,2026-11-28,Serie B,725773,Loris Zonta,9877,Vicenza,584022,Cesena,1,MED,1,90.0,0.0,0.0,1.0,0.0,0.0
+1000024312,2026-11-28,Serie B,789064,Giuseppe Cuomo,9877,Vicenza,584022,Cesena,1,DEF,1,90.0,0.0,0.0,3.0,0.0,1.0
+1000024312,2026-11-28,Serie B,868449,Marco Carraro,9877,Vicenza,584022,Cesena,1,MED,0,29.0,1.0,0.0,1.0,2.0,0.0
+1000024312,2026-11-28,Serie B,878860,Andrea Ciofi,584022,Cesena,9877,Vicenza,0,DEF,1,77.0,0.0,0.0,0.0,2.0,0.0
+1000024312,2026-11-28,Serie B,953635,Armand Rada,9877,Vicenza,584022,Cesena,1,MED,0,4.0,0.0,0.0,0.0,1.0,0.0
+1000024312,2026-11-28,Serie B,1069645,Nicola Rauti,9877,Vicenza,584022,Cesena,1,MED,1,75.0,2.0,1.0,1.0,2.0,1.0
+1000024312,2026-11-28,Serie B,1138748,Andrea Papetti,9877,Vicenza,584022,Cesena,1,DEF,1,90.0,1.0,0.0,3.0,1.0,1.0
+1000024312,2026-11-28,Serie B,1190051,Luca Schirone,584022,Cesena,9877,Vicenza,0,MED,0,14.0,1.0,0.0,0.0,0.0,0.0
+1000024312,2026-11-28,Serie B,1190381,Lorenzo Caferri,9877,Vicenza,584022,Cesena,1,DEF,1,76.0,0.0,0.0,0.0,0.0,1.0
+1000024312,2026-11-28,Serie B,1280142,Matteo Francesconi,584022,Cesena,9877,Vicenza,0,MED,1,76.0,0.0,0.0,1.0,0.0,0.0
+1000024312,2026-11-28,Serie B,1310433,Silvio Merkaj,9877,Vicenza,584022,Cesena,1,DEL,1,90.0,1.0,0.0,0.0,2.0,1.0
+1000024312,2026-11-28,Serie B,1343910,Mihajlo Ilić,584022,Cesena,9877,Vicenza,0,DEF,1,90.0,1.0,0.0,0.0,0.0,2.0
+1000024312,2026-11-28,Serie B,1396405,Luca D'Andrea,584022,Cesena,9877,Vicenza,0,MED,1,90.0,3.0,1.0,1.0,2.0,1.0
+1000024312,2026-11-28,Serie B,1459763,Matteo Guidi,584022,Cesena,9877,Vicenza,0,MED,0,14.0,1.0,0.0,0.0,1.0,0.0
+1000024312,2026-11-28,Serie B,1484827,Riccardo Pagano,584022,Cesena,9877,Vicenza,0,MED,1,90.0,1.0,0.0,1.0,0.0,0.0
+1000024312,2026-11-28,Serie B,1515133,Vittorio Magni,584022,Cesena,9877,Vicenza,0,DEF,0,13.0,0.0,0.0,0.0,0.0,1.0
+1000024312,2026-11-28,Serie B,1526283,Tommaso Corazza,9877,Vicenza,584022,Cesena,1,DEF,1,90.0,3.0,2.0,2.0,1.0,1.0
+1000024312,2026-11-28,Serie B,1526880,Alessandro Pietrelli,9877,Vicenza,584022,Cesena,1,MED,1,57.0,2.0,0.0,1.0,2.0,1.0
+1000024312,2026-11-28,Serie B,1553106,Antonio Fiori,584022,Cesena,9877,Vicenza,0,DEL,0,33.0,2.0,0.0,1.0,2.0,2.0
+1000024312,2026-11-28,Serie B,1639457,Maat Caprini,584022,Cesena,9877,Vicenza,0,MED,1,57.0,2.0,1.0,0.0,1.0,2.0
+1000024312,2026-11-28,Serie B,1642587,Alessandro Debenedetti,584022,Cesena,9877,Vicenza,0,DEL,1,90.0,3.0,2.0,0.0,1.0,0.0
+1000024312,2026-11-28,Serie B,1668235,Alessandro Siano,584022,Cesena,9877,Vicenza,0,POR,1,90.0,1.0,1.0,0.0,1.0,0.0
+1000024312,2026-11-28,Serie B,1676530,Marco Dalla Vecchia,584022,Cesena,9877,Vicenza,0,MED,1,76.0,2.0,2.0,0.0,0.0,2.0
+1000024312,2026-11-28,Serie B,1801121,Jacopo Gelli,584022,Cesena,9877,Vicenza,0,DEF,1,90.0,2.0,1.0,2.0,0.0,2.0
+5967176,2026-11-28,Serie B,181910,Mattia Perin,8540,Palermo,6266,Benevento,1,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,187360,Simone Verdi,6266,Benevento,8540,Palermo,0,MED,0,17.0,0.0,0.0,0.0,2.0,0.0
+5967176,2026-11-28,Serie B,267374,Hernani,8540,Palermo,6266,Benevento,1,MED,0,18.0,0.0,0.0,1.0,0.0,3.0
+5967176,2026-11-28,Serie B,282700,Stefano Scognamillo,6266,Benevento,8540,Palermo,0,DEF,1,90.0,0.0,0.0,0.0,0.0,1.0
+5967176,2026-11-28,Serie B,290604,Joel Pohjanpalo,8540,Palermo,6266,Benevento,1,DEL,1,66.0,3.0,2.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,478081,Mattia Maita,6266,Benevento,8540,Palermo,0,MED,1,90.0,1.0,0.0,2.0,2.0,0.0
+5967176,2026-11-28,Serie B,480014,Pietro Ceccaroni,8540,Palermo,6266,Benevento,1,DEF,0,25.0,0.0,0.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,491222,Gianmarco Vannucchi,6266,Benevento,8540,Palermo,0,POR,1,90.0,0.0,0.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,526450,Emmanuel Quartsin Gyasi,8540,Palermo,6266,Benevento,1,DEF,0,18.0,0.0,0.0,1.0,0.0,1.0
+5967176,2026-11-28,Serie B,566776,Alessandro Gabrielloni,8540,Palermo,6266,Benevento,1,DEL,0,24.0,0.0,0.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,665312,Francesco Paolo Salvemini,6266,Benevento,8540,Palermo,0,DEL,0,29.0,2.0,0.0,0.0,2.0,2.0
+5967176,2026-11-28,Serie B,665313,Leonardo Sernicola,6266,Benevento,8540,Palermo,0,DEF,1,45.0,0.0,0.0,1.0,0.0,1.0
+5967176,2026-11-28,Serie B,693160,Tommaso Augello,8540,Palermo,6266,Benevento,1,DEF,1,90.0,0.0,0.0,0.0,1.0,0.0
+5967176,2026-11-28,Serie B,699398,Marco Tumminello,6266,Benevento,8540,Palermo,0,DEL,1,61.0,1.0,1.0,2.0,0.0,0.0
+5967176,2026-11-28,Serie B,740161,David Okereke,6266,Benevento,8540,Palermo,0,DEL,1,90.0,3.0,0.0,1.0,0.0,2.0
+5967176,2026-11-28,Serie B,818162,Jacopo Segre,8540,Palermo,6266,Benevento,1,MED,1,90.0,2.0,1.0,2.0,0.0,3.0
+5967176,2026-11-28,Serie B,822236,Dennis Tørset Johnsen,8540,Palermo,6266,Benevento,1,DEL,1,72.0,3.0,1.0,2.0,0.0,0.0
+5967176,2026-11-28,Serie B,834956,Giangiacomo Magnani,8540,Palermo,6266,Benevento,1,DEF,1,65.0,1.0,0.0,1.0,2.0,1.0
+5967176,2026-11-28,Serie B,864770,Pietro Beruatto,6266,Benevento,8540,Palermo,0,DEF,0,45.0,0.0,0.0,1.0,0.0,0.0
+5967176,2026-11-28,Serie B,887689,Claudio Gomes,8540,Palermo,6266,Benevento,1,MED,1,72.0,2.0,1.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,912369,Christian Kouan,6266,Benevento,8540,Palermo,0,MED,0,45.0,0.0,0.0,3.0,1.0,0.0
+5967176,2026-11-28,Serie B,940440,Filippo Ranocchia,8540,Palermo,6266,Benevento,1,MED,1,90.0,2.0,1.0,2.0,0.0,0.0
+5967176,2026-11-28,Serie B,1070046,Tommaso Cassandro,8540,Palermo,6266,Benevento,1,DEF,1,90.0,0.0,0.0,1.0,1.0,1.0
+5967176,2026-11-28,Serie B,1130473,Christian Dalle Mura,6266,Benevento,8540,Palermo,0,DEF,1,42.0,0.0,0.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,1209977,Pietro Saio,6266,Benevento,8540,Palermo,0,DEF,0,48.0,0.0,0.0,3.0,0.0,0.0
+5967176,2026-11-28,Serie B,1245669,Patryk Peda,8540,Palermo,6266,Benevento,1,DEF,1,90.0,0.0,0.0,0.0,1.0,2.0
+5967176,2026-11-28,Serie B,1283069,Antonis Siatounis,6266,Benevento,8540,Palermo,0,MED,1,73.0,2.0,0.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,1328627,Antonio Prisco,6266,Benevento,8540,Palermo,0,MED,1,45.0,1.0,0.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,1417286,Luigi Cherubini,6266,Benevento,8540,Palermo,0,DEL,1,90.0,1.0,1.0,0.0,1.0,1.0
+5967176,2026-11-28,Serie B,1668965,Dominic Vavassori,8540,Palermo,6266,Benevento,1,DEL,1,88.0,1.0,1.0,0.0,0.0,0.0
+5967176,2026-11-28,Serie B,1703787,Raffaele Romano,6266,Benevento,8540,Palermo,0,DEF,1,90.0,0.0,0.0,1.0,1.0,0.0
+5967176,2026-11-28,Serie B,2481956,Pietro Bertolino,8540,Palermo,6266,Benevento,1,MED,0,2.0,1.0,1.0,0.0,0.0,0.0
