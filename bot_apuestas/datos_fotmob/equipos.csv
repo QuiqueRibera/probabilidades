@@ -4307,3 +4307,19 @@ partido_id,fecha,competicion,equipo_id,equipo,rival_id,rival,local,xg,remates,ti
 1000024312,2026-11-28,Serie B,584022,Cesena,9877,Vicenza,0,0.99,19.0,8.0,2.0,8.0,6.0,12.0,1
 5967176,2026-11-28,Serie B,8540,Palermo,6266,Benevento,1,1.25,15.0,8.0,0.0,6.0,10.0,11.0,3
 5967176,2026-11-28,Serie B,6266,Benevento,8540,Palermo,0,1.38,11.0,2.0,1.0,5.0,14.0,7.0,0
+5868150,2026-11-29,La Liga,10267,Valencia,8371,Osasuna,1,0.63,13.0,3.0,3.0,6.0,21.0,11.0,1
+5868150,2026-11-29,La Liga,8371,Osasuna,10267,Valencia,0,0.88,13.0,5.0,2.0,5.0,14.0,16.0,1
+5795528,2026-11-29,Premier League,8668,Everton,8650,Liverpool,1,0.71,14.0,4.0,2.0,5.0,23.0,13.0,1
+5795528,2026-11-29,Premier League,8650,Liverpool,8668,Everton,0,1.49,21.0,3.0,1.0,9.0,16.0,8.0,1
+5749768,2026-11-29,Serie A,8600,Udinese,8535,Fiorentina,1,0.76,14.0,4.0,1.0,3.0,25.0,12.0,1
+5749768,2026-11-29,Serie A,8535,Fiorentina,8600,Udinese,0,0.37,7.0,3.0,2.0,4.0,11.0,11.0,0
+5868563,2026-11-29,Segunda,7878,Granada,357259,AD Ceuta FC,1,2.85,15.0,5.0,4.0,0.0,30.0,21.0,3
+5868563,2026-11-29,Segunda,357259,AD Ceuta FC,7878,Granada,0,0.5,8.0,2.0,2.0,4.0,18.0,21.0,1
+5836966,2026-11-29,Championship,10003,Swansea City,8344,Cardiff City,1,3.12,27.0,7.0,2.0,11.0,25.0,10.0,3
+5836966,2026-11-29,Championship,8344,Cardiff City,10003,Swansea City,0,0.89,16.0,2.0,1.0,6.0,16.0,10.0,0
+5881736,2026-11-29,2. Bundesliga,9776,Eintracht Braunschweig,8721,Wolfsburg,1,0.75,9.0,4.0,1.0,3.0,20.0,8.0,1
+5881736,2026-11-29,2. Bundesliga,8721,Wolfsburg,9776,Eintracht Braunschweig,0,0.82,17.0,5.0,4.0,3.0,21.0,14.0,1
+5881737,2026-11-29,2. Bundesliga,8357,Greuther Fürth,9912,Arminia Bielefeld,1,0.48,11.0,2.0,2.0,5.0,12.0,7.0,0
+5881737,2026-11-29,2. Bundesliga,9912,Arminia Bielefeld,8357,Greuther Fürth,0,0.53,9.0,4.0,2.0,8.0,9.0,9.0,0
+5881741,2026-11-29,2. Bundesliga,8188,Magdeburg,8398,Energie Cottbus,1,2.53,22.0,8.0,1.0,4.0,20.0,12.0,2
+5881741,2026-11-29,2. Bundesliga,8398,Energie Cottbus,8188,Magdeburg,0,0.91,14.0,2.0,1.0,5.0,24.0,10.0,1
